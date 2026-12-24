@@ -1,0 +1,57 @@
+
+// HANDLES SCROLLING....
+
+const scrollerTarget = document.querySelector(".tw-list");
+const rail = document.getElementById("twScroller");
+const thumb = document.getElementById("twScrollerThumb");
+
+if (scrollerTarget && rail && thumb) {
+  let dragging = false;
+  let startY = 0;
+  let startTop = 0;
+
+  const getMaxScroll = () =>
+    Math.max(0, scrollerTarget.scrollHeight - scrollerTarget.clientHeight);
+  const getMaxTop = () =>
+    Math.max(0, rail.clientHeight - thumb.offsetHeight);
+
+  const syncThumb = () => {
+    const maxS = getMaxScroll();
+    const ratio = maxS > 0 ? scrollerTarget.scrollTop / maxS : 0;
+    thumb.style.top = `${ratio * getMaxTop()}px`;
+  };
+
+  const scrollToThumb = (top) => {
+    const maxT = getMaxTop();
+    const clamped = Math.max(0, Math.min(maxT, top));
+    thumb.style.top = `${clamped}px`;
+    const ratio = maxT > 0 ? clamped / maxT : 0;
+    scrollerTarget.scrollTop = ratio * getMaxScroll();
+  };
+
+  thumb.addEventListener("pointerdown", (e) => {
+    dragging = true;
+    startY = e.clientY;
+    startTop = thumb.offsetTop;
+    thumb.setPointerCapture(e.pointerId);
+  });
+
+  thumb.addEventListener("pointermove", (e) => {
+    if (dragging) scrollToThumb(startTop + (e.clientY - startY));
+  });
+
+  thumb.addEventListener("pointerup", () => {
+    dragging = false;
+  });
+
+  rail.addEventListener("pointerdown", (e) => {
+    if (e.target === thumb) return;
+    scrollToThumb(e.clientY - rail.getBoundingClientRect().top - thumb.offsetHeight / 2);
+  });
+
+  scrollerTarget.addEventListener("scroll", () => {
+    if (!dragging) syncThumb();
+  });
+
+  syncThumb();
+}
