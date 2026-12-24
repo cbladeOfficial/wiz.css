@@ -24,96 +24,317 @@
       <div class="tw-title-bar">Phonebook</div>
       <div class="tw-body">
         <div class="tw-search-bar">
-          <input type="text" id="pbSearch" class="tw-textbox" placeholder="Search">
+          <input
+            type="text"
+            id="pbSearch"
+            class="tw-textbox"
+            placeholder="Search"
+          />
         </div>
         <div class="tw-scroller" id="twScroller">
           <div class="tw-scroller-thumb" id="twScrollerThumb"></div>
         </div>
         <ul class="tw-list">
           <!-- <li class="tw-list-item" style="padding-left:34px;color:#5a6572">No matches</li> -->
-          <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Alice Ray</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Ananya Sen</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Arjun Das</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Bikram Bose</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Deepak Nair</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Farhan Ali</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Kiran Rao</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Meera Iyer</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Nikhil Roy</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Priya Ghosh</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Rahul Mehta</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Riya Kapoor</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Sagar Jain</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between;margin-bottom: 4px;">
-          <span class="tw-list__title">Tanvi Verma</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
-        <li class="tw-list-item" style="min-height:42px;padding:4px 6px 4px 32px;justify-content:space-between">
-          <span class="tw-list__title">Vikram Shah</span>
-          <img src="assets/buttons/pb_call_sq_off.png" width="32" height="32" alt="Call" style="flex-shrink:0">
-        </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Alice Ray</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Ananya Sen</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Arjun Das</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Bikram Bose</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Deepak Nair</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Farhan Ali</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Kiran Rao</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Meera Iyer</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Nikhil Roy</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Priya Ghosh</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Rahul Mehta</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Riya Kapoor</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Sagar Jain</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+              margin-bottom: 4px;
+            "
+          >
+            <span class="tw-list__title">Tanvi Verma</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
+          <li
+            class="tw-list-item"
+            style="
+              min-height: 42px;
+              padding: 4px 6px 4px 32px;
+              justify-content: space-between;
+            "
+          >
+            <span class="tw-list__title">Vikram Shah</span>
+            <img
+              src="assets/buttons/pb_call_sq_off.png"
+              width="32"
+              height="32"
+              alt="Call"
+              style="flex-shrink: 0"
+            />
+          </li>
         </ul>
-        
-        
       </div>
 
-      
       <div class="tw-soft-bar tw-soft-bar-3">
         <button class="tw-soft-bar-btn">Create</button>
         <button class="tw-soft-bar-btn">Send</button>
         <button class="tw-soft-bar-btn">More</button>
       </div>
     </div>
+
+    <div class="container tw-container tw-green-theme" style="left: 30% !important;">
+      <div class="tw-status-bar">
+        <div class="tw-sb-left-icons">
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_sig_6.png" alt="" />
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_3g.png" alt="" />
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_bt.png" alt="" />
+        </div>
+        <div class="tw-sb-right-icons">
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_sim.png" alt="" />
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_bat_5.png" alt="" />
+          <div class="tw-sb-value-box tw-sb-yellow">09:11</div>
+        </div>
+      </div>
+      <div class="tw-title-bar">Ringtones</div>
+      <div class="tw-body">
+        
         
       </div>
-      
+
+      <div class="tw-soft-bar tw-soft-bar-2">
+        <button class="tw-soft-bar-btn">Done</button>
+        <button class="tw-soft-bar-btn">Back</button>
+      </div>
     </div>
 
     <script src="script.js"></script>
     <script>
-    function toggleSeg(btn) {
-      btn.parentElement.querySelectorAll("button").forEach(b => b.classList.remove("is-active"));
-      btn.classList.add("is-active");
-    }
-  </script>
+      function toggleSeg(btn) {
+        btn.parentElement
+          .querySelectorAll("button")
+          .forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+      }
+    </script>
   </body>
 </html>

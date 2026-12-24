@@ -8,7 +8,6 @@ def png_to_exact_gradient(path, threshold=6):
     img = Image.open(path).convert("RGBA")
     w, h = img.size
 
-    # Skip 1px .9.png stretch guides
     is_nine = path.endswith(".9.png")
     y_start = 1 if is_nine else 0
     y_end = h - 1 if is_nine else h
@@ -29,7 +28,6 @@ def png_to_exact_gradient(path, threshold=6):
     for i in range(1, len(pixels) - 1):
         prev_c, curr_c, next_c = pixels[i - 1], pixels[i], pixels[i + 1]
 
-        # Sharp jump (gloss split or highlight line)
         if color_dist(prev_c, curr_c) >= threshold or color_dist(curr_c, next_c) >= threshold:
             stops.append(fmt(curr_c, i))
 
