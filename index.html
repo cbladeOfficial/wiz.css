@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>wiz.css Playground Page</title>
-    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="wiz.css" />
     <link rel="stylesheet" href="page.css" />
   </head>
   <body bgcolor="black" text="white">
@@ -294,15 +294,26 @@
           </li>
         </ul>
       </div>
+      <div class="tw-menu-backdrop" id="moreMenuBackdrop"></div>
+        <div class="tw-menu" id="moreMenu">
+          <div class="tw-menu-item">Call</div>
+          <div class="tw-menu-item"><span>Groups</span><span class="tw-list-arrow"></span></div>
+          <div class="tw-menu-item">Favourites</div>
+          <div class="tw-menu-item">Delete</div>
+        
+        </div>
 
       <div class="tw-soft-bar tw-soft-bar-3">
         <button class="tw-soft-bar-btn">Create</button>
         <button class="tw-soft-bar-btn">Send</button>
-        <button class="tw-soft-bar-btn">More</button>
+        <button class="tw-soft-bar-btn" id="moreBtn">More</button>
       </div>
     </div>
 
-    <div class="container tw-container tw-green-theme" style="left: 30% !important;">
+    <div
+      class="container tw-container tw-green-theme"
+      style="left: 30% !important"
+    >
       <div class="tw-status-bar">
         <div class="tw-sb-left-icons">
           <img class="tw-sb-icon" src="assets/sb-icons/ind_sig_6.png" alt="" />
@@ -317,16 +328,22 @@
       </div>
       <div class="tw-title-bar">Ringtones</div>
       <div class="tw-body">
-        
-        
-      </div>
+        <ul class="tw-list">
+          <li class="tw-list-item">Classic</li>
+          <li class="tw-list-item">Basic tone</li>
+          <li class="tw-list-item">Default tone</li>
+          <li class="tw-list-item">Vibrate</li>
+          <li class="tw-list-item">Silent / Off...</li>
+          </ul>
+        </div>
+      
 
       <div class="tw-soft-bar tw-soft-bar-2">
         <button class="tw-soft-bar-btn">Done</button>
         <button class="tw-soft-bar-btn">Back</button>
       </div>
     </div>
-
+    <h1 style="top:50%;left:100%">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WIZ.CSS, STILL W.I.P.</h1>
     <script src="script.js"></script>
     <script>
       function toggleSeg(btn) {

@@ -5,6 +5,8 @@
   --soft-bar-2: url("assets/softbar_2_red.png");
   --soft-bar-3: url("assets/softbar_3_red.png");
   --search-bar: url("assets/inputs/pb_search_red.png");
+  --radio-off: url("assets/input2/radio_on.png");
+  --radio-on: url("assets/input2/radio_off.png");
 }
 
 @font-face {
@@ -366,7 +368,107 @@
   cursor: pointer;
 }
 
+.tw-list::-webkit-scrollbar {
+  width: 10px;
+}
+.tw-list::-webkit-scrollbar-thumb {
+  background: #9aa3ad;
+  border-radius: 3px;
+}
 
+/* Invisible click-outside layer */
+.tw-menu-backdrop {
+  position: absolute;
+  inset: 0;
+  bottom: 48px; /* leaves softbar clickable so pressing More closes it */
+  z-index: 1500;
+  display: none;
+}
 
-.tw-list::-webkit-scrollbar { width: 10px; }
-.tw-list::-webkit-scrollbar-thumb { background: #9aa3ad; border-radius: 3px; }
+.tw-menu-backdrop.is-open {
+  display: block;
+}
+
+.tw-list-item:active, .tw-menu-item:active {
+  background: url("assets/lv_pressed.png");
+  color: white;
+}
+
+.tw-menu {
+  list-style: none;
+  position: absolute;
+  right: 3px;
+  bottom: 51px;
+  z-index: 1600;
+  display: none;
+  flex-direction: column;
+  width: 178px;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  border: 1px solid #9b9b9b;
+  border-radius: 5px;
+  box-shadow: 2px 2px 0 #7b828b;
+  overflow: hidden;
+}
+
+.tw-menu.is-open {
+  display: flex;
+}
+
+.tw-menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0 10px 0 8px;
+  font-size: 16px;
+  color: #142838;
+  border-bottom: 1px solid #d4d7dc;
+  cursor: pointer;
+}
+
+.tw-menu-item:last-child {
+  border-bottom: 0;
+}
+
+.tw-list-arrow {
+  width: 7px;
+  height: 12px;
+  flex-shrink: 0;
+  background: url("assets/buttons/menu_arrow_off.png") center / contain no-repeat;
+}
+
+.tw-list-arrow:active {
+  background: url("assets/buttons/menu_arrow_on.png") center / contain no-repeat;
+}
+
+.tw-radio-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #14181f;
+  font-size: 15px;
+}
+
+.tw-radio {
+  appearance: none;
+  -webkit-appearance: none;
+  margin: 0;
+  width: 24px;  /* match your texture width */
+  height: 24px; /* match your texture height */
+  flex-shrink: 0;
+  border: 0;
+  background: var(--radio-off) center / 100% 100% no-repeat;
+  cursor: pointer;
+}
+
+.tw-radio:checked {
+  background-image: var(--radio-on);
+}
+
+.tw-radio:focus-visible {
+  outline: 1px dotted #7f8791;
+  outline-offset: 2px;
+}

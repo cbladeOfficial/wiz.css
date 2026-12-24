@@ -55,3 +55,30 @@ if (scrollerTarget && rail && thumb) {
 
   syncThumb();
 }
+
+// more context menu
+
+const moreBtn = document.getElementById("moreBtn");
+const moreMenu = document.getElementById("moreMenu");
+const backdrop = document.getElementById("moreMenuBackdrop");
+
+if (moreBtn && moreMenu && backdrop) {
+  const closeMenu = () => {
+    moreMenu.classList.remove("is-open");
+    backdrop.classList.remove("is-open");
+  };
+
+  moreBtn.addEventListener("click", () => {
+    const isOpen = moreMenu.classList.toggle("is-open");
+    backdrop.classList.toggle("is-open", isOpen);
+  });
+
+  backdrop.addEventListener("click", closeMenu);
+
+  moreMenu.querySelectorAll(".tw-menu-item").forEach((item) => {
+    item.addEventListener("click", () => {
+      console.log("Selected:", item.textContent);
+      closeMenu();
+    });
+  });
+}
