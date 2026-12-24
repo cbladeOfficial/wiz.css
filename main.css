@@ -136,18 +136,18 @@
     width: 100%;
     height: 94px;
     color: white;
-    background: url(--soft-bar-1);
+    background: var(--soft-bar-1);
     bottom: 0;
 }
 
 .tw-soft-bar-1 {
-    background: url(--soft-bar-1);
+    background: var(--soft-bar-1);
 }
 
 .tw-soft-bar-2 {
-    background: url(--soft-bar-2);
+    background: var(--soft-bar-2);
 }
 
 .tw-soft-bar-3 {
-    background: url(--soft-bar-3);
+    background: var(--soft-bar-3);
 }
