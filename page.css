@@ -15,13 +15,13 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100dvh; /* parent */
+  height: 100dvh;
   width: 100%;
 }
 
 #pbSearch {
   width: 205px;
-  height: 100%;
+  height: 40px;
   border: 0;
   outline: none;
   background: transparent;
@@ -31,80 +31,11 @@ body {
   left: 44px;
   right: 5px;
   top: 5px;
-  height: 40px;
   display: flex;
   align-items: center;
   padding: 0 24px 0 9px;
-  background: transparent;
-}
-
-.tw-body {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  height: 285px;
-  overflow: hidden;
-  scrollbar-width: none;
-}
-
-.tw-search-bar {
-  position: relative;
-  flex: 0 0 47px;
-  height: 47px;
-}
-
-.tw-list {
-  flex: 1 1 0;
-  min-height: 0;
-  height: auto;
-  overflow-y: auto;
-  overflow-x: hidden;
-  scrollbar-width: none;
-  padding-bottom: 0;
-}
-
-.tw-list::-webkit-scrollbar {
-  display: none;
-}
-
-.tw-scroller {
-  position: absolute;
-  top: 2px;
-  bottom: 0;
-  left: 0;
-  width: 24px;
-  z-index: 10000;
-  touch-action: none;
-  cursor: pointer;
-  opacity: 0.7;
-}
-
-.tw-scroller-thumb {
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 44px;
-  background: url("assets/pb_scroll_thumb.png") center / 100% 100% no-repeat;
-}
-
-.tw-white-textarea::before {
-  filter: grayscale(100%) brightness(1.08) contrast(1.05);
-}
-
-
-/* alarms page only below code */
-
-#alarmsOnly .tw-container {
-  position: relative; /* anchors .tw-soft-bar inside the 240x400 frame */
 }
 
 #alarmsOnly .tw-body {
-  height: auto;
-  flex: 1 1 0;
-  min-height: 0;
-  overflow-y: auto !important;
-  overflow-x: hidden;
-  padding-bottom: 48px; /* keeps bottom textarea clear of the Back softbar */
   scrollbar-width: auto;
 }

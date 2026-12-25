@@ -1,6 +1,3 @@
-
-// HANDLES SCROLLING....
-
 const scrollerTarget = document.querySelector(".tw-list");
 const rail = document.getElementById("twScroller");
 const thumb = document.getElementById("twScrollerThumb");
@@ -12,8 +9,7 @@ if (scrollerTarget && rail && thumb) {
 
   const getMaxScroll = () =>
     Math.max(0, scrollerTarget.scrollHeight - scrollerTarget.clientHeight);
-  const getMaxTop = () =>
-    Math.max(0, rail.clientHeight - thumb.offsetHeight);
+  const getMaxTop = () => Math.max(0, rail.clientHeight - thumb.offsetHeight);
 
   const syncThumb = () => {
     const maxS = getMaxScroll();
@@ -46,7 +42,9 @@ if (scrollerTarget && rail && thumb) {
 
   rail.addEventListener("pointerdown", (e) => {
     if (e.target === thumb) return;
-    scrollToThumb(e.clientY - rail.getBoundingClientRect().top - thumb.offsetHeight / 2);
+    scrollToThumb(
+      e.clientY - rail.getBoundingClientRect().top - thumb.offsetHeight / 2,
+    );
   });
 
   scrollerTarget.addEventListener("scroll", () => {
@@ -55,8 +53,6 @@ if (scrollerTarget && rail && thumb) {
 
   syncThumb();
 }
-
-// more context menu
 
 const moreBtn = document.getElementById("moreBtn");
 const moreMenu = document.getElementById("moreMenu");
@@ -83,8 +79,6 @@ if (moreBtn && moreMenu && backdrop) {
   });
 }
 
-// radio btn handler...
-
 document.querySelectorAll(".tw-list-item").forEach((item) => {
   const radio = item.querySelector('input[type="radio"]');
   if (!radio) return;
@@ -102,9 +96,6 @@ document.querySelectorAll(".tw-list-item").forEach((item) => {
     }
   });
 });
-
-
-// check box handler...
 
 document.querySelectorAll(".tw-list-item").forEach((item) => {
   const chk = item.querySelector('input[type="checkbox"]');
@@ -150,3 +141,89 @@ document.querySelectorAll(".tw-textarea-wrap").forEach((wrap) => {
     dragging = false;
   });
 });
+
+document.querySelectorAll(".tw-slider-wrap").forEach((wrap) => {
+  const slider = wrap.querySelector(".tw-slider");
+  const fill = wrap.querySelector(".tw-slider-wrap-fill");
+  if (!slider || !fill) return;
+
+  const sync = () => {
+    const frac = (slider.value - slider.min) / (slider.max - slider.min);
+    fill.style.width = `calc(8.5px + ${frac} * (100% - 35px))`;
+  };
+
+  slider.addEventListener("input", sync);
+  sync();
+});
+
+const toastEl = document.getElementById("twToast");
+let toastTimer;
+
+function showToast(msg, containerId = null) {
+  if (!toastEl) return;
+
+  const target = containerId ? document.getElementById(containerId) : null;
+
+  if (target) {
+    target.appendChild(toastEl);
+    toastEl.classList.add("tw-toast-container");
+  } else {
+    document.body.appendChild(toastEl);
+    toastEl.classList.remove("tw-toast-container");
+  }
+
+  toastEl.textContent = msg;
+  toastEl.classList.add("is-visible");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove("is-visible"), 1600);
+}
+
+const msgBackdrop = document.getElementById("msgBoxBackdrop");
+const msgText = document.getElementById("msgBoxText");
+const msgIcon = document.getElementById("msgBoxIcon");
+const msgYes = document.getElementById("msgBoxYes");
+const msgNo = document.getElementById("msgBoxNo");
+
+let onConfirmCallback = null;
+
+function openMsgBox(
+  text,
+  { icon = "assets/dialogs/mb_ico_question.png", onYes = null } = {},
+) {
+  if (!msgBackdrop) return;
+  msgText.textContent = text;
+  msgIcon.src = icon;
+  onConfirmCallback = onYes;
+  msgBackdrop.classList.add("is-open");
+}
+
+function closeMsgBox() {
+  if (!msgBackdrop) return;
+  msgBackdrop.classList.remove("is-open");
+  onConfirmCallback = null;
+}
+
+msgYes?.addEventListener("click", () => {
+  if (typeof onConfirmCallback === "function") onConfirmCallback();
+  closeMsgBox();
+});
+
+msgNo?.addEventListener("click", closeMsgBox);
+
+msgBackdrop?.addEventListener("click", (e) => {
+  if (e.target === msgBackdrop) closeMsgBox();
+});
+
+document.getElementById("deleteBtn")?.addEventListener("click", () => {
+  openMsgBox("Delete message?", {
+    icon: "assets/dialogs/mb_ico_question.png",
+    onYes: () => showToast("Message deleted", "pbContainer"),
+  });
+});
+
+function toggleSeg(btn) {
+  btn.parentElement
+    .querySelectorAll("button")
+    .forEach((b) => b.classList.remove("is-active"));
+  btn.classList.add("is-active");
+}

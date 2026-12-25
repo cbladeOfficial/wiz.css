@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="page.css" />
   </head>
   <body bgcolor="black" text="white">
-    <div class="container tw-container">
+    <div class="container tw-container" id="pbContainer">
       <div class="tw-status-bar">
         <div class="tw-sb-left-icons">
           <img class="tw-sb-icon" src="assets/sb-icons/ind_sig_6.png" alt="" />
@@ -301,13 +301,29 @@
           <span>Groups</span><span class="tw-list-arrow"></span>
         </div>
         <div class="tw-menu-item">Favourites</div>
-        <div class="tw-menu-item">Delete</div>
+        <div class="tw-menu-item" id="deleteBtn">Delete</div>
       </div>
 
       <div class="tw-soft-bar tw-soft-bar-3">
         <button class="tw-soft-bar-btn">Create</button>
         <button class="tw-soft-bar-btn">Send</button>
         <button class="tw-soft-bar-btn" id="moreBtn">More</button>
+      </div>
+
+      <div class="tw-msgbox-backdrop" id="msgBoxBackdrop">
+        <div class="tw-msgbox" id="demoMsgBox">
+          <img
+            class="tw-msgbox-icon"
+            id="msgBoxIcon"
+            src="assets/dialogs/mb_ico_question.png"
+            alt=""
+          />
+          <div class="tw-msgbox__text" id="msgBoxText">Delete message?</div>
+          <div class="tw-msgbox__actions">
+            <button class="tw-btn-mb" id="msgBoxYes">Yes</button>
+            <button class="tw-btn-mb" id="msgBoxNo">No</button>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -426,8 +442,8 @@
           ></textarea>
           <span class="tw-textarea-resize-handle"></span>
         </div>
-        <br><br>
-        &nbsp;&nbsp;Check out the buttons!<br>
+        <br /><br />
+        &nbsp;&nbsp;Check out the buttons!<br />
 
         <!-- regular btn -->
         <button class="tw-btn">Save</button>
@@ -452,8 +468,56 @@
 
         <!-- sq btn -->
         <button class="tw-btn-sq">+</button>
-        <br><br><br>
+        <br /><br /><br />
         &nbsp;&nbsp;Alarm volume
+
+        <div class="tw-slider-wrap">
+          <div class="tw-slider-wrap-track"></div>
+          <div class="tw-slider-wrap-fill" id="volFill"></div>
+          <input
+            type="range"
+            name="slider"
+            id="volSlider"
+            class="tw-slider"
+            min="1"
+            max="7"
+            value="5"
+          />
+        </div>
+      </div>
+
+      <div class="tw-soft-bar tw-soft-bar-1">
+        <button class="tw-soft-bar-btn">Back</button>
+      </div>
+    </div>
+    <div
+      class="container tw-container tw-black-theme"
+      style="left: 70% !important"
+      id="alarmsOnly"
+    >
+      <div class="tw-status-bar">
+        <div class="tw-sb-left-icons">
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_sig_0.png" alt="" />
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_bt.png" alt="" />
+        </div>
+        <div class="tw-sb-right-icons">
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_sim.png" alt="" />
+          <img class="tw-sb-icon" src="assets/sb-icons/ind_bat_4.png" alt="" />
+          <div class="tw-sb-value-box tw-sb-yellow">11:23</div>
+        </div>
+      </div>
+      <div class="tw-title-bar tw-blue-bar">Progress Meter</div>
+      <div class="tw-body">
+        &nbsp;&nbsp;<span>&nbsp;&nbsp;Media Playing Seek Bar (Purple)</span>
+        &nbsp;&nbsp;<br />
+        <div class="tw-seekbar" style="margin-top: 5px">
+          <div class="tw-seekbar-fill" style="width: 64%"></div>
+        </div>
+
+        &nbsp;&nbsp;<span>&nbsp;&nbsp;Progress Bar (Blue)</span>
+        <div class="tw-progress" style="margin-top: 5px">
+          <div class="tw-progress-fill" style="width: 55%"></div>
+        </div>
       </div>
 
       <div class="tw-soft-bar tw-soft-bar-1">
@@ -466,14 +530,10 @@
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STILL
       W.I.P.
     </h1>
+
+    <div class="tw-toast" id="twToast"></div>
+
     <script src="script.js"></script>
-    <script>
-      function toggleSeg(btn) {
-        btn.parentElement
-          .querySelectorAll("button")
-          .forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-      }
-    </script>
+    
   </body>
 </html>
