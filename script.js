@@ -284,3 +284,24 @@ document.addEventListener("click", (e) => {
     });
   }
 });
+
+document.querySelectorAll(".tw-search-bar").forEach((bar) => {
+  const input = bar.querySelector("input");
+  const clearBtn = bar.querySelector(".tw-search-bar-clear");
+  if (!input || !clearBtn) return;
+
+  const syncClear = () => {
+    clearBtn.classList.toggle("is-visible", input.value.length > 0);
+  };
+
+  input.addEventListener("input", syncClear);
+
+  clearBtn.addEventListener("click", () => {
+    input.value = "";
+    input.focus();
+    syncClear();
+    input.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+
+  syncClear();
+});

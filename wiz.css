@@ -987,3 +987,30 @@
   background: linear-gradient(180deg, #00488b 0%, #006db4 2.5%, #006db4 100%);
   color: #ffffff;
 }
+
+.tw-search-bar-clear {
+  position: absolute;
+  right: 8px;
+  top: 12px;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  background: transparent;
+  color: #566370;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.tw-search-bar-clear.is-visible {
+  display: flex;
+}
+
+.tw-beige-chk {
+  --chk-off: url("assets/selection/beige_chk_off.png");
+  --chk-on: url("assets/selection/beige_chk_on.png");
+}
