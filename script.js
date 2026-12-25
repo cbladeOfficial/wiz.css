@@ -82,3 +82,23 @@ if (moreBtn && moreMenu && backdrop) {
     });
   });
 }
+
+// radio btn handler...
+
+document.querySelectorAll(".tw-list-item").forEach((item) => {
+  const radio = item.querySelector('input[type="radio"]');
+  if (!radio) return;
+
+  item.addEventListener("click", (e) => {
+    if (e.target === radio) {
+      radio.dataset.wasChecked = radio.checked;
+      return;
+    }
+
+    if (radio.checked) {
+      radio.checked = false;
+    } else {
+      radio.checked = true;
+    }
+  });
+});
