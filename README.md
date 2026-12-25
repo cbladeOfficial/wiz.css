@@ -6,4 +6,4 @@ This is one of my most ambitious projects, and I would love it if you used it an
 
 I will write a guide soon on how to use this framework for your stuff.
 
-<img width="1372" height="641" alt="image" src="https://github.com/user-attachments/assets/e0b7e1ef-3df2-4967-8e30-394e7e2c40c2" />
+<img width="1918" height="772" alt="image" src="https://github.com/user-attachments/assets/15a2dbdf-72f8-4279-972a-0698f144b4a9" />
