@@ -305,3 +305,38 @@ document.querySelectorAll(".tw-search-bar").forEach((bar) => {
 
   syncClear();
 });
+
+const pbSearch = document.getElementById("pbSearch");
+const pbList = pbSearch?.closest(".tw-body")?.querySelector(".tw-list");
+
+if (pbSearch && pbList) {
+  const contacts = Array.from(pbList.querySelectorAll(".tw-list-item"));
+
+  const emptyRow = document.createElement("li");
+  emptyRow.className = "tw-list-item";
+  emptyRow.style.paddingLeft = "34px";
+  emptyRow.style.color = "#5a6572";
+  emptyRow.style.display = "none";
+  emptyRow.textContent = "No matches";
+  pbList.appendChild(emptyRow);
+
+  const filterContacts = () => {
+    const query = pbSearch.value.trim().toLowerCase();
+    let visibleCount = 0;
+
+    contacts.forEach((item) => {
+      const name =
+        item.querySelector(".tw-list__title")?.textContent || item.textContent;
+      const match = name.toLowerCase().includes(query);
+      item.style.display = match ? "" : "none";
+      if (match) visibleCount++;
+    });
+
+    emptyRow.style.display = visibleCount === 0 ? "flex" : "none";
+    pbList.scrollTop = 0;
+
+    pbList.dispatchEvent(new Event("scroll"));
+  };
+
+  pbSearch.addEventListener("input", filterContacts);
+}
