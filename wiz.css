@@ -1014,3 +1014,23 @@
   --chk-off: url("assets/input2/beige_chk_off.png");
   --chk-on: url("assets/input2/beige_chk_on.png");
 }
+
+.tw-btn-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 8px;
+}
+
+.tw-btn-section-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}
+
+.tw-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}

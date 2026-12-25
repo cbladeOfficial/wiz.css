@@ -472,32 +472,30 @@
           <span class="tw-textarea-resize-handle"></span>
         </div>
         <br /><br />
-        &nbsp;&nbsp;Check out the buttons!<br />
+        <div class="tw-btn-section">
+          <div class="tw-btn-section-title">Check out the buttons!</div>
 
-        <!-- regular btn -->
-        <button class="tw-btn">Save</button>
+          <!-- Standard row (Save + Cancel share width or stay natural size) -->
+          <div class="tw-btn-row">
+            <button class="tw-btn">Save</button>
+            <button class="tw-btn">Cancel</button>
+          </div>
 
-        <!-- btn rows -->
-        <div class="tw-btn-row">
-          <button class="tw-btn">Save</button>
-          <button class="tw-btn">Cancel</button>
+          <!-- Segmented toggle (On / Off) -->
+          <div class="tw-seg-group">
+            <button class="tw-btn-pill is-active" onclick="toggleSeg(this)">
+              On
+            </button>
+            <button class="tw-btn-pill" onclick="toggleSeg(this)">Off</button>
+          </div>
+
+          <!-- Misc buttons grouped cleanly on one line -->
+          <div class="tw-btn-row">
+            <button class="tw-btn-mb">OK</button>
+            <button class="tw-btn-steel">Options</button>
+            <button class="tw-btn-sq">+</button>
+          </div>
         </div>
-
-        <!-- dialog or message box btn -->
-        <button class="tw-btn-mb">OK</button>
-
-        <!-- pill / segmented btns -->
-        <div class="tw-seg-group">
-          <button class="tw-btn-pill is-active">On</button>
-          <button class="tw-btn-pill">Off</button>
-        </div>
-
-        <!-- steel btn -->
-        <button class="tw-btn-steel">Options</button>
-
-        <!-- sq btn -->
-        <button class="tw-btn-sq">+</button>
-        <br /><br /><br />
         &nbsp;&nbsp;Alarm volume
 
         <div class="tw-slider-wrap">
