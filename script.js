@@ -123,3 +123,30 @@ document.querySelectorAll(".tw-list-item").forEach((item) => {
     }
   });
 });
+
+document.querySelectorAll(".tw-textarea-wrap").forEach((wrap) => {
+  const handle = wrap.querySelector(".tw-textarea-resize-handle");
+  if (!handle) return;
+
+  let dragging = false;
+  let startY = 0;
+  let startH = 0;
+
+  handle.addEventListener("pointerdown", (e) => {
+    dragging = true;
+    startY = e.clientY;
+    startH = wrap.offsetHeight;
+    handle.setPointerCapture(e.pointerId);
+    e.preventDefault();
+  });
+
+  handle.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    const nextH = Math.max(52, startH + (e.clientY - startY));
+    wrap.style.height = `${nextH}px`;
+  });
+
+  handle.addEventListener("pointerup", () => {
+    dragging = false;
+  });
+});

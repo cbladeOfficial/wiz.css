@@ -379,6 +379,7 @@
     <div
       class="container tw-container tw-black-theme"
       style="left: 50% !important"
+      id="alarmsOnly"
     >
       <div class="tw-status-bar">
         <div class="tw-sb-left-icons">
@@ -394,24 +395,65 @@
       <div class="tw-title-bar">Alarms</div>
       <div class="tw-body">
         <li class="tw-list-item">
-            <span style="width: 100%">Alarm on weekends</span
-            ><input
-              type="checkbox"
-              name="alarm"
-              class="tw-chk"
-              value="alarm"
-            />
-          </li>
-          <li class="tw-list-item">
-            <span style="width: 100%">Framed Checkbox?</span
-            ><input
-              type="checkbox"
-              name="alarm"
-              class="tw-chk tw-framed"
-              value="alarm"
-            />
-          </li>
-        
+          <span style="width: 100%">Alarm on weekends</span
+          ><input type="checkbox" name="alarm" class="tw-chk" value="alarm" />
+        </li>
+        <li class="tw-list-item">
+          <span style="width: 100%">Framed Checkbox?</span
+          ><input
+            type="checkbox"
+            name="alarm"
+            class="tw-chk tw-framed"
+            value="alarm"
+          />
+        </li>
+        <input type="text" class="tw-input" placeholder="Enter alarm name" />
+        <input
+          type="text"
+          class="tw-input-beige"
+          placeholder="Enter alarm name, but in BEIGE..."
+        />
+        <div class="tw-textarea-wrap">
+          <textarea
+            class="tw-textarea"
+            placeholder="Enter notes, currently buggy, but scroll down."
+          ></textarea>
+        </div>
+        <div class="tw-textarea-wrap">
+          <textarea
+            class="tw-textarea tw-white-textarea"
+            placeholder="Enter notes, but in BEIGE..."
+          ></textarea>
+          <span class="tw-textarea-resize-handle"></span>
+        </div>
+        <br><br>
+        &nbsp;&nbsp;Check out the buttons!<br>
+
+        <!-- regular btn -->
+        <button class="tw-btn">Save</button>
+
+        <!-- btn rows -->
+        <div class="tw-btn-row">
+          <button class="tw-btn">Save</button>
+          <button class="tw-btn">Cancel</button>
+        </div>
+
+        <!-- dialog or message box btn -->
+        <button class="tw-btn-mb">OK</button>
+
+        <!-- pill / segmented btns -->
+        <div class="tw-seg-group">
+          <button class="tw-btn-pill is-active">On</button>
+          <button class="tw-btn-pill">Off</button>
+        </div>
+
+        <!-- steel btn -->
+        <button class="tw-btn-steel">Options</button>
+
+        <!-- sq btn -->
+        <button class="tw-btn-sq">+</button>
+        <br><br><br>
+        &nbsp;&nbsp;Alarm volume
       </div>
 
       <div class="tw-soft-bar tw-soft-bar-1">
@@ -420,8 +462,9 @@
     </div>
     <h1 style="top: 50%; left: 100%">
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WIZ.CSS,
-      <br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STILL W.I.P.
+      <br />
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STILL
+      W.I.P.
     </h1>
     <script src="script.js"></script>
     <script>
