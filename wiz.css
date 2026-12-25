@@ -7,6 +7,13 @@
   --search-bar: url("assets/inputs/pb_search_red.png");
   --radio-off: url("assets/input2/radio.png");
   --radio-on: url("assets/input2/radio_off.png");
+  --radio-act: url("assets/input2/radio_active.png");
+  --radio-off: url("assets/input2/radio.png");
+  --radio-on: url("assets/input2/radio_off.png");
+  --chk-off: url("assets/input2/chk_off.png");
+  --chk-on: url("assets/input2/chk_checked_off.png");
+  --chk-off-framed: url("assets/input2/chk_framed_off.png");
+  --chk-on-framed: url("assets/input2/chk_framed_on.png");
 }
 
 @font-face {
@@ -389,7 +396,8 @@
   display: block;
 }
 
-.tw-list-item:active, .tw-menu-item:active {
+.tw-list-item:active,
+.tw-menu-item:active {
   background: url("assets/lv_pressed.png");
   color: white;
 }
@@ -436,14 +444,16 @@
   width: 7px;
   height: 12px;
   flex-shrink: 0;
-  background: url("assets/buttons/menu_arrow_off.png") center / contain no-repeat;
+  background: url("assets/buttons/menu_arrow_off.png") center / contain
+    no-repeat;
 }
 
 .tw-list-arrow:active {
   background: url("assets/buttons/menu_arrow_on.png") center / contain no-repeat;
 }
 
-.tw-radio-label {
+.tw-radio-label,
+.tw-chk-label {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -456,8 +466,8 @@
   appearance: none;
   -webkit-appearance: none;
   margin: 0;
-  width: 24px;  /* match your texture width */
-  height: 24px; /* match your texture height */
+  width: 24px;
+  height: 24px;
   flex-shrink: 0;
   border: 0;
   background: var(--radio-off) center / 100% 100% no-repeat;
@@ -471,4 +481,32 @@
 .tw-radio:focus-visible {
   outline: 1px dotted #7f8791;
   outline-offset: 2px;
+}
+
+.tw-chk {
+  appearance: none;
+  -webkit-appearance: none;
+  margin: 0;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--chk-off) center / 100% 100% no-repeat;
+  cursor: pointer;
+}
+
+.tw-chk:checked {
+  background-image: var(--chk-on);
+}
+
+.tw-chk:focus-visible {
+  outline: 1px dotted #7f8791;
+  outline-offset: 2px;
+}
+
+.tw-framed {
+  --radio-on: url("assets/input2/radio_framed_on.png");
+  --radio-off: url("assets/input2/radio_framed_off.png");
+  --chk-off: url("assets/input2/chk_framed_off.png");
+  --chk-on: url("assets/input2/chk_framed_on.png");
 }

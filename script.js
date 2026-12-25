@@ -102,3 +102,24 @@ document.querySelectorAll(".tw-list-item").forEach((item) => {
     }
   });
 });
+
+
+// check box handler...
+
+document.querySelectorAll(".tw-list-item").forEach((item) => {
+  const chk = item.querySelector('input[type="checkbox"]');
+  if (!chk) return;
+
+  item.addEventListener("click", (e) => {
+    if (e.target === chk) {
+      chk.dataset.wasChecked = chk.checked;
+      return;
+    }
+
+    if (chk.checked) {
+      chk.checked = false;
+    } else {
+      chk.checked = true;
+    }
+  });
+});
