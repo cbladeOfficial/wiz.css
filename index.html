@@ -21,7 +21,19 @@
           <div class="tw-sb-value-box tw-sb-yellow">12:45</div>
         </div>
       </div>
-      <div class="tw-title-bar">Phonebook</div>
+      <div class="tw-title-bar">
+        <div class="tw-title-bar-slot-left">
+          <button class="tw-hdr-btn" aria-label="Up">
+            <img src="assets/buttons/mf_hdr_up_off.png" alt="Up" />
+          </button>
+        </div>
+        <span>Phonebook</span>
+        <div class="tw-title-bar-slot-right">
+          <button class="tw-hdr-btn" aria-label="Grid">
+            <img src="assets/buttons/mf_hdr_grid_off.png" alt="Grid" />
+          </button>
+        </div>
+      </div>
       <div class="tw-body">
         <div class="tw-search-bar">
           <input
@@ -518,8 +530,23 @@
         <div class="tw-progress" style="margin-top: 5px">
           <div class="tw-progress-fill" style="width: 55%"></div>
         </div>
-      </div>
 
+        &nbsp;&nbsp;<span>&nbsp;&nbsp;Type of Progress</span> &nbsp;&nbsp;<br />
+        <div class="tw-combo">
+          <span class="tw-combo-cap"></span>
+          <span class="tw-combo-face">Download</span>
+          <span class="tw-combo-arrow"></span>
+          <div class="tw-combo-menu">
+            <div class="tw-combo-opt is-selected">Download</div>
+            <div class="tw-combo-opt">Upload</div>
+          </div>
+        </div>
+      </div>
+      <div class="tw-toolbar">
+        <button class="tw-toolbar-btn">Reply</button>
+        <button class="tw-toolbar-btn">Forward</button>
+        <button class="tw-toolbar-btn">Delete</button>
+      </div>
       <div class="tw-soft-bar tw-soft-bar-1">
         <button class="tw-soft-bar-btn">Back</button>
       </div>
@@ -534,6 +561,5 @@
     <div class="tw-toast" id="twToast"></div>
 
     <script src="script.js"></script>
-    
   </body>
 </html>

@@ -227,3 +227,60 @@ function toggleSeg(btn) {
     .forEach((b) => b.classList.remove("is-active"));
   btn.classList.add("is-active");
 }
+
+document.querySelectorAll(".tw-combo").forEach((combo) => {
+  const face = combo.querySelector(".tw-combo-face");
+  const opts = combo.querySelectorAll(".tw-combo-opt");
+
+  combo.addEventListener("click", (e) => {
+    const opt = e.target.closest(".tw-combo-opt");
+    if (opt) {
+      opts.forEach((o) => o.classList.remove("is-selected"));
+      opt.classList.add("is-selected");
+      if (face) face.textContent = opt.textContent;
+      combo.classList.remove("is-open", "open-up");
+      return;
+    }
+
+    document.querySelectorAll(".tw-combo.is-open").forEach((other) => {
+      if (other !== combo) other.classList.remove("is-open", "open-up");
+    });
+
+    const willOpen = !combo.classList.contains("is-open");
+    combo.classList.toggle("is-open", willOpen);
+
+    if (willOpen) {
+      const menu = combo.querySelector(".tw-combo-menu");
+      const container = combo.closest(".tw-body") || document.documentElement;
+      const comboRect = combo.getBoundingClientRect();
+      const containerRect = container.getBoundingClientRect();
+
+      const spaceBelow = containerRect.bottom - comboRect.bottom;
+      const spaceAbove = comboRect.top - containerRect.top;
+      const menuHeight = menu ? menu.offsetHeight : 0;
+
+      combo.classList.toggle(
+        "open-up",
+        spaceBelow < menuHeight && spaceAbove > spaceBelow,
+      );
+    } else {
+      combo.classList.remove("open-up");
+    }
+  });
+});
+
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".tw-combo")) {
+    document.querySelectorAll(".tw-combo.is-open").forEach((c) => {
+      c.classList.remove("is-open", "open-up");
+    });
+  }
+});
+
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".tw-combo")) {
+    document.querySelectorAll(".tw-combo.is-open").forEach((c) => {
+      c.classList.remove("is-open");
+    });
+  }
+});
