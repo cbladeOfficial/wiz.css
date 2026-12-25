@@ -1011,6 +1011,6 @@
 }
 
 .tw-beige-chk {
-  --chk-off: url("assets/selection/beige_chk_off.png");
-  --chk-on: url("assets/selection/beige_chk_on.png");
+  --chk-off: url("assets/input2/beige_chk_off.png");
+  --chk-on: url("assets/input2/beige_chk_on.png");
 }
