@@ -7,9 +7,28 @@
     <link rel="stylesheet" href="../dist/wiz.css" />
 </head>
 <body bgcolor="black">
-    <div class="tw-container tw-red-theme">
-        <div class="tw-status-bar"></div>
+    <div class="tw-container tw-red-theme" id="calcApp">
+        <div class="tw-status-bar">
+            <div class="tw-sb-left-icons">
+                <img src="../dist/assets/sb-icons/ind_sig_6.png" class="tw-sb-icon">
+                <img src="../dist/assets/sb-icons/ind_3g.png" class="tw-sb-icon">
+            </div>
+            <div class="tw-sb-right-icons">
+                <img src="../dist/assets/sb-icons/ind_sim.png" class="tw-sb-icon">
+                <img src="../dist/assets/sb-icons/ind_bat_5.png" class="tw-sb-icon">
+                <div class="tw-sb-value-box tw-sb-yellow">10:38</div>
+            </div>
+        </div>
+        <div class="tw-title-bar">Calculator</div>
+        <div class="tw-body calc-body" id="calcBody">
+
+        </div>
+        <div class="tw-soft-bar tw-soft-bar-2">
+            <button class="tw-soft-bar-btn" id="copyBtn">Copy</button>
+            <button class="tw-soft-bar-btn" id="backBtn">Back</button>
+        </div>
     </div>
+    <div class="tw-toast" id="twToast"></div>
     <script src="../dist/wiz.js"></script>
 </body>
 </html>

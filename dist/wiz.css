@@ -91,6 +91,7 @@
   overflow-x: hidden;
   padding-bottom: 0;
   scrollbar-width: none;
+  background-color: white;
 }
 
 .tw-title-bar {
