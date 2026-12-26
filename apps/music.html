@@ -8,18 +8,39 @@
     <link rel="stylesheet" href="music.css" />
   </head>
   <body bgcolor="black">
-    <div class="tw-container tw-green-theme" id="musicApp" style="top:50%;left:50%;transform: translate(-50%,40%);">
+    <div
+      class="tw-container tw-green-theme"
+      id="musicApp"
+      style="top: 50%; left: 50%; transform: translate(-50%, 40%)"
+    >
       <div class="tw-status-bar">
         <div class="tw-sb-left-icons">
-          <img src="../dist/assets/sb-icons/ind_sig_6.png" class="tw-sb-icon" />
-          <img src="../dist/assets/sb-icons/ind_edge.png" class="tw-sb-icon" />
+          <img
+            src="../dist/assets/sb-icons/ind_sig_6.png"
+            class="tw-sb-icon"
+            alt=""
+          />
+          <img
+            src="../dist/assets/sb-icons/ind_edge.png"
+            class="tw-sb-icon"
+            alt=""
+          />
         </div>
         <div class="tw-sb-right-icons">
-          <img src="../dist/assets/sb-icons/ind_sim.png" class="tw-sb-icon" />
-          <img src="../dist/assets/sb-icons/ind_bat_5.png" class="tw-sb-icon" />
+          <img
+            src="../dist/assets/sb-icons/ind_sim.png"
+            class="tw-sb-icon"
+            alt=""
+          />
+          <img
+            src="../dist/assets/sb-icons/ind_bat_5.png"
+            class="tw-sb-icon"
+            alt=""
+          />
           <div class="tw-sb-value-box tw-sb-yellow">05:22</div>
         </div>
       </div>
+
       <div class="tw-title-bar">
         <div class="tw-title-bar-slot-left">
           <button class="tw-hdr-btn" id="btnOpenLib" aria-label="Library">
@@ -37,13 +58,187 @@
         </div>
         <span>Music player</span>
       </div>
-      <div class="tw-body mp-body"></div>
+
+      <div class="tw-body mp-body">
+        <div class="mp-np-stage">
+          <!-- 1. Album Art + Track Metadata -->
+          <div class="mp-hero-row">
+            <div
+              class="mp-art-frame"
+              id="mpArtFrame"
+              title="Tap to play/pause..."
+            >
+              <img
+                class="mp-art-img"
+                id="mpArtImg"
+                src="../dist/assets/icons/music/mp_art_default.png"
+                alt="Album art"
+              />
+            </div>
+            <div class="mp-meta">
+              <div class="mp-meta-marquee">
+                <span class="mp-meta-title" id="mpTitle">Unknown track</span>
+              </div>
+              <div class="mp-meta-line mp-meta-line-album" id="mpAlbum">
+                Unknown album
+              </div>
+              <div class="mp-meta-line mp-meta-line-artist" id="mpArtist">
+                Unknown artist
+              </div>
+              <div class="mp-meta-index">
+                <span id="mpIndexText">0/0</span>
+                <span class="mp-meta-stars" id="mpStarsBadge"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mp-sp-a"></div>
+
+          <!-- 2. Mode Strip: [EQ | Repeat | Shuffle] -->
+          <div class="mp-mode-row">
+            <button
+              type="button"
+              class="mp-mode-btn"
+              id="btnEq"
+              title="Equalizer preset"
+            >
+              <img
+                class="is-off"
+                id="mpEqOff"
+                src="../dist/assets/icons/music/mp_eq_norm_off.png"
+                alt="EQ"
+              />
+              <img
+                class="is-on"
+                id="mpEqOn"
+                src="../dist/assets/icons/music/mp_eq_norm_on.png"
+                alt=""
+              />
+            </button>
+            <button
+              type="button"
+              class="mp-mode-btn"
+              id="btnRepeat"
+              title="Repeat mode"
+            >
+              <img
+                class="is-off"
+                id="mpRepOff"
+                src="../dist/assets/icons/music/mp_rep_all.png"
+                alt="Repeat"
+              />
+              <img
+                class="is-on"
+                id="mpRepOn"
+                src="../dist/assets/icons/music/mp_rep_all_on.png"
+                alt=""
+              />
+            </button>
+            <button
+              type="button"
+              class="mp-mode-btn"
+              id="btnShuffle"
+              title="Shuffle"
+            >
+              <img
+                class="is-off"
+                id="mpShufOff"
+                src="../dist/assets/icons/music/mp_shuf_off.png"
+                alt="Shuffle"
+              />
+              <img
+                class="is-on"
+                id="mpShufOn"
+                src="../dist/assets/icons/music/mp_shuf_off_on.png"
+                alt=""
+              />
+            </button>
+          </div>
+
+          <div class="mp-sp-b"></div>
+
+          <!-- 3. Seek Bar + Timestamps -->
+          <div class="mp-seek-hit" id="mpSeekHit" title="Drag or click to seek">
+            <div class="mp-seek-rail">
+              <div class="mp-seek-fill" id="mpSeekFill"></div>
+              <div class="mp-seek-cap" id="mpSeekCap"></div>
+            </div>
+          </div>
+          <div class="mp-time-row">
+            <span class="mp-time-elapsed" id="mpTimeElapsed">00:00</span>
+            <span class="mp-time-total" id="mpTimeTotal">00:00</span>
+          </div>
+
+          <div class="mp-sp-c"></div>
+
+          <!-- 4. Circular Transport Buttons -->
+          <div class="mp-ctrl-row">
+            <button
+              type="button"
+              class="tw-circle-btn"
+              id="btnPrev"
+              title="Previous"
+            >
+              <img
+                class="is-off"
+                src="../dist/assets/buttons/circular/music/mp_circ_prev_off.png"
+                alt="Previous"
+              />
+              <img
+                class="is-on"
+                src="../dist/assets/buttons/circular/music/mp_circ_prev_on.png"
+                alt=""
+              />
+            </button>
+            <button
+              type="button"
+              class="tw-circle-btn"
+              id="btnPlayPause"
+              title="Play / Pause"
+            >
+              <img
+                class="is-off"
+                id="mpPlayOff"
+                src="../dist/assets/buttons/circular/music/mp_circ_play_off.png"
+                alt="Play"
+              />
+              <img
+                class="is-on"
+                id="mpPlayOn"
+                src="../dist/assets/buttons/circular/music/mp_circ_play_on.png"
+                alt=""
+              />
+            </button>
+            <button
+              type="button"
+              class="tw-circle-btn"
+              id="btnNext"
+              title="Next"
+            >
+              <img
+                class="is-off"
+                src="../dist/assets/buttons/circular/music/mp_circ_next_off.png"
+                alt="Next"
+              />
+              <img
+                class="is-on"
+                src="../dist/assets/buttons/circular/music/mp_circ_next_on.png"
+                alt=""
+              />
+            </button>
+          </div>
+
+          <div class="mp-sp-d"></div>
+        </div>
+      </div>
+
       <div class="tw-soft-bar tw-soft-bar-3">
         <button class="tw-soft-bar-btn" id="btnNpSetAs">Set as</button>
         <button class="tw-soft-bar-btn" id="btnNpSendVia">Send via</button>
         <button class="tw-soft-bar-btn" id="btnNpMore">More</button>
       </div>
     </div>
+
     <div class="tw-toast" id="twToast"></div>
     <script src="../dist/wiz.js"></script>
   </body>
