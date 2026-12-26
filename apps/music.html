@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>wiz.css Music player</title>
+    <link rel="stylesheet" href="../dist/wiz.css" />
+    <link rel="stylesheet" href="music.css" />
+  </head>
+  <body bgcolor="black">
+    <div class="tw-container tw-green-theme" id="musicApp" style="top:50%;left:50%;transform: translate(-50%,40%);">
+      <div class="tw-status-bar">
+        <div class="tw-sb-left-icons">
+          <img src="../dist/assets/sb-icons/ind_sig_6.png" class="tw-sb-icon" />
+          <img src="../dist/assets/sb-icons/ind_edge.png" class="tw-sb-icon" />
+        </div>
+        <div class="tw-sb-right-icons">
+          <img src="../dist/assets/sb-icons/ind_sim.png" class="tw-sb-icon" />
+          <img src="../dist/assets/sb-icons/ind_bat_5.png" class="tw-sb-icon" />
+          <div class="tw-sb-value-box tw-sb-yellow">05:22</div>
+        </div>
+      </div>
+      <div class="tw-title-bar">
+        <div class="tw-title-bar-slot-left">
+          <button class="tw-hdr-btn" id="btnOpenLib" aria-label="Library">
+            <img
+              src="../dist/assets/buttons/mp_hdr_lib_off.png"
+              alt="Library"
+            />
+          </button>
+          <button class="tw-hdr-btn" id="btnOpenPlist" aria-label="All tracks">
+            <img
+              src="../dist/assets/buttons/mp_hdr_plist_off.png"
+              alt="Playlist"
+            />
+          </button>
+        </div>
+        <span>Music player</span>
+      </div>
+      <div class="tw-body mp-body"></div>
+      <div class="tw-soft-bar tw-soft-bar-3">
+        <button class="tw-soft-bar-btn" id="btnNpSetAs">Set as</button>
+        <button class="tw-soft-bar-btn" id="btnNpSendVia">Send via</button>
+        <button class="tw-soft-bar-btn" id="btnNpMore">More</button>
+      </div>
+    </div>
+    <div class="tw-toast" id="twToast"></div>
+    <script src="../dist/wiz.js"></script>
+  </body>
+</html>
