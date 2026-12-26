@@ -1,3 +1,14 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: #0d0f12;
+  font-family: "Helvesegoe", "Segoe UI", Arial, sans-serif;
+}
+
 .tw-title-bar {
   position: relative;
   justify-content: flex-start;
@@ -21,6 +32,15 @@
   text-overflow: ellipsis;
 }
 
+.mp-body {
+  padding: 0;
+  gap: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+}
+
 .mp-np-stage {
   flex: 1 1 auto;
   display: flex;
@@ -31,13 +51,14 @@
   position: relative;
 }
 
-/* 1. Hero Row */
 .mp-hero-row {
   display: flex;
   align-items: center;
   padding: 0 10px;
   gap: 12px;
   flex-shrink: 0;
+  width: 100%;
+  overflow: hidden;
 }
 
 .mp-art-frame {
@@ -58,14 +79,16 @@
 }
 
 .mp-meta {
-  flex: 1 1 auto;
+  flex: 1 1 0;
   min-width: 0;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-.mp-meta-marquee-clip {
+.mp-meta-marquee {
+  display: block;
   width: 100%;
   overflow: hidden;
   white-space: nowrap;
@@ -78,6 +101,26 @@
   font-weight: 700;
   line-height: 1.15;
   white-space: nowrap;
+  will-change: transform;
+}
+
+.mp-meta-title.is-marquee {
+  padding-right: 16px;
+  animation: mp-marquee var(--marquee-dur, 7s) linear infinite;
+}
+
+@keyframes mp-marquee {
+  0%,
+  15% {
+    transform: translateX(0);
+  }
+  50%,
+  65% {
+    transform: translateX(var(--marquee-dist, -40px));
+  }
+  100% {
+    transform: translateX(0);
+  }
 }
 
 .mp-meta-line {
@@ -88,10 +131,12 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.mp-meta-line--album {
+
+.mp-meta-line-album {
   margin-top: 3px;
 }
-.mp-meta-line--artist {
+
+.mp-meta-line-artist {
   margin-top: 2px;
 }
 
@@ -105,7 +150,12 @@
   gap: 6px;
 }
 
-/* Proportional vertical spacers */
+.mp-meta-stars {
+  font-size: 11px;
+  color: #9b59b6;
+  letter-spacing: 0.5px;
+}
+
 .mp-sp-a {
   flex: 0.7 1 0;
 }
@@ -119,7 +169,6 @@
   flex: 0.35 1 0;
 }
 
-/* 2. Mode Strip */
 .mp-mode-row {
   display: flex;
   align-items: center;
@@ -140,12 +189,14 @@
   flex-shrink: 0;
   display: block;
 }
+
 .mp-mode-btn img {
   width: 72px;
   height: 35px;
   display: block;
   pointer-events: none;
 }
+
 .mp-mode-btn img.is-on {
   display: none;
 }
@@ -156,7 +207,6 @@
   display: block;
 }
 
-/* 3. Seek Bar + Timestamps */
 .mp-seek-hit {
   position: relative;
   width: 240px;
@@ -166,6 +216,10 @@
   cursor: pointer;
   touch-action: none;
   flex-shrink: 0;
+}
+
+.mp-seek-hit.is-disabled {
+  cursor: default;
 }
 
 .mp-seek-rail {
@@ -208,14 +262,15 @@
   line-height: 1.1;
   flex-shrink: 0;
 }
+
 .mp-time-elapsed {
   color: #9c72ae;
 }
+
 .mp-time-total {
   color: #9ea5af;
 }
 
-/* 4. Circular Transport Buttons */
 .mp-ctrl-row {
   display: flex;
   align-items: center;
@@ -232,13 +287,17 @@
   border: 0;
   background: transparent;
   cursor: pointer;
+  flex-shrink: 0;
+  display: block;
 }
+
 .tw-circle-btn img {
   width: 100%;
   height: 100%;
   display: block;
   pointer-events: none;
 }
+
 .tw-circle-btn img.is-on {
   display: none;
 }
