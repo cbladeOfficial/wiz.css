@@ -83,12 +83,46 @@
   --icon-on: url("../dist/assets/buttons/calculator/calc_op_parens_on.png");
 }
 
+.calc-body {
+  padding: 0;
+  gap: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+}
+
 .calc-display {
-  height: 100%;
+  flex: 1 1 0;
+  min-height: 0;
   width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   text-align: right;
-  padding: 5px;
+  padding: 4px 8px;
   font-size: 20pt;
   color: #006dbd;
   font-weight: 900;
+  overflow: hidden;
+  border-bottom: 1px solid #b4b2b4;
+}
+
+.calc-expr {
+  font-size: 24px;
+  line-height: 1.2;
+  min-height: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.calc-value {
+  font-size: 24px;
+  line-height: 1.15;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
