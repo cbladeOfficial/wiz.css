@@ -1,0 +1,94 @@
+.calc-grid {
+  width: 240px;
+  height: 220px;
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  background: url("../dist/assets/buttons/calculator/calc_keypad_grid_240x220.png")
+    center / 240px 220px no-repeat;
+}
+
+.calc-key {
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: #14181f;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Pressed state for normal number keys (59x43) */
+.calc-key:active {
+  background-image: url("../dist/assets/buttons/calculator/calc_key_press_59x43.png");
+  background-size: 100% 100%;
+  color: #ffffff;
+}
+
+/* Double-wide Equals key (119x42) */
+.calc-eq {
+  grid-column: span 2;
+  background-image: url("../dist/assets/buttons/calculator/calc_op_eq_off.png");
+}
+.calc-eq:active {
+  background-image:
+    url("../dist/assets/buttons/calculator/calc_op_eq_on.png"),
+    url("../dist/assets/buttons/calculator/calc_key_press_119x42.png");
+  background-size:
+    auto,
+    100% 100%;
+}
+
+/* Operator icons */
+.calc-op {
+  background-image: var(--icon-off);
+}
+.calc-op:active {
+  background-image:
+    var(--icon-on),
+    url("../dist/assets/buttons/calculator/calc_key_press_60x43.png");
+  background-size:
+    auto,
+    100% 100%;
+}
+
+.op-add {
+  --icon-off: url("../dist/assets/buttons/calculator/calc_op_add_off.png");
+  --icon-on: url("../dist/assets/buttons/calculator/calc_op_add_on.png");
+}
+.op-sub {
+  --icon-off: url("../dist/assets/buttons/calculator/calc_op_sub_off.png");
+  --icon-on: url("../dist/assets/buttons/calculator/calc_op_sub_on.png");
+}
+.op-mul {
+  --icon-off: url("../dist/assets/buttons/calculator/calc_op_mul_off.png");
+  --icon-on: url("../dist/assets/buttons/calculator/calc_op_mul_on.png");
+}
+.op-div {
+  --icon-off: url("../dist/assets/buttons/calculator/calc_op_div_off.png");
+  --icon-on: url("../dist/assets/buttons/calculator/calc_op_div_on.png");
+}
+.op-dot {
+  --icon-off: url("../dist/assets/buttons/calculator/calc_op_dot_off.png");
+  --icon-on: url("../dist/assets/buttons/calculator/calc_op_dot_on.png");
+}
+.op-parens {
+  --icon-off: url("../dist/assets/buttons/calculator/calc_op_parens_off.png");
+  --icon-on: url("../dist/assets/buttons/calculator/calc_op_parens_on.png");
+}
+
+.calc-display {
+  height: 100%;
+  width: 100%;
+  text-align: right;
+  padding: 5px;
+  font-size: 20pt;
+  color: #006dbd;
+  font-weight: 900;
+}

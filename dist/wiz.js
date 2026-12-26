@@ -89,9 +89,7 @@ document.querySelectorAll(".tw-list-item").forEach((item) => {
       return;
     }
 
-    if (radio.checked) {
-      radio.checked = false;
-    } else {
+    if (!radio.checked) {
       radio.checked = true;
     }
   });
