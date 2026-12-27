@@ -44,6 +44,16 @@
     },
   ];
 
+  const LIBRARY_CATEGORIES = [
+    { id: "all", label: "All tracks" },
+    { id: "playlists", label: "Playlists" },
+    { id: "recent", label: "Recently played" },
+    { id: "most", label: "Most played" },
+    { id: "artists", label: "Artists" },
+    { id: "albums", label: "Albums" },
+    { id: "genres", label: "Genres" },
+  ];
+
   let TRACKS = [];
 
   const state = {
@@ -55,13 +65,34 @@
     isScrubbing: false,
   };
 
+  let tlState = {
+    mode: "all",
+    title: "All tracks",
+    groupKey: null,
+    prevMode: null,
+  };
+
   const $ = (id) => document.getElementById(id);
   const audioEl = $("mpAudio");
   const fileInput = $("mpFileInput");
   const appEl = $("musicApp");
 
+  const views = {
+    nowPlaying: $("mpViewNowPlaying"),
+    library: $("mpViewLibrary"),
+    trackList: $("mpViewTrackList"),
+  };
+
   function toast(msg) {
     if (typeof showToast === "function") showToast(msg, "musicApp");
+  }
+
+  function escapeHtmlSafe(str) {
+    if (window.wiz?.escapeHtml) return window.wiz.escapeHtml(str);
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
   }
 
   function formatTime(sec) {
@@ -69,6 +100,29 @@
     const s = Math.floor(sec);
     const m = Math.floor(s / 60);
     return `${String(m).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+  }
+
+  function parseJumpTimeSec(raw) {
+    const s = (raw || "").trim();
+    if (!s) return null;
+    if (s.includes(":")) {
+      const parts = s.split(":");
+      if (parts.length !== 2) return null;
+      const mins = parseInt(parts[0].trim(), 10);
+      const secs = parseInt(parts[1].trim(), 10);
+      if (
+        Number.isNaN(mins) ||
+        Number.isNaN(secs) ||
+        mins < 0 ||
+        secs < 0 ||
+        secs > 59
+      ) {
+        return null;
+      }
+      return mins * 60 + secs;
+    }
+    const only = parseInt(s, 10);
+    return Number.isNaN(only) || only < 0 ? null : only;
   }
 
   function getDuration() {
@@ -83,10 +137,10 @@
   }
 
   function extractArtUrl(picture) {
-    if (!picture || !picture.data || !picture.format) return null;
+    if (!picture || !picture.data) return null;
     const mime = picture.format || picture.type || "image/jpeg";
     const bytes = new Uint8Array(picture.data);
-    const blob = new Blob([bytes], { type: picture.format });
+    const blob = new Blob([bytes], { type: mime });
     return URL.createObjectURL(blob);
   }
 
@@ -96,7 +150,8 @@
       probe.preload = "metadata";
       probe.src = objectUrl;
       const done = (val) => {
-        probe.src = "";
+        probe.removeAttribute("src");
+        probe.load();
         resolve(Number.isFinite(val) && val > 0 ? val : 0);
       };
       probe.addEventListener("loadedmetadata", () => done(probe.duration), {
@@ -142,6 +197,157 @@
         },
       });
     });
+  }
+
+  function showView(name) {
+    Object.entries(views).forEach(([key, el]) => {
+      if (el) el.hidden = key !== name;
+    });
+    if (typeof closeOverlays === "function") closeOverlays();
+  }
+
+  function getCategoryCount(catId) {
+    if (catId === "all") return TRACKS.length;
+    if (catId === "artists") {
+      return new Set(TRACKS.map((t) => t.artist || "Unknown artist")).size;
+    }
+    if (catId === "albums") {
+      return new Set(TRACKS.map((t) => t.album || "Unknown album")).size;
+    }
+    if (catId === "genres") {
+      return new Set(TRACKS.map((t) => t.genre || "Music")).size;
+    }
+    return 0;
+  }
+
+  function renderLibrary() {
+    const listEl = $("mpLibList");
+    if (!listEl) return;
+    listEl.innerHTML = "";
+
+    LIBRARY_CATEGORIES.forEach((cat) => {
+      const li = document.createElement("li");
+      li.className = "tw-list-item mp-lib-row";
+      const count = getCategoryCount(cat.id);
+
+      li.innerHTML = `
+        <div class="mp-lib-left">
+          <span class="mp-lib-label">${escapeHtmlSafe(cat.label)}</span>
+        </div>
+        <span class="mp-lib-count">${count}</span>
+        <span class="tw-list-arrow"></span>
+      `;
+
+      li.addEventListener("click", () => {
+        openTrackList(cat.id, cat.label);
+      });
+
+      listEl.appendChild(li);
+    });
+  }
+
+  function openLibrary() {
+    renderLibrary();
+    showView("library");
+  }
+
+  function getGroupKey(track, mode) {
+    if (mode === "artists") return track.artist || "Unknown artist";
+    if (mode === "albums") return track.album || "Unknown album";
+    if (mode === "genres") return track.genre || "Music";
+    return "";
+  }
+
+  function renderTrackList() {
+    const titleEl = $("mpTrackListTitle");
+    const listEl = $("mpTrackList");
+    if (!listEl) return;
+
+    titleEl.textContent = tlState.title;
+    listEl.innerHTML = "";
+
+    if (["artists", "albums", "genres"].includes(tlState.mode)) {
+      const counts = new Map();
+      TRACKS.forEach((t) => {
+        const key = getGroupKey(t, tlState.mode);
+        counts.set(key, (counts.get(key) || 0) + 1);
+      });
+
+      if (!counts.size) {
+        listEl.innerHTML = `<li class="tw-list-item"><span class="mp-lib-label">Empty</span></li>`;
+        return;
+      }
+
+      counts.forEach((count, label) => {
+        const li = document.createElement("li");
+        li.className = "tw-list-item mp-lib-row";
+        li.innerHTML = `
+          <div class="mp-lib-left">
+            <span class="mp-lib-label">${escapeHtmlSafe(label)}</span>
+          </div>
+          <span class="mp-lib-count">${count}</span>
+          <span class="tw-list-arrow"></span>
+        `;
+        li.addEventListener("click", () => {
+          tlState = {
+            mode: "group",
+            prevMode: tlState.mode,
+            groupKey: label,
+            title: label,
+          };
+          renderTrackList();
+        });
+        listEl.appendChild(li);
+      });
+      return;
+    }
+
+    const filtered = TRACKS.map((track, index) => ({ track, index })).filter(
+      ({ track }) => {
+        if (tlState.mode === "group" && tlState.prevMode) {
+          return getGroupKey(track, tlState.prevMode) === tlState.groupKey;
+        }
+        return true;
+      },
+    );
+
+    if (!filtered.length) {
+      listEl.innerHTML = `<li class="tw-list-item"><span class="mp-lib-label">No tracks</span></li>`;
+      return;
+    }
+
+    filtered.forEach(({ track, index }) => {
+      const li = document.createElement("li");
+      const isCurrent = index === state.trackIndex;
+      li.className = `tw-list-item mp-tl-row${isCurrent ? " is-playing" : ""}`;
+      li.innerHTML = `
+        <div class="mp-tl-info">
+          <span class="mp-tl-title">${escapeHtmlSafe(track.title)}</span>
+          <span class="mp-tl-sub">${escapeHtmlSafe(track.artist || "Unknown artist")}</span>
+        </div>
+        <span class="mp-tl-dur">${formatTime(track.duration || 0)}</span>
+      `;
+      li.addEventListener("click", () => {
+        loadTrack(index, true);
+        showView("nowPlaying");
+      });
+      listEl.appendChild(li);
+    });
+  }
+
+  function openTrackList(catId, label) {
+    if (catId === "playlists" || catId === "recent" || catId === "most") {
+      toast(`${label} coming soon`);
+      return;
+    }
+    tlState = {
+      mode: catId,
+      title: label,
+      groupKey: null,
+      prevMode: null,
+    };
+    renderTrackList();
+    showView("trackList");
   }
 
   async function loadPreloadedTracks() {
@@ -467,6 +673,173 @@
     hit.addEventListener("pointercancel", finish);
   }
 
+  $("btnOpenLib")?.addEventListener("click", openLibrary);
+  $("btnOpenPlist")?.addEventListener("click", () => {
+    openTrackList("all", "All tracks");
+  });
+
+  $("btnLibBack")?.addEventListener("click", () => showView("nowPlaying"));
+  $("btnLibSelect")?.addEventListener("click", () => {
+    toast("Pick a category to browse");
+  });
+
+  $("btnTlPlay")?.addEventListener("click", () => {
+    if (!TRACKS.length) return;
+    loadTrack(0, true);
+    showView("nowPlaying");
+  });
+
+  $("btnTlBack")?.addEventListener("click", () => {
+    if (tlState.mode === "group" && tlState.prevMode) {
+      const backCat = LIBRARY_CATEGORIES.find((c) => c.id === tlState.prevMode);
+      openTrackList(tlState.prevMode, backCat ? backCat.label : "Library");
+    } else {
+      openLibrary();
+    }
+  });
+
+  $("btnNpSetAs")?.addEventListener("click", () => {
+    const cur = TRACKS[state.trackIndex];
+    if (!cur) {
+      return showMessageBox({
+        title: "Music player",
+        message: "No track selected",
+        icon: `${ASSETS}/dialogs/mb_ico_info.png`,
+      });
+    }
+    showContextMenu([
+      {
+        label: "Voice call ringtone",
+        action: () => toast("Voice call ringtone set"),
+      },
+      { label: "Alarm tone", action: () => toast("Alarm tone set") },
+      {
+        label: "Message alert tone",
+        action: () => toast("Message tone set"),
+      },
+    ]);
+  });
+
+  $("btnNpSendVia")?.addEventListener("click", () => {
+    const cur = TRACKS[state.trackIndex];
+    if (!cur) {
+      return showMessageBox({
+        title: "Music player",
+        message: "No track selected",
+        icon: `${ASSETS}/dialogs/mb_ico_info.png`,
+      });
+    }
+    showMessageBox({
+      title: "Send via",
+      message: `Ready to send "${cur.title}" via Bluetooth / Message / Email.`,
+      icon: `${ASSETS}/dialogs/mb_ico_info.png`,
+    });
+  });
+
+  $("btnNpMore")?.addEventListener("click", () => {
+    const cur = TRACKS[state.trackIndex];
+    const items = [
+      { label: "Music library", action: openLibrary },
+      {
+        label: "Select category",
+        submenu: true,
+        action: () => {
+          showContextMenu(
+            LIBRARY_CATEGORIES.map((cat) => ({
+              label: cat.label,
+              action: () => openTrackList(cat.id, cat.label),
+            })),
+          );
+        },
+      },
+    ];
+
+    if (cur) {
+      items.push(
+        {
+          label: "Add to playlist",
+          action: () => toast("Playlists coming next!"),
+        },
+        {
+          label: "Jump to track time",
+          action: () => {
+            const dur = getDuration();
+            showInputDialog({
+              title: "Jump to track time",
+              initial: formatTime(audioEl.currentTime || 0),
+              placeholder: "MM:SS",
+              maxLength: 6,
+              onSubmit: (raw) => {
+                const sec = parseJumpTimeSec(raw);
+                if (sec === null || sec >= dur) {
+                  showMessageBox({
+                    title: "Jump",
+                    message:
+                      "Unable to jump. Time should be shorter than playing time",
+                    icon: `${ASSETS}/dialogs/mb_ico_warn.png`,
+                  });
+                } else {
+                  audioEl.currentTime = sec;
+                  refreshSeek(sec, dur);
+                }
+              },
+            });
+          },
+        },
+      );
+    }
+
+    items.push(
+      {
+        label: "Play via",
+        submenu: true,
+        action: () => {
+          showContextMenu([
+            { label: "Play via phone", action: () => toast("Play via phone") },
+            {
+              label: "Bluetooth stereo headset",
+              action: () =>
+                showMessageBox({
+                  title: "Play via",
+                  message:
+                    "Bluetooth stereo headset disconnected.\nPlay via phone?",
+                  icon: `${ASSETS}/dialogs/mb_ico_info.png`,
+                }),
+            },
+            {
+              label: "Play via speaker",
+              action: () => toast("Play via speaker"),
+            },
+          ]);
+        },
+      },
+      { label: "Add audio files...", action: () => fileInput?.click() },
+    );
+
+    if (cur) {
+      items.push({
+        label: "Details",
+        action: () =>
+          showMessageBox({
+            title: "Details",
+            icon: `${ASSETS}/dialogs/mb_ico_info.png`,
+            alignLeft: true,
+            message:
+              `Title: ${cur.title}\n` +
+              `Artist: ${cur.artist || "Unknown"}\n` +
+              `Album: ${cur.album || "Unknown"}\n` +
+              `Length: ${formatTime(getDuration())}`,
+          }),
+      });
+    }
+
+    items.push({
+      label: "Settings",
+      action: () => toast("Settings view next!"),
+    });
+    showContextMenu(items);
+  });
+
   $("mpArtFrame").addEventListener("click", togglePlayPause);
   $("btnPlayPause").addEventListener("click", togglePlayPause);
   wireSkipOrHold($("btnPrev"), -1);
@@ -564,40 +937,3 @@
   initSeekBar();
   loadPreloadedTracks();
 })();
-
-const menuBackdrop = $("mpMenuBackdrop");
-const menuEl = $("mpMenu");
-const msgBackdrop = $("mpMsgBox");
-const ratings = {};
-const msgBox = $("mpMsgBox");
-
-function showRateDialog(track) {
-  const current = ratings[track.id] || 0;
-  const grid = document.createElement("div");
-  grid.className = "mp-rate-grid";
-
-  [1, 2, 3, 4, 5, 0].forEach((val) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = `mp-rate-btn${val === current ? " is-selected" : ""}`;
-    btn.title = val === 0 ? "No rating" : `${val} star${val > 1 ? "s" : ""}`;
-    btn.innerHTML = `
-        <img class="is-off" src="${ASSETS}/icons/music/mp_rate_${val}_off.png" alt="${btn.title}" />
-        <img class="is-on"  src="${ASSETS}/icons/music/mp_rate_${val}_on.png"  alt="" />
-      `;
-    btn.addEventListener("click", () => {
-      ratings[track.id] = val;
-      const starsEl = $("mpStarsBadge");
-      if (starsEl) starsEl.textContent = val > 0 ? formatStars(val) : "";
-      closeOverlays();
-      toast(val > 0 ? `Rated ${formatStars(val)}` : "No rating");
-    });
-    grid.appendChild(btn);
-  });
-
-  showCustomDialog({
-    title: "Rate track",
-    content: grid,
-    buttons: [{ label: "Back" }],
-  });
-}
