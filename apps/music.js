@@ -79,6 +79,7 @@
 
   function extractArtUrl(picture) {
     if (!picture || !picture.data || !picture.format) return null;
+    const mime = picture.format || picture.type || "image/jpeg";
     const bytes = new Uint8Array(picture.data);
     const blob = new Blob([bytes], { type: picture.format });
     return URL.createObjectURL(blob);
@@ -104,6 +105,7 @@
     return new Promise((resolve) => {
       const fallbackTitle = file.name.replace(/\.[^.]+$/, "");
       if (!window.jsmediatags) {
+        console.warn('jsmediatags lib not loaded...');
         return resolve({
           title: fallbackTitle,
           artist: "Unknown artist",
@@ -114,6 +116,7 @@
       }
       window.jsmediatags.read(file, {
         onSuccess: ({ tags }) => {
+          console.log("tags:", file.name, tags);
           resolve({
             title: tags.title?.trim() || fallbackTitle,
             artist: tags.artist?.trim() || "Unknown artist",
@@ -122,7 +125,8 @@
             art: extractArtUrl(tags.picture),
           });
         },
-        onError: () => {
+        onError: (error) => {
+          console.error("tag err:", file.name, error);
           resolve({
             title: fallbackTitle,
             artist: "Unknown artist",
