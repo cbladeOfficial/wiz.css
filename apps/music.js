@@ -4,7 +4,12 @@
   const ASSETS = "../dist/assets";
   const MUSIC_DIR = `${ASSETS}/music`;
 
-  const TRACK_FILES = ["Electronic.mp3", "Ghostly Evening Remix.mp3", "Night Drive.wav", "Time Loop.mp3"];
+  const TRACK_FILES = [
+    "Electronic.mp3",
+    "Ghostly Evening Remix.mp3",
+    "Night Drive.wav",
+    "Time Loop.mp3",
+  ];
 
   const EQ_PRESETS = [
     { code: "NORM", label: "Normal" },
@@ -105,7 +110,7 @@
     return new Promise((resolve) => {
       const fallbackTitle = file.name.replace(/\.[^.]+$/, "");
       if (!window.jsmediatags) {
-        console.warn('jsmediatags lib not loaded...');
+        console.warn("jsmediatags lib not loaded...");
         return resolve({
           title: fallbackTitle,
           artist: "Unknown artist",
