@@ -1035,3 +1035,60 @@
   align-items: center;
   gap: 8px;
 }
+
+/* === wiz.css merged utilities === */
+.tw-view {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  height: calc(100% - 23px);
+  width: 100%;
+  overflow: hidden;
+}
+
+.tw-view[hidden] {
+  display: none !important;
+}
+
+.tw-marquee {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.tw-marquee-text {
+  display: inline-block;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.tw-marquee-text.is-marquee {
+  padding-right: 16px;
+  animation: tw-marquee var(--marquee-dur, 7s) linear infinite;
+}
+
+@keyframes tw-marquee {
+  0%, 15% { transform: translateX(0); }
+  50%, 65% { transform: translateX(var(--marquee-dist, -40px)); }
+  100% { transform: translateX(0); }
+}
+
+.tw-menu {
+  bottom: 50px;
+  max-height: 320px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.tw-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.tw-menu .tw-menu-item {
+  min-height: 36px;
+  font-size: 14.5px;
+  padding: 0 10px 0 8px;
+  flex-shrink: 0;
+}

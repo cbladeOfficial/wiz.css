@@ -1,0 +1,4351 @@
+{
+  "generatedAt": "2026-12-27T09:36:42.836Z",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets",
+  "totalFiles": 722,
+  "items": [
+    {
+      "id": "calc_key_press_119x42",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_key_press_119x42.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_key_press_119x42.png",
+      "cdnOn": null
+    },
+    {
+      "id": "calc_key_press_59x43",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_key_press_59x43.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_key_press_59x43.png",
+      "cdnOn": null
+    },
+    {
+      "id": "calc_key_press_60x43",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_key_press_60x43.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_key_press_60x43.png",
+      "cdnOn": null
+    },
+    {
+      "id": "calc_keypad_grid_240x220",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_keypad_grid_240x220.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_keypad_grid_240x220.png",
+      "cdnOn": null
+    },
+    {
+      "id": "calc_op_add",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_op_add_off.png",
+      "on": "./assets/buttons/calculator/calc_op_add_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_add_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_add_on.png"
+    },
+    {
+      "id": "calc_op_div",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_op_div_off.png",
+      "on": "./assets/buttons/calculator/calc_op_div_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_div_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_div_on.png"
+    },
+    {
+      "id": "calc_op_dot",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_op_dot_off.png",
+      "on": "./assets/buttons/calculator/calc_op_dot_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_dot_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_dot_on.png"
+    },
+    {
+      "id": "calc_op_eq",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_op_eq_off.png",
+      "on": "./assets/buttons/calculator/calc_op_eq_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_eq_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_eq_on.png"
+    },
+    {
+      "id": "calc_op_mul",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_op_mul_off.png",
+      "on": "./assets/buttons/calculator/calc_op_mul_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_mul_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_mul_on.png"
+    },
+    {
+      "id": "calc_op_parens",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_op_parens_off.png",
+      "on": "./assets/buttons/calculator/calc_op_parens_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_parens_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_parens_on.png"
+    },
+    {
+      "id": "calc_op_sub",
+      "category": "buttons",
+      "off": "./assets/buttons/calculator/calc_op_sub_off.png",
+      "on": "./assets/buttons/calculator/calc_op_sub_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_sub_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/calculator/calc_op_sub_on.png"
+    },
+    {
+      "id": "call_btn_bt",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_bt_off.png",
+      "on": "./assets/buttons/call_btn_bt_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_bt_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_bt_on.png"
+    },
+    {
+      "id": "call_btn_bt_act",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_bt_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_bt_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_btn_end",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_end_off.png",
+      "on": "./assets/buttons/call_btn_end_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_end_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_end_on.png"
+    },
+    {
+      "id": "call_btn_hold",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_hold_off.png",
+      "on": "./assets/buttons/call_btn_hold_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_hold_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_hold_on.png"
+    },
+    {
+      "id": "call_btn_hold_act",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_hold_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_hold_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_btn_keypad",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_keypad_off.png",
+      "on": "./assets/buttons/call_btn_keypad_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_keypad_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_keypad_on.png"
+    },
+    {
+      "id": "call_btn_keypad_64",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_keypad_64_off.png",
+      "on": "./assets/buttons/call_btn_keypad_64_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_keypad_64_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_keypad_64_on.png"
+    },
+    {
+      "id": "call_btn_mute",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_mute_off.png",
+      "on": "./assets/buttons/call_btn_mute_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_mute_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_mute_on.png"
+    },
+    {
+      "id": "call_btn_mute_act",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_mute_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_mute_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_btn_spk",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_spk_off.png",
+      "on": "./assets/buttons/call_btn_spk_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_spk_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_spk_on.png"
+    },
+    {
+      "id": "call_btn_spk_act",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_spk_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_spk_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_btn_spk_dial",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_spk_dial.png",
+      "on": "./assets/buttons/call_btn_spk_dial_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_spk_dial.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_spk_dial_on.png"
+    },
+    {
+      "id": "call_btn_spk_dial_act",
+      "category": "buttons",
+      "off": "./assets/buttons/call_btn_spk_dial_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/call_btn_spk_dial_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "clog_act_call",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_act_call_off.png",
+      "on": "./assets/buttons/clog_act_call_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_call_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_call_on.png"
+    },
+    {
+      "id": "clog_act_del",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_act_del_off.png",
+      "on": "./assets/buttons/clog_act_del_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_del_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_del_on.png"
+    },
+    {
+      "id": "clog_act_info",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_act_info_off.png",
+      "on": "./assets/buttons/clog_act_info_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_info_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_info_on.png"
+    },
+    {
+      "id": "clog_act_msg",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_act_msg_off.png",
+      "on": "./assets/buttons/clog_act_msg_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_msg_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_msg_on.png"
+    },
+    {
+      "id": "clog_act_save",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_act_save_off.png",
+      "on": "./assets/buttons/clog_act_save_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_save_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_act_save_on.png"
+    },
+    {
+      "id": "clog_btn_call",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_btn_call_off.png",
+      "on": "./assets/buttons/clog_btn_call_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_btn_call_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_btn_call_on.png"
+    },
+    {
+      "id": "clog_btn_msg",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_btn_msg_off.png",
+      "on": "./assets/buttons/clog_btn_msg_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_btn_msg_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_btn_msg_on.png"
+    },
+    {
+      "id": "clog_swf_call",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_swf_call_off.png",
+      "on": "./assets/buttons/clog_swf_call_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_call_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_call_on.png"
+    },
+    {
+      "id": "clog_swf_call3",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_swf_call3_off.png",
+      "on": "./assets/buttons/clog_swf_call3_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_call3_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_call3_on.png"
+    },
+    {
+      "id": "clog_swf_email3",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_swf_email3_off.png",
+      "on": "./assets/buttons/clog_swf_email3_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_email3_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_email3_on.png"
+    },
+    {
+      "id": "clog_swf_msg",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_swf_msg_off.png",
+      "on": "./assets/buttons/clog_swf_msg_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_msg_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_msg_on.png"
+    },
+    {
+      "id": "clog_swf_msg3",
+      "category": "buttons",
+      "off": "./assets/buttons/clog_swf_msg3_off.png",
+      "on": "./assets/buttons/clog_swf_msg3_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_msg3_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/clog_swf_msg3_on.png"
+    },
+    {
+      "id": "dlg_btn_normal",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_btn_normal.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_btn_normal.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_btn_pressed",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_btn_pressed.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_btn_pressed.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_btn_steel",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_btn_steel.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_btn_steel.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_down",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_down_off.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_down_off.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_minus",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_minus_off.png",
+      "on": "./assets/buttons/dlg_minus_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_minus_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_minus_on.png"
+    },
+    {
+      "id": "dlg_plus",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_plus_off.png",
+      "on": "./assets/buttons/dlg_plus_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_plus_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_plus_on.png"
+    },
+    {
+      "id": "dlg_sq_normal",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_sq_normal.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_sq_normal.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_sq_pressed",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_sq_pressed.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_sq_pressed.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_trash",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_trash_off.png",
+      "on": "./assets/buttons/dlg_trash_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_trash_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_trash_on.png"
+    },
+    {
+      "id": "dlg_up",
+      "category": "buttons",
+      "off": "./assets/buttons/dlg_up_off.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/dlg_up_off.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_circ_mute",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_mute_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_mute_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_mute_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_mute_on.png"
+    },
+    {
+      "id": "fm_circ_mute_active",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_mute_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_mute_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_circ_mute_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_mute_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_mute_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_circ_next",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_next_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_next_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_next_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_next_on.png"
+    },
+    {
+      "id": "fm_circ_pause",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_pause_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_pause_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_pause_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_pause_on.png"
+    },
+    {
+      "id": "fm_circ_play",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_play_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_play_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_play_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_play_on.png"
+    },
+    {
+      "id": "fm_circ_prev",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_prev_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_prev_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_prev_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_prev_on.png"
+    },
+    {
+      "id": "fm_circ_rec",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_rec_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_rec_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_rec_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_rec_on.png"
+    },
+    {
+      "id": "fm_circ_speaker",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_speaker_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_speaker_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_speaker_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_speaker_on.png"
+    },
+    {
+      "id": "fm_circ_speaker_active",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_speaker_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_speaker_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_circ_speaker_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_speaker_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_speaker_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_circ_stop",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_stop_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_stop_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_stop_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_stop_on.png"
+    },
+    {
+      "id": "fm_circ_vol_dn",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_vol_dn_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_vol_dn_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_vol_dn_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_vol_dn_on.png"
+    },
+    {
+      "id": "fm_circ_vol_dn_active",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_vol_dn_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_vol_dn_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_circ_vol_dn_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_vol_dn_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_vol_dn_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_circ_vol_up",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_vol_up_off.png",
+      "on": "./assets/buttons/circular/fm_radio/fm_circ_vol_up_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_vol_up_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_vol_up_on.png"
+    },
+    {
+      "id": "fm_circ_vol_up_active",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_vol_up_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_vol_up_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_circ_vol_up_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/fm_radio/fm_circ_vol_up_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/fm_radio/fm_circ_vol_up_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "fm_hdr_list",
+      "category": "buttons",
+      "off": "./assets/buttons/fm_hdr_list_off.png",
+      "on": "./assets/buttons/fm_hdr_list_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/fm_hdr_list_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/fm_hdr_list_on.png"
+    },
+    {
+      "id": "fm_hdr_radio",
+      "category": "buttons",
+      "off": "./assets/buttons/fm_hdr_radio_off.png",
+      "on": "./assets/buttons/fm_hdr_radio_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/fm_hdr_radio_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/fm_hdr_radio_on.png"
+    },
+    {
+      "id": "mb_btn",
+      "category": "buttons",
+      "off": "./assets/buttons/mb_btn_off.png",
+      "on": "./assets/buttons/mb_btn_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mb_btn_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mb_btn_on.png"
+    },
+    {
+      "id": "mb_btn_med",
+      "category": "buttons",
+      "off": "./assets/buttons/mb_btn_med_off.png",
+      "on": "./assets/buttons/mb_btn_med_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mb_btn_med_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mb_btn_med_on.png"
+    },
+    {
+      "id": "menu_arrow",
+      "category": "buttons",
+      "off": "./assets/buttons/menu_arrow_off.png",
+      "on": "./assets/buttons/menu_arrow_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/menu_arrow_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/menu_arrow_on.png"
+    },
+    {
+      "id": "mf_hdr_grid",
+      "category": "buttons",
+      "off": "./assets/buttons/mf_hdr_grid_off.png",
+      "on": "./assets/buttons/mf_hdr_grid_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mf_hdr_grid_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mf_hdr_grid_on.png"
+    },
+    {
+      "id": "mf_hdr_list",
+      "category": "buttons",
+      "off": "./assets/buttons/mf_hdr_list_off.png",
+      "on": "./assets/buttons/mf_hdr_list_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mf_hdr_list_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mf_hdr_list_on.png"
+    },
+    {
+      "id": "mf_hdr_up",
+      "category": "buttons",
+      "off": "./assets/buttons/mf_hdr_up_off.png",
+      "on": "./assets/buttons/mf_hdr_up_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mf_hdr_up_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mf_hdr_up_on.png"
+    },
+    {
+      "id": "mp_circ_ff",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_ff_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_ff_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_ff_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_ff_on.png"
+    },
+    {
+      "id": "mp_circ_ff_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_ff_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_ff_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_mute",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_mute_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_mute_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_mute_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_mute_on.png"
+    },
+    {
+      "id": "mp_circ_mute_active",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_mute_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_mute_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_mute_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_mute_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_mute_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_next",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_next_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_next_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_next_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_next_on.png"
+    },
+    {
+      "id": "mp_circ_next_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_next_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_next_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_pause",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_pause_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_pause_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_pause_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_pause_on.png"
+    },
+    {
+      "id": "mp_circ_pause_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_pause_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_pause_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_play",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_play_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_play_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_play_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_play_on.png"
+    },
+    {
+      "id": "mp_circ_play_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_play_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_play_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_prev",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_prev_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_prev_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_prev_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_prev_on.png"
+    },
+    {
+      "id": "mp_circ_prev_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_prev_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_prev_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_rw",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_rw_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_rw_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_rw_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_rw_on.png"
+    },
+    {
+      "id": "mp_circ_rw_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_rw_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_rw_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_skip_end",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_skip_end_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_skip_end_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_skip_end_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_skip_end_on.png"
+    },
+    {
+      "id": "mp_circ_skip_end_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_skip_end_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_skip_end_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_skip_start",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_skip_start_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_skip_start_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_skip_start_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_skip_start_on.png"
+    },
+    {
+      "id": "mp_circ_skip_start_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_skip_start_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_skip_start_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_speaker",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_speaker_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_speaker_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_speaker_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_speaker_on.png"
+    },
+    {
+      "id": "mp_circ_stop",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_stop_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_stop_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_stop_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_stop_on.png"
+    },
+    {
+      "id": "mp_circ_stop_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_stop_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_stop_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_vol_dn",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_vol_dn_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_vol_dn_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_vol_dn_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_vol_dn_on.png"
+    },
+    {
+      "id": "mp_circ_vol_dn_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_vol_dn_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_vol_dn_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_circ_vol_up",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_vol_up_off.png",
+      "on": "./assets/buttons/circular/music/mp_circ_vol_up_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_vol_up_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_vol_up_on.png"
+    },
+    {
+      "id": "mp_circ_vol_up_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/music/mp_circ_vol_up_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/music/mp_circ_vol_up_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_hdr_lib",
+      "category": "buttons",
+      "off": "./assets/buttons/mp_hdr_lib_off.png",
+      "on": "./assets/buttons/mp_hdr_lib_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mp_hdr_lib_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mp_hdr_lib_on.png"
+    },
+    {
+      "id": "mp_hdr_now",
+      "category": "buttons",
+      "off": "./assets/buttons/mp_hdr_now_off.png",
+      "on": "./assets/buttons/mp_hdr_now_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mp_hdr_now_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mp_hdr_now_on.png"
+    },
+    {
+      "id": "mp_hdr_plist",
+      "category": "buttons",
+      "off": "./assets/buttons/mp_hdr_plist_off.png",
+      "on": "./assets/buttons/mp_hdr_plist_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mp_hdr_plist_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/mp_hdr_plist_on.png"
+    },
+    {
+      "id": "msg_act_add",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_act_add_off.png",
+      "on": "./assets/buttons/msg_act_add_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_add_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_add_on.png"
+    },
+    {
+      "id": "msg_act_attach",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_act_attach_off.png",
+      "on": "./assets/buttons/msg_act_attach_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_attach_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_attach_on.png"
+    },
+    {
+      "id": "msg_act_call",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_act_call_off.png",
+      "on": "./assets/buttons/msg_act_call_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_call_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_call_on.png"
+    },
+    {
+      "id": "msg_act_del",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_act_del_off.png",
+      "on": "./assets/buttons/msg_act_del_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_del_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_del_on.png"
+    },
+    {
+      "id": "msg_act_edit",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_act_edit_off.png",
+      "on": "./assets/buttons/msg_act_edit_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_edit_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_edit_on.png"
+    },
+    {
+      "id": "msg_act_fwd",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_act_fwd_off.png",
+      "on": "./assets/buttons/msg_act_fwd_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_fwd_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_fwd_on.png"
+    },
+    {
+      "id": "msg_act_reply",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_act_reply_off.png",
+      "on": "./assets/buttons/msg_act_reply_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_reply_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_reply_on.png"
+    },
+    {
+      "id": "msg_act_resend",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_act_resend_off.png",
+      "on": "./assets/buttons/msg_act_resend_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_resend_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_act_resend_on.png"
+    },
+    {
+      "id": "msg_hdr_list",
+      "category": "buttons",
+      "off": "./assets/buttons/msg_hdr_list_off.png",
+      "on": "./assets/buttons/msg_hdr_list_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_hdr_list_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/msg_hdr_list_on.png"
+    },
+    {
+      "id": "pb_act_add",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_act_add_off.png",
+      "on": "./assets/buttons/pb_act_add_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_add_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_add_on.png"
+    },
+    {
+      "id": "pb_act_call",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_act_call_off.png",
+      "on": "./assets/buttons/pb_act_call_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_call_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_call_on.png"
+    },
+    {
+      "id": "pb_act_del",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_act_del_off.png",
+      "on": "./assets/buttons/pb_act_del_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_del_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_del_on.png"
+    },
+    {
+      "id": "pb_act_email",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_act_email_off.png",
+      "on": "./assets/buttons/pb_act_email_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_email_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_email_on.png"
+    },
+    {
+      "id": "pb_act_fav",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_act_fav_off.png",
+      "on": "./assets/buttons/pb_act_fav_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_fav_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_fav_on.png"
+    },
+    {
+      "id": "pb_act_msg",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_act_msg_off.png",
+      "on": "./assets/buttons/pb_act_msg_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_msg_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_act_msg_on.png"
+    },
+    {
+      "id": "pb_btn_call_wide",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_btn_call_wide_off.png",
+      "on": "./assets/buttons/pb_btn_call_wide_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_btn_call_wide_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_btn_call_wide_on.png"
+    },
+    {
+      "id": "pb_btn_call_wide_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_btn_call_wide_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_btn_call_wide_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_btn_msg_wide",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_btn_msg_wide_off.png",
+      "on": "./assets/buttons/pb_btn_msg_wide_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_btn_msg_wide_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_btn_msg_wide_on.png"
+    },
+    {
+      "id": "pb_btn_msg_wide_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_btn_msg_wide_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_btn_msg_wide_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_btn_pill",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_btn_pill_off.png",
+      "on": "./assets/buttons/pb_btn_pill_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_btn_pill_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_btn_pill_on.png"
+    },
+    {
+      "id": "pb_call_sq",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_call_sq_off.png",
+      "on": "./assets/buttons/pb_call_sq_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_call_sq_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_call_sq_on.png"
+    },
+    {
+      "id": "pb_detail_call",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_detail_call.png",
+      "on": "./assets/buttons/pb_detail_call_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_detail_call.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_detail_call_on.png"
+    },
+    {
+      "id": "pb_detail_msg",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_detail_msg.png",
+      "on": "./assets/buttons/pb_detail_msg_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_detail_msg.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_detail_msg_on.png"
+    },
+    {
+      "id": "pb_msg_sq",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_msg_sq_off.png",
+      "on": "./assets/buttons/pb_msg_sq_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_msg_sq_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_msg_sq_on.png"
+    },
+    {
+      "id": "pb_swf_call",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_swf_call_off.png",
+      "on": "./assets/buttons/pb_swf_call_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_call_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_call_on.png"
+    },
+    {
+      "id": "pb_swf_email",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_swf_email_off.png",
+      "on": "./assets/buttons/pb_swf_email_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_email_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_email_on.png"
+    },
+    {
+      "id": "pb_swf_ent",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_swf_ent_off.png",
+      "on": "./assets/buttons/pb_swf_ent_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_ent_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_ent_on.png"
+    },
+    {
+      "id": "pb_swf_msg",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_swf_msg_off.png",
+      "on": "./assets/buttons/pb_swf_msg_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_msg_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_msg_on.png"
+    },
+    {
+      "id": "pb_swf_storage",
+      "category": "buttons",
+      "off": "./assets/buttons/pb_swf_storage_off.png",
+      "on": "./assets/buttons/pb_swf_storage_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_storage_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/pb_swf_storage_on.png"
+    },
+    {
+      "id": "rbm_btn_0347_60x36",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0347_60x36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0347_60x36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0348_60x36",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0348_60x36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0348_60x36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0379_60x36",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0379_60x36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0379_60x36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0459_120x36",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0459_120x36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0459_120x36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0460_120x36",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0460_120x36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0460_120x36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0461_80x42",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0461_80x42.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0461_80x42.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0462_80x42",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0462_80x42.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0462_80x42.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0463_80x42",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0463_80x42.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0463_80x42.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0568_112x32",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0568_112x32.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0568_112x32.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_btn_0569_112x32",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_btn_0569_112x32.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_btn_0569_112x32.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0533_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0533_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0533_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0534_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0534_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0534_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0535_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0535_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0535_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0536_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0536_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0536_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0537_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0537_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0537_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0538_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0538_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0538_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0539_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0539_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0539_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0540_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0540_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0540_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0541_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0541_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0541_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0542_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0542_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0542_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0543_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0543_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0543_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0544_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0544_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0544_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0545_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0545_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0545_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0546_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0546_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0546_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0547_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0547_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0547_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0548_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0548_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0548_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0549_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0549_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0549_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0550_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0550_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0550_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0551_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0551_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0551_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0552_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0552_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0552_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0553_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0553_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0553_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0554_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0554_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0554_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0555_36x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0555_36x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0555_36x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0556_36x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0556_36x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0556_36x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0557_36x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0557_36x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0557_36x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0558_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0558_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0558_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0559_35x35",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0559_35x35.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0559_35x35.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0564_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0564_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0564_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0565_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0565_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0565_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0566_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0566_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0566_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sq_0567_31x31",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_sq_0567_31x31.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_sq_0567_31x31.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_wbtn_0461_116x42",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_wbtn_0461_116x42.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_wbtn_0461_116x42.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_wbtn_0462_88x42",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_wbtn_0462_88x42.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_wbtn_0462_88x42.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_wbtn_0463_116x42",
+      "category": "buttons",
+      "off": "./assets/buttons/rbm_wbtn_0463_116x42.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/rbm_wbtn_0463_116x42.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid045_41x41_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid045_41x41_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid045_41x41_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid047_41x41_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid047_41x41_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid047_41x41_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid050_41x41_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid050_41x41_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid050_41x41_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid052_41x41_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid052_41x41_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid052_41x41_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid242_35x35_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid242_35x35_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid242_35x35_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid244_35x35_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid244_35x35_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid244_35x35_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid260_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid260_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid260_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid262_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid262_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid262_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid264_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid264_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid264_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid266_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid266_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid266_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid268_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid268_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid268_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid270_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid270_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid270_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid272_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid272_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid272_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid274_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid274_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid274_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid276_37x37_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid276_37x37_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid276_37x37_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid371_60x49_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid371_60x49_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid371_60x49_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid373_60x49_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid373_60x49_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid373_60x49_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid375_61x44_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid375_61x44_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid375_61x44_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid378_60x49_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid378_60x49_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid378_60x49_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid380_60x49_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid380_60x49_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid380_60x49_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid382_61x44_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid382_61x44_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid382_61x44_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid410_87x49_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid410_87x49_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid410_87x49_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid412_87x49_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid412_87x49_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid412_87x49_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid415_87x49_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid415_87x49_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid415_87x49_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid417_87x49_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid417_87x49_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid417_87x49_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid438_49x48_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid438_49x48_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid438_49x48_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid440_49x48_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid440_49x48_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid440_49x48_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid443_49x48_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid443_49x48_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid443_49x48_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid445_49x48_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid445_49x48_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid445_49x48_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid885_64x43_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid885_64x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid885_64x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid887_64x43_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid887_64x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid887_64x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid897_28x28_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid897_28x28_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid897_28x28_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid899_28x28_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid899_28x28_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid899_28x28_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid901_28x28_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid901_28x28_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid901_28x28_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid903_28x28_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid903_28x28_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid903_28x28_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid912_112x43_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid912_112x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid912_112x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_dlg_cid914_112x43_t36",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_dlg_cid914_112x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_dlg_cid914_112x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_opt",
+      "category": "buttons",
+      "off": "./assets/buttons/swf_opt_off.png",
+      "on": "./assets/buttons/swf_opt_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_opt_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/swf_opt_on.png"
+    },
+    {
+      "id": "tw_btn_77x37",
+      "category": "buttons",
+      "off": "./assets/buttons/tw_btn_77x37_off.png",
+      "on": "./assets/buttons/tw_btn_77x37_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/tw_btn_77x37_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/tw_btn_77x37_on.png"
+    },
+    {
+      "id": "vm_circ_ff",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_ff_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_ff_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_ff_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_ff_on.png"
+    },
+    {
+      "id": "vm_circ_ff_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_ff_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_ff_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vm_circ_mute",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_mute_off.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_mute_off.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vm_circ_mute_active",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_mute_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_mute_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vm_circ_mute_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_mute_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_mute_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vm_circ_pause",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_pause_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_pause_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_pause_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_pause_on.png"
+    },
+    {
+      "id": "vm_circ_play",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_play_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_play_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_play_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_play_on.png"
+    },
+    {
+      "id": "vm_circ_rec",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_rec_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_rec_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_rec_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_rec_on.png"
+    },
+    {
+      "id": "vm_circ_rw",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_rw_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_rw_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_rw_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_rw_on.png"
+    },
+    {
+      "id": "vm_circ_rw_dis",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_rw_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_rw_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vm_circ_speaker",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_speaker_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_speaker_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_speaker_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_speaker_on.png"
+    },
+    {
+      "id": "vm_circ_stop",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_stop_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_stop_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_stop_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_stop_on.png"
+    },
+    {
+      "id": "vm_circ_vol_dn",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_vol_dn_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_vol_dn_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_vol_dn_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_vol_dn_on.png"
+    },
+    {
+      "id": "vm_circ_vol_up",
+      "category": "buttons",
+      "off": "./assets/buttons/circular/voice_recorder/vm_circ_vol_up_off.png",
+      "on": "./assets/buttons/circular/voice_recorder/vm_circ_vol_up_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_vol_up_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/buttons/circular/voice_recorder/vm_circ_vol_up_on.png"
+    },
+    {
+      "id": "al_popup_arc",
+      "category": "dialogs",
+      "off": "./assets/dialogs/al_popup_arc.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/al_popup_arc.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_card_cream",
+      "category": "dialogs",
+      "off": "./assets/dialogs/call_card_cream.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/call_card_cream.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_controls_frame",
+      "category": "dialogs",
+      "off": "./assets/dialogs/call_controls_frame.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/call_controls_frame.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_footer_cream",
+      "category": "dialogs",
+      "off": "./assets/dialogs/call_footer_cream.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/call_footer_cream.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_frame_outer",
+      "category": "dialogs",
+      "off": "./assets/dialogs/call_frame_outer.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/call_frame_outer.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_panel_cream",
+      "category": "dialogs",
+      "off": "./assets/dialogs/call_panel_cream.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/call_panel_cream.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_photo_frame",
+      "category": "dialogs",
+      "off": "./assets/dialogs/call_photo_frame.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/call_photo_frame.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_ico_check",
+      "category": "dialogs",
+      "off": "./assets/dialogs/dlg_ico_check.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/dlg_ico_check.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_ico_error",
+      "category": "dialogs",
+      "off": "./assets/dialogs/dlg_ico_error.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/dlg_ico_error.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_ico_info",
+      "category": "dialogs",
+      "off": "./assets/dialogs/dlg_ico_info.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/dlg_ico_info.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_ico_info_blue",
+      "category": "dialogs",
+      "off": "./assets/dialogs/dlg_ico_info_blue.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/dlg_ico_info_blue.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_ico_warn",
+      "category": "dialogs",
+      "off": "./assets/dialogs/dlg_ico_warn.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/dlg_ico_warn.png",
+      "cdnOn": null
+    },
+    {
+      "id": "lock_popup_card",
+      "category": "dialogs",
+      "off": "./assets/dialogs/lock_popup_card.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/lock_popup_card.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mb_ico_check",
+      "category": "dialogs",
+      "off": "./assets/dialogs/mb_ico_check.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/mb_ico_check.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mb_ico_error",
+      "category": "dialogs",
+      "off": "./assets/dialogs/mb_ico_error.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/mb_ico_error.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mb_ico_info",
+      "category": "dialogs",
+      "off": "./assets/dialogs/mb_ico_info.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/mb_ico_info.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mb_ico_question",
+      "category": "dialogs",
+      "off": "./assets/dialogs/mb_ico_question.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/mb_ico_question.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mb_ico_warn",
+      "category": "dialogs",
+      "off": "./assets/dialogs/mb_ico_warn.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/mb_ico_warn.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_panel_0451_236x81",
+      "category": "dialogs",
+      "off": "./assets/dialogs/rbm_panel_0451_236x81.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/rbm_panel_0451_236x81.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_panel_0455_236x88",
+      "category": "dialogs",
+      "off": "./assets/dialogs/rbm_panel_0455_236x88.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/rbm_panel_0455_236x88.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_wpanel_0451_428x40",
+      "category": "dialogs",
+      "off": "./assets/dialogs/rbm_wpanel_0451_428x40.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/rbm_wpanel_0451_428x40.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_wpanel_0455_428x49",
+      "category": "dialogs",
+      "off": "./assets/dialogs/rbm_wpanel_0455_428x49.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dialogs/rbm_wpanel_0455_428x49.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_art_default",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_art_default.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_art_default.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_art_frame",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_art_frame.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_art_frame.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_btn_next",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_btn_next_off.png",
+      "on": "./assets/icons/music/mp_btn_next_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_next_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_next_on.png"
+    },
+    {
+      "id": "mp_btn_next_dis",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_btn_next_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_next_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_btn_pause",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_btn_pause_off.png",
+      "on": "./assets/icons/music/mp_btn_pause_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_pause_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_pause_on.png"
+    },
+    {
+      "id": "mp_btn_pause_dis",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_btn_pause_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_pause_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_btn_play",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_btn_play_off.png",
+      "on": "./assets/icons/music/mp_btn_play_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_play_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_play_on.png"
+    },
+    {
+      "id": "mp_btn_play_dis",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_btn_play_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_play_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_btn_prev",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_btn_prev_off.png",
+      "on": "./assets/icons/music/mp_btn_prev_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_prev_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_prev_on.png"
+    },
+    {
+      "id": "mp_btn_prev_dis",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_btn_prev_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_btn_prev_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_cat_albums",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_cat_albums.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_cat_albums.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_cat_all",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_cat_all.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_cat_all.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_cat_artists",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_cat_artists.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_cat_artists.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_cat_genres",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_cat_genres.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_cat_genres.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_cat_most",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_cat_most.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_cat_most.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_cat_playlists",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_cat_playlists.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_cat_playlists.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_cat_recent",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_cat_recent.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_cat_recent.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_eq_clas",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_clas_off.png",
+      "on": "./assets/icons/music/mp_eq_clas_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_clas_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_clas_on.png"
+    },
+    {
+      "id": "mp_eq_danc",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_danc_off.png",
+      "on": "./assets/icons/music/mp_eq_danc_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_danc_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_danc_on.png"
+    },
+    {
+      "id": "mp_eq_dyna",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_dyna_off.png",
+      "on": "./assets/icons/music/mp_eq_dyna_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_dyna_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_dyna_on.png"
+    },
+    {
+      "id": "mp_eq_jazz",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_jazz_off.png",
+      "on": "./assets/icons/music/mp_eq_jazz_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_jazz_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_jazz_on.png"
+    },
+    {
+      "id": "mp_eq_norm",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_norm_off.png",
+      "on": "./assets/icons/music/mp_eq_norm_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_norm_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_norm_on.png"
+    },
+    {
+      "id": "mp_eq_pop",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_pop_off.png",
+      "on": "./assets/icons/music/mp_eq_pop_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_pop_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_pop_on.png"
+    },
+    {
+      "id": "mp_eq_rock",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_rock_off.png",
+      "on": "./assets/icons/music/mp_eq_rock_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_rock_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_rock_on.png"
+    },
+    {
+      "id": "mp_eq_surr",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_surr_off.png",
+      "on": "./assets/icons/music/mp_eq_surr_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_surr_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_surr_on.png"
+    },
+    {
+      "id": "mp_eq_wide",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_eq_wide_off.png",
+      "on": "./assets/icons/music/mp_eq_wide_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_wide_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_eq_wide_on.png"
+    },
+    {
+      "id": "mp_ico_settings",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_ico_settings_off.png",
+      "on": "./assets/icons/music/mp_ico_settings_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_ico_settings_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_ico_settings_on.png"
+    },
+    {
+      "id": "mp_ico_settings_badge",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_ico_settings_badge.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_ico_settings_badge.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_rate_0",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rate_0_off.png",
+      "on": "./assets/icons/music/mp_rate_0_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_0_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_0_on.png"
+    },
+    {
+      "id": "mp_rate_1",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rate_1_off.png",
+      "on": "./assets/icons/music/mp_rate_1_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_1_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_1_on.png"
+    },
+    {
+      "id": "mp_rate_2",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rate_2_off.png",
+      "on": "./assets/icons/music/mp_rate_2_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_2_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_2_on.png"
+    },
+    {
+      "id": "mp_rate_3",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rate_3_off.png",
+      "on": "./assets/icons/music/mp_rate_3_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_3_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_3_on.png"
+    },
+    {
+      "id": "mp_rate_4",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rate_4_off.png",
+      "on": "./assets/icons/music/mp_rate_4_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_4_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_4_on.png"
+    },
+    {
+      "id": "mp_rate_5",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rate_5_off.png",
+      "on": "./assets/icons/music/mp_rate_5_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_5_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rate_5_on.png"
+    },
+    {
+      "id": "mp_rep",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rep_off.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rep_off.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_rep_all",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rep_all.png",
+      "on": "./assets/icons/music/mp_rep_all_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rep_all.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rep_all_on.png"
+    },
+    {
+      "id": "mp_rep_off",
+      "category": "icons",
+      "off": null,
+      "on": "./assets/icons/music/mp_rep_off_on.png",
+      "cdnOff": null,
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rep_off_on.png"
+    },
+    {
+      "id": "mp_rep_one",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_rep_one.png",
+      "on": "./assets/icons/music/mp_rep_one_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rep_one.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_rep_one_on.png"
+    },
+    {
+      "id": "mp_shuf",
+      "category": "icons",
+      "off": "./assets/icons/music/mp_shuf_off.png",
+      "on": "./assets/icons/music/mp_shuf_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_shuf_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_shuf_on.png"
+    },
+    {
+      "id": "mp_shuf_off",
+      "category": "icons",
+      "off": null,
+      "on": "./assets/icons/music/mp_shuf_off_on.png",
+      "cdnOff": null,
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_shuf_off_on.png"
+    },
+    {
+      "id": "mp_shuf_on",
+      "category": "icons",
+      "off": null,
+      "on": "./assets/icons/music/mp_shuf_on_on.png",
+      "cdnOff": null,
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/icons/music/mp_shuf_on_on.png"
+    },
+    {
+      "id": "beige_chk",
+      "category": "input2",
+      "off": "./assets/input2/beige_chk_off.png",
+      "on": "./assets/input2/beige_chk_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/beige_chk_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/beige_chk_on.png"
+    },
+    {
+      "id": "chk",
+      "category": "input2",
+      "off": "./assets/input2/chk_off.png",
+      "on": "./assets/input2/chk_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/chk_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/chk_on.png"
+    },
+    {
+      "id": "chk_checked",
+      "category": "input2",
+      "off": "./assets/input2/chk_checked_off.png",
+      "on": "./assets/input2/chk_checked_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/chk_checked_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/chk_checked_on.png"
+    },
+    {
+      "id": "chk_framed",
+      "category": "input2",
+      "off": "./assets/input2/chk_framed_off.png",
+      "on": "./assets/input2/chk_framed_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/chk_framed_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/chk_framed_on.png"
+    },
+    {
+      "id": "chk_framed_off_act",
+      "category": "input2",
+      "off": "./assets/input2/chk_framed_off_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/chk_framed_off_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "chk_framed_on_act",
+      "category": "input2",
+      "off": "./assets/input2/chk_framed_on_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/chk_framed_on_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "radio",
+      "category": "input2",
+      "off": "./assets/input2/radio_off.png",
+      "on": "./assets/input2/radio_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/radio_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/radio_on.png"
+    },
+    {
+      "id": "radio_active",
+      "category": "input2",
+      "off": "./assets/input2/radio_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/radio_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "radio_framed",
+      "category": "input2",
+      "off": "./assets/input2/radio_framed_off.png",
+      "on": "./assets/input2/radio_framed_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/radio_framed_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/radio_framed_on.png"
+    },
+    {
+      "id": "radio_framed_off_act",
+      "category": "input2",
+      "off": "./assets/input2/radio_framed_off_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/radio_framed_off_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "radio_framed_on_act",
+      "category": "input2",
+      "off": "./assets/input2/radio_framed_on_act.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/input2/radio_framed_on_act.png",
+      "cdnOn": null
+    },
+    {
+      "id": "al_combo_cap",
+      "category": "inputs",
+      "off": "./assets/inputs/al_combo_cap_off.png",
+      "on": "./assets/inputs/al_combo_cap_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/al_combo_cap_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/al_combo_cap_on.png"
+    },
+    {
+      "id": "al_combo_tri",
+      "category": "inputs",
+      "off": "./assets/inputs/al_combo_tri_off.png",
+      "on": "./assets/inputs/al_combo_tri_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/al_combo_tri_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/al_combo_tri_on.png"
+    },
+    {
+      "id": "al_field",
+      "category": "inputs",
+      "off": "./assets/inputs/al_field_off.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/al_field_off.png",
+      "cdnOn": null
+    },
+    {
+      "id": "call_dtmf_0",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_0_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_0_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_0_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_0_on.png"
+    },
+    {
+      "id": "call_dtmf_1",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_1_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_1_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_1_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_1_on.png"
+    },
+    {
+      "id": "call_dtmf_2",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_2_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_2_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_2_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_2_on.png"
+    },
+    {
+      "id": "call_dtmf_3",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_3_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_3_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_3_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_3_on.png"
+    },
+    {
+      "id": "call_dtmf_4",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_4_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_4_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_4_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_4_on.png"
+    },
+    {
+      "id": "call_dtmf_5",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_5_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_5_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_5_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_5_on.png"
+    },
+    {
+      "id": "call_dtmf_6",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_6_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_6_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_6_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_6_on.png"
+    },
+    {
+      "id": "call_dtmf_7",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_7_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_7_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_7_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_7_on.png"
+    },
+    {
+      "id": "call_dtmf_8",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_8_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_8_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_8_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_8_on.png"
+    },
+    {
+      "id": "call_dtmf_9",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_9_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_9_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_9_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_9_on.png"
+    },
+    {
+      "id": "call_dtmf_sharp",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_sharp_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_sharp_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_sharp_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_sharp_on.png"
+    },
+    {
+      "id": "call_dtmf_star",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/call_dtmf_star_off.png",
+      "on": "./assets/inputs/keypad/call_dtmf_star_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_star_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/call_dtmf_star_on.png"
+    },
+    {
+      "id": "dial_0",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_0_off.png",
+      "on": "./assets/inputs/keypad/dial_0_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_0_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_0_on.png"
+    },
+    {
+      "id": "dial_1",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_1_off.png",
+      "on": "./assets/inputs/keypad/dial_1_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_1_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_1_on.png"
+    },
+    {
+      "id": "dial_2",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_2_off.png",
+      "on": "./assets/inputs/keypad/dial_2_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_2_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_2_on.png"
+    },
+    {
+      "id": "dial_3",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_3_off.png",
+      "on": "./assets/inputs/keypad/dial_3_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_3_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_3_on.png"
+    },
+    {
+      "id": "dial_4",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_4_off.png",
+      "on": "./assets/inputs/keypad/dial_4_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_4_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_4_on.png"
+    },
+    {
+      "id": "dial_5",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_5_off.png",
+      "on": "./assets/inputs/keypad/dial_5_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_5_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_5_on.png"
+    },
+    {
+      "id": "dial_6",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_6_off.png",
+      "on": "./assets/inputs/keypad/dial_6_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_6_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_6_on.png"
+    },
+    {
+      "id": "dial_7",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_7_off.png",
+      "on": "./assets/inputs/keypad/dial_7_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_7_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_7_on.png"
+    },
+    {
+      "id": "dial_8",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_8_off.png",
+      "on": "./assets/inputs/keypad/dial_8_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_8_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_8_on.png"
+    },
+    {
+      "id": "dial_9",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_9_off.png",
+      "on": "./assets/inputs/keypad/dial_9_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_9_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_9_on.png"
+    },
+    {
+      "id": "dial_back_arrow",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_back_arrow.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_back_arrow.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dial_call_icon",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_call_icon.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_call_icon.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dial_sharp",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_sharp_off.png",
+      "on": "./assets/inputs/keypad/dial_sharp_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_sharp_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_sharp_on.png"
+    },
+    {
+      "id": "dial_star",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/dial_star_off.png",
+      "on": "./assets/inputs/keypad/dial_star_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_star_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/dial_star_on.png"
+    },
+    {
+      "id": "dlg_combo_arrow",
+      "category": "inputs",
+      "off": "./assets/inputs/dlg_combo_arrow_off.png",
+      "on": "./assets/inputs/dlg_combo_arrow_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/dlg_combo_arrow_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/dlg_combo_arrow_on.png"
+    },
+    {
+      "id": "msg_swf_recip_pill",
+      "category": "inputs",
+      "off": "./assets/inputs/msg_swf_recip_pill.png",
+      "on": "./assets/inputs/msg_swf_recip_pill_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/msg_swf_recip_pill.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/msg_swf_recip_pill_on.png"
+    },
+    {
+      "id": "pb_input",
+      "category": "inputs",
+      "off": "./assets/inputs/pb_input_off.png",
+      "on": "./assets/inputs/pb_input_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_input_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_input_on.png"
+    },
+    {
+      "id": "pb_search_black",
+      "category": "inputs",
+      "off": "./assets/inputs/pb_search_black.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_search_black.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_search_green",
+      "category": "inputs",
+      "off": "./assets/inputs/pb_search_green.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_search_green.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_search_ico",
+      "category": "inputs",
+      "off": "./assets/inputs/pb_search_ico.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_search_ico.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_search_lens",
+      "category": "inputs",
+      "off": "./assets/inputs/pb_search_lens.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_search_lens.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_search_red",
+      "category": "inputs",
+      "off": "./assets/inputs/pb_search_red.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_search_red.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_swf_input",
+      "category": "inputs",
+      "off": "./assets/inputs/pb_swf_input_off.png",
+      "on": "./assets/inputs/pb_swf_input_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_swf_input_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_swf_input_on.png"
+    },
+    {
+      "id": "pb_swf_search_white",
+      "category": "inputs",
+      "off": "./assets/inputs/pb_swf_search_white.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/pb_swf_search_white.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid035_13x14_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid035_13x14_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid035_13x14_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid063_232x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid063_232x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid063_232x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid068_234x64_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid068_234x64_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid068_234x64_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid071_220x50_t20",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid071_220x50_t20.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid071_220x50_t20.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid073_220x50_t20",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid073_220x50_t20.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid073_220x50_t20.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid079_234x113_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid079_234x113_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid079_234x113_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid083_234x164_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid083_234x164_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid083_234x164_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid087_234x214_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid087_234x214_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid087_234x214_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid108_32x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid108_32x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid108_32x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid110_32x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid110_32x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid110_32x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid113_230x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid113_230x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid113_230x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid115_230x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid115_230x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid115_230x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid128_393x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid128_393x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid128_393x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid133_393x64_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid133_393x64_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid133_393x64_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid141_393x113_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid141_393x113_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid141_393x113_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid146_393x164_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid146_393x164_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid146_393x164_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid150_393x214_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid150_393x214_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid150_393x214_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid154_393x264_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid154_393x264_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid154_393x264_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid220_232x194_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid220_232x194_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid220_232x194_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid238_59x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid238_59x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid238_59x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid288_191x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid288_191x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid288_191x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid290_191x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid290_191x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid290_191x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid314_158x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid314_158x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid314_158x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid316_158x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid316_158x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid316_158x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid326_392x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid326_392x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid326_392x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid328_392x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid328_392x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid328_392x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid334_230x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid334_230x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid334_230x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid336_230x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid336_230x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid336_230x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid351_392x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid351_392x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid351_392x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid353_392x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid353_392x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid353_392x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid946_125x45_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid946_125x45_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid946_125x45_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid948_123x43_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid948_123x43_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid948_123x43_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid973_157x39_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid973_157x39_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid973_157x39_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid975_157x39_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid975_157x39_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid975_157x39_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid982_228x39_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid982_228x39_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid982_228x39_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid984_228x39_t36",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_cid984_228x39_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_cid984_228x39_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_combo_tri",
+      "category": "inputs",
+      "off": "./assets/inputs/swf_combo_tri_off.png",
+      "on": "./assets/inputs/swf_combo_tri_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_combo_tri_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/swf_combo_tri_on.png"
+    },
+    {
+      "id": "tw_combo_arrow",
+      "category": "inputs",
+      "off": "./assets/inputs/tw_combo_arrow_off.png",
+      "on": "./assets/inputs/tw_combo_arrow_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/tw_combo_arrow_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/tw_combo_arrow_on.png"
+    },
+    {
+      "id": "tw_combo_left",
+      "category": "inputs",
+      "off": "./assets/inputs/tw_combo_left.png",
+      "on": "./assets/inputs/tw_combo_left_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/tw_combo_left.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/tw_combo_left_on.png"
+    },
+    {
+      "id": "tw_combo_mid",
+      "category": "inputs",
+      "off": "./assets/inputs/tw_combo_mid.png",
+      "on": "./assets/inputs/tw_combo_mid_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/tw_combo_mid.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/tw_combo_mid_on.png"
+    },
+    {
+      "id": "vkpd_aa_ico",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_aa_ico.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_aa_ico.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_arrow_down",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_arrow_down.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_arrow_down.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_bksp",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_bksp_off.png",
+      "on": "./assets/inputs/keypad/vkpd_bksp_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_bksp_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_bksp_on.png"
+    },
+    {
+      "id": "vkpd_bksp_bar",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_bksp_bar_off.png",
+      "on": "./assets/inputs/keypad/vkpd_bksp_bar_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_bksp_bar_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_bksp_bar_on.png"
+    },
+    {
+      "id": "vkpd_bksp_ico",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_bksp_ico.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_bksp_ico.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_kbd_ico",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_kbd_ico.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_kbd_ico.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_key",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_key_off.png",
+      "on": "./assets/inputs/keypad/vkpd_key_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_key_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_key_on.png"
+    },
+    {
+      "id": "vkpd_mode_pill",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_mode_pill.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_mode_pill.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_space",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_space_off.png",
+      "on": "./assets/inputs/keypad/vkpd_space_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_space_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_space_on.png"
+    },
+    {
+      "id": "vkpd_space_blue",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_space_blue.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_space_blue.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_space_ico",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_space_ico.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_space_ico.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_space_white",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_space_white.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_space_white.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_sym",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_sym_off.png",
+      "on": "./assets/inputs/keypad/vkpd_sym_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_sym_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_sym_on.png"
+    },
+    {
+      "id": "vkpd_sym_next",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_sym_next_off.png",
+      "on": "./assets/inputs/keypad/vkpd_sym_next_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_sym_next_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_sym_next_on.png"
+    },
+    {
+      "id": "vkpd_sym_prev",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_sym_prev_off.png",
+      "on": "./assets/inputs/keypad/vkpd_sym_prev_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_sym_prev_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_sym_prev_on.png"
+    },
+    {
+      "id": "vkpd_toolbar_bg",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_toolbar_bg.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_toolbar_bg.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vkpd_util_bg",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_util_bg_off.png",
+      "on": "./assets/inputs/keypad/vkpd_util_bg_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_util_bg_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_util_bg_on.png"
+    },
+    {
+      "id": "vkpd_ve_key",
+      "category": "inputs",
+      "off": "./assets/inputs/keypad/vkpd_ve_key_off.png",
+      "on": "./assets/inputs/keypad/vkpd_ve_key_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_ve_key_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/inputs/keypad/vkpd_ve_key_on.png"
+    },
+    {
+      "id": "dlg_btn",
+      "category": "root",
+      "off": "./assets/dlg_btn.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dlg_btn.png",
+      "cdnOn": null
+    },
+    {
+      "id": "dlg_btn_active",
+      "category": "root",
+      "off": "./assets/dlg_btn_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/dlg_btn_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "lv_pressed",
+      "category": "root",
+      "off": "./assets/lv_pressed.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/lv_pressed.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_scroll_thumb",
+      "category": "root",
+      "off": "./assets/pb_scroll_thumb.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/pb_scroll_thumb.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_1_black",
+      "category": "root",
+      "off": "./assets/softbar_1_black.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_1_black.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_1_green",
+      "category": "root",
+      "off": "./assets/softbar_1_green.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_1_green.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_1_red",
+      "category": "root",
+      "off": "./assets/softbar_1_red.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_1_red.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_2_black",
+      "category": "root",
+      "off": "./assets/softbar_2_black.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_2_black.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_2_green",
+      "category": "root",
+      "off": "./assets/softbar_2_green.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_2_green.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_2_red",
+      "category": "root",
+      "off": "./assets/softbar_2_red.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_2_red.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_3_black",
+      "category": "root",
+      "off": "./assets/softbar_3_black.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_3_black.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_3_green",
+      "category": "root",
+      "off": "./assets/softbar_3_green.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_3_green.png",
+      "cdnOn": null
+    },
+    {
+      "id": "softbar_3_red",
+      "category": "root",
+      "off": "./assets/softbar_3_red.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/softbar_3_red.png",
+      "cdnOn": null
+    },
+    {
+      "id": "status_bar_black",
+      "category": "root",
+      "off": "./assets/status_bar_black.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/status_bar_black.png",
+      "cdnOn": null
+    },
+    {
+      "id": "status_bar_green",
+      "category": "root",
+      "off": "./assets/status_bar_green.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/status_bar_green.png",
+      "cdnOn": null
+    },
+    {
+      "id": "status_bar_red",
+      "category": "root",
+      "off": "./assets/status_bar_red.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/status_bar_red.png",
+      "cdnOn": null
+    },
+    {
+      "id": "title_bar_black",
+      "category": "root",
+      "off": "./assets/title_bar_black.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/title_bar_black.png",
+      "cdnOn": null
+    },
+    {
+      "id": "title_bar_blue",
+      "category": "root",
+      "off": "./assets/title_bar_blue.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/title_bar_blue.png",
+      "cdnOn": null
+    },
+    {
+      "id": "title_bar_green",
+      "category": "root",
+      "off": "./assets/title_bar_green.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/title_bar_green.png",
+      "cdnOn": null
+    },
+    {
+      "id": "title_bar_red",
+      "category": "root",
+      "off": "./assets/title_bar_red.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/title_bar_red.png",
+      "cdnOn": null
+    },
+    {
+      "id": "tw_btn",
+      "category": "root",
+      "off": "./assets/tw_btn.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/tw_btn.png",
+      "cdnOn": null
+    },
+    {
+      "id": "tw_btn_active",
+      "category": "root",
+      "off": "./assets/tw_btn_active.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/tw_btn_active.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0008_27x27",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0008_27x27.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0008_27x27.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0009_27x27",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0009_27x27.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0009_27x27.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0010_27x27",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0010_27x27.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0010_27x27.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0011_19x18",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0011_19x18.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0011_19x18.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0012_19x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0012_19x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0012_19x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0013_19x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0013_19x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0013_19x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0014_26x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0014_26x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0014_26x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0015_23x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0015_23x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0015_23x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0016_23x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0016_23x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0016_23x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0017_23x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0017_23x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0017_23x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0018_23x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0018_23x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0018_23x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0019_21x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0019_21x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0019_21x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0020_21x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0020_21x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0020_21x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0021_21x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0021_21x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0021_21x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0022_21x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0022_21x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0022_21x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0023_21x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0023_21x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0023_21x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0024_28x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0024_28x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0024_28x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0025_28x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0025_28x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0025_28x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0026_28x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0026_28x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0026_28x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0027_28x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0027_28x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0027_28x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0028_28x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0028_28x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0028_28x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0029_26x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0029_26x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0029_26x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0030_28x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0030_28x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0030_28x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0031_19x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0031_19x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0031_19x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0032_19x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0032_19x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0032_19x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0033_33x20",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0033_33x20.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0033_33x20.png",
+      "cdnOn": null
+    },
+    {
+      "id": "idle_0046_33x20",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/idle_indicators/idle_0046_33x20.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/idle_indicators/idle_0046_33x20.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_3g",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_3g.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_3g.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_alarm",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_alarm.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_alarm.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_bat_0",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_bat_0.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_bat_0.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_bat_1",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_bat_1.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_bat_1.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_bat_2",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_bat_2.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_bat_2.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_bat_3",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_bat_3.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_bat_3.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_bat_4",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_bat_4.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_bat_4.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_bat_5",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_bat_5.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_bat_5.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_bt",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_bt.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_bt.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_edge",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_edge.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_edge.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_lock",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_lock.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_lock.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_music",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_music.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_music.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_net",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_net.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_net.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_sig_0",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_sig_0.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_sig_0.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_sig_1",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_sig_1.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_sig_1.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_sig_2",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_sig_2.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_sig_2.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_sig_3",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_sig_3.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_sig_3.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_sig_4",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_sig_4.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_sig_4.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_sig_5",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_sig_5.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_sig_5.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_sig_6",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_sig_6.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_sig_6.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_silent",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_silent.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_silent.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_sim",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_sim.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_sim.png",
+      "cdnOn": null
+    },
+    {
+      "id": "ind_vib",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/ind_vib.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/ind_vib.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sb_bg_dark_400x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/rbm_sb_bg_dark_400x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/rbm_sb_bg_dark_400x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sb_bg_green_240x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/rbm_sb_bg_green_240x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/rbm_sb_bg_green_240x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sb_bg_green_400x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/rbm_sb_bg_green_400x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/rbm_sb_bg_green_400x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sb_bg_red_240x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/rbm_sb_bg_red_240x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/rbm_sb_bg_red_240x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "rbm_sb_bg_red_400x23",
+      "category": "sb-icons",
+      "off": "./assets/sb-icons/rbm_sb_bg_red_400x23.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sb-icons/rbm_sb_bg_red_400x23.png",
+      "cdnOn": null
+    },
+    {
+      "id": "al_vol_fill_cap",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/al_vol_fill_cap.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/al_vol_fill_cap.png",
+      "cdnOn": null
+    },
+    {
+      "id": "al_vol_fill_mid",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/al_vol_fill_mid.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/al_vol_fill_mid.png",
+      "cdnOn": null
+    },
+    {
+      "id": "al_vol_thumb",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/al_vol_thumb_off.png",
+      "on": "./assets/sliders_progress/al_vol_thumb_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/al_vol_thumb_off.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/al_vol_thumb_on.png"
+    },
+    {
+      "id": "al_vol_track",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/al_vol_track.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/al_vol_track.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0000_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0000_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0000_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0001_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0001_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0001_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0002_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0002_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0002_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0003_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0003_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0003_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0004_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0004_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0004_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0005_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0005_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0005_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0006_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0006_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0006_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0007_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0007_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0007_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0008_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0008_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0008_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0009_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0009_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0009_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br1_0010_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br1_0010_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br1_0010_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br2_0000_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br2_0000_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br2_0000_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "br2_0001_200x11",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/progress_bar/br2_0001_200x11.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/progress_bar/br2_0001_200x11.png",
+      "cdnOn": null
+    },
+    {
+      "id": "iv_zoom_knob",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/iv_zoom_knob.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/iv_zoom_knob.png",
+      "cdnOn": null
+    },
+    {
+      "id": "iv_zoom_rail",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/iv_zoom_rail.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/iv_zoom_rail.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_seek_bg",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/mp_seek_bg.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/mp_seek_bg.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_seek_cap",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/mp_seek_cap.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/mp_seek_cap.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_seek_cap_dis",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/mp_seek_cap_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/mp_seek_cap_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_seek_fill",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/mp_seek_fill.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/mp_seek_fill.png",
+      "cdnOn": null
+    },
+    {
+      "id": "mp_seek_fill_dis",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/mp_seek_fill_dis.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/mp_seek_fill_dis.png",
+      "cdnOn": null
+    },
+    {
+      "id": "pb_scroll_thumb",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/pb_scroll_thumb.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/pb_scroll_thumb.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid032_15x28_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid032_15x28_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid032_15x28_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid183_194x194_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid183_194x194_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid183_194x194_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid185_62x48_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid185_62x48_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid185_62x48_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid229_226x13_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid229_226x13_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid229_226x13_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid232_5x9_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid232_5x9_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid232_5x9_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid235_1x11_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid235_1x11_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid235_1x11_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid361_60x114_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid361_60x114_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid361_60x114_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid368_60x114_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid368_60x114_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid368_60x114_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid391_55x112_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid391_55x112_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid391_55x112_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid399_87x114_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid399_87x114_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid399_87x114_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid405_87x114_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid405_87x114_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid405_87x114_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid422_60x100_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid422_60x100_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid422_60x100_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid425_60x100_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid425_60x100_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid425_60x100_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid430_51x114_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid430_51x114_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid430_51x114_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid435_51x114_t36",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid435_51x114_t36.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid435_51x114_t36.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid970_240x47_t20",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid970_240x47_t20.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid970_240x47_t20.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_cid971_240x47_t20",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_cid971_240x47_t20.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_cid971_240x47_t20.png",
+      "cdnOn": null
+    },
+    {
+      "id": "swf_color_swatches_152x20",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/swf_color_swatches_152x20.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/swf_color_swatches_152x20.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_bar_empty",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_bar_empty.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_bar_empty.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_bar_fill",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_bar_fill.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_bar_fill.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_btn_minus",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_btn_minus.png",
+      "on": "./assets/sliders_progress/vol_btn_minus_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_btn_minus.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_btn_minus_on.png"
+    },
+    {
+      "id": "vol_btn_plus",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_btn_plus.png",
+      "on": "./assets/sliders_progress/vol_btn_plus_on.png",
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_btn_plus.png",
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_btn_plus_on.png"
+    },
+    {
+      "id": "vol_ico_mute",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_ico_mute.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_ico_mute.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_ico_speaker",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_ico_speaker.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_ico_speaker.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_track_bg",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_track_bg.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_track_bg.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_vtick",
+      "category": "sliders_progress",
+      "off": null,
+      "on": "./assets/sliders_progress/vol_vtick_on.png",
+      "cdnOff": null,
+      "cdnOn": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_vtick_on.png"
+    },
+    {
+      "id": "vol_vtrack_bg",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_vtrack_bg.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_vtrack_bg.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_b0",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_b0.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_b0.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_b1",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_b1.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_b1.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_b2",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_b2.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_b2.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_b3",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_b3.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_b3.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_b4",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_b4.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_b4.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_b5",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_b5.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_b5.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_tab_vib",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_tab_vib.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_tab_vib.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_tab_vol",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_tab_vol.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_tab_vol.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_v0",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_v0.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_v0.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_v1",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_v1.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_v1.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_v2",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_v2.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_v2.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_v3",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_v3.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_v3.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_v4",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_v4.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_v4.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_v5",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_v5.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_v5.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_v6",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_v6.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_v6.png",
+      "cdnOn": null
+    },
+    {
+      "id": "vol_wheel_v7",
+      "category": "sliders_progress",
+      "off": "./assets/sliders_progress/vol_wheel_v7.png",
+      "on": null,
+      "cdnOff": "https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/assets/sliders_progress/vol_wheel_v7.png",
+      "cdnOn": null
+    }
+  ]
+}
