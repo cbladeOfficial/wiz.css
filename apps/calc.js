@@ -95,7 +95,7 @@ function evaluate() {
     return;
   }
 
-  //no. only
+  
   if (!/^[0-9+\-*/().\s]+$/.test(balanced)) return;
 
   try {

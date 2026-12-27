@@ -72,6 +72,25 @@
     prevMode: null,
   };
 
+  const DATA_KEY = "wiz_mp_library_data";
+  let libData = {
+    playlists: {},
+    recent: [],
+    plays: {},
+  };
+
+  const SETTINGS_KEY = "wiz_mp_settings";
+  let sleepTimerId = null;
+  let sleepMinutes = 0;
+
+  const SLEEP_OPTIONS = [
+    { min: 0, label: "Off" },
+    { min: 5, label: "5 minutes" },
+    { min: 15, label: "15 minutes" },
+    { min: 30, label: "30 minutes" },
+    { min: 60, label: "60 minutes" },
+  ];
+
   const $ = (id) => document.getElementById(id);
   const audioEl = $("mpAudio");
   const fileInput = $("mpFileInput");
@@ -81,6 +100,7 @@
     nowPlaying: $("mpViewNowPlaying"),
     library: $("mpViewLibrary"),
     trackList: $("mpViewTrackList"),
+    settings: $("mpViewSettings"),
   };
 
   function toast(msg) {
@@ -199,6 +219,147 @@
     });
   }
 
+  function loadLibData() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(DATA_KEY) || "null");
+      if (!saved) return;
+      if (saved.playlists && typeof saved.playlists === "object") {
+        libData.playlists = saved.playlists;
+      }
+      if (Array.isArray(saved.recent)) {
+        libData.recent = saved.recent;
+      }
+      if (saved.plays && typeof saved.plays === "object") {
+        libData.plays = saved.plays;
+      }
+    } catch {}
+  }
+
+  function saveLibData() {
+    try {
+      localStorage.setItem(DATA_KEY, JSON.stringify(libData));
+    } catch {}
+  }
+
+  function recordTrackPlay(track) {
+    if (!track) return;
+    libData.plays[track.id] = (libData.plays[track.id] || 0) + 1;
+    libData.recent = [
+      track.id,
+      ...libData.recent.filter((id) => id !== track.id),
+    ].slice(0, 20);
+    saveLibData();
+  }
+
+  function openAddToPlaylistDialog(track) {
+    if (!track) return;
+    const names = Object.keys(libData.playlists);
+
+    const items = [
+      {
+        label: "+ New playlist...",
+        action: () => {
+          showInputDialog({
+            title: "New playlist",
+            placeholder: "Playlist name",
+            maxLength: 24,
+            onSubmit: (raw) => {
+              const name = (raw || "").trim();
+              if (!name) return;
+              if (!libData.playlists[name]) {
+                libData.playlists[name] = [];
+              }
+              if (!libData.playlists[name].includes(track.id)) {
+                libData.playlists[name].push(track.id);
+              }
+              saveLibData();
+              toast(`Added to "${name}"`);
+            },
+          });
+        },
+      },
+    ];
+
+    names.forEach((name) => {
+      const alreadyIn = libData.playlists[name].includes(track.id);
+      items.push({
+        label: alreadyIn ? `✓ ${name}` : name,
+        action: () => {
+          if (alreadyIn) {
+            toast(`Already in "${name}"`);
+          } else {
+            libData.playlists[name].push(track.id);
+            saveLibData();
+            toast(`Added to "${name}"`);
+          }
+        },
+      });
+    });
+
+    showContextMenu(items);
+  }
+
+  function saveSettings() {
+    try {
+      localStorage.setItem(
+        SETTINGS_KEY,
+        JSON.stringify({
+          eqIndex: state.eqIndex,
+          repeatIndex: state.repeatIndex,
+          shuffle: state.shuffle,
+        }),
+      );
+    } catch {}
+  }
+
+  function loadSettings() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY) || "null");
+      if (!saved) return;
+      if (
+        Number.isInteger(saved.eqIndex) &&
+        saved.eqIndex >= 0 &&
+        saved.eqIndex < EQ_PRESETS.length
+      ) {
+        state.eqIndex = saved.eqIndex;
+      }
+      if (
+        Number.isInteger(saved.repeatIndex) &&
+        saved.repeatIndex >= 0 &&
+        saved.repeatIndex < REPEAT_MODES.length
+      ) {
+        state.repeatIndex = saved.repeatIndex;
+      }
+      if (typeof saved.shuffle === "boolean") {
+        state.shuffle = saved.shuffle;
+      }
+    } catch {}
+  }
+
+  function setSleepTimer(min) {
+    clearTimeout(sleepTimerId);
+    sleepTimerId = null;
+    sleepMinutes = min;
+
+    if (min > 0) {
+      sleepTimerId = setTimeout(
+        () => {
+          if (!audioEl.paused) audioEl.pause();
+          state.isPlaying = false;
+          sleepMinutes = 0;
+          renderUI();
+          renderSettings();
+          toast("Sleep timer ended");
+        },
+        min * 60 * 1000,
+      );
+      toast(`Sleep timer: ${min} min`);
+    } else {
+      toast("Sleep timer off");
+    }
+    renderSettings();
+  }
+
   function showView(name) {
     Object.entries(views).forEach(([key, el]) => {
       if (el) el.hidden = key !== name;
@@ -216,6 +377,16 @@
     }
     if (catId === "genres") {
       return new Set(TRACKS.map((t) => t.genre || "Music")).size;
+    }
+    if (catId === "playlists") return Object.keys(libData.playlists).length;
+    if (catId === "recent") {
+      return libData.recent.filter((id) => TRACKS.some((t) => t.id === id))
+        .length;
+    }
+    if (catId === "most") {
+      return Object.keys(libData.plays).filter((id) =>
+        TRACKS.some((t) => t.id === id),
+      ).length;
     }
     return 0;
   }
@@ -266,6 +437,66 @@
     titleEl.textContent = tlState.title;
     listEl.innerHTML = "";
 
+    if (tlState.mode === "playlists") {
+      const names = Object.keys(libData.playlists);
+
+      const newLi = document.createElement("li");
+      newLi.className = "tw-list-item mp-lib-row";
+      newLi.innerHTML = `
+        <div class="mp-lib-left">
+          <span class="mp-lib-label" style="color:#7b4894;font-weight:700;">+ New playlist</span>
+        </div>
+      `;
+      newLi.addEventListener("click", () => {
+        showInputDialog({
+          title: "New playlist",
+          placeholder: "Playlist name",
+          maxLength: 24,
+          onSubmit: (raw) => {
+            const name = (raw || "").trim();
+            if (!name) return;
+            if (!libData.playlists[name]) {
+              libData.playlists[name] = [];
+              saveLibData();
+              toast(`Created "${name}"`);
+              renderTrackList();
+            } else {
+              toast("Playlist already exists");
+            }
+          },
+        });
+      });
+      listEl.appendChild(newLi);
+
+      if (!names.length) return;
+
+      names.forEach((name) => {
+        const count = libData.playlists[name].filter((id) =>
+          TRACKS.some((t) => t.id === id),
+        ).length;
+        const li = document.createElement("li");
+        li.className = "tw-list-item mp-lib-row";
+        li.innerHTML = `
+          <div class="mp-lib-left">
+            <span class="mp-lib-label">${escapeHtmlSafe(name)}</span>
+          </div>
+          <span class="mp-lib-count">${count}</span>
+          <span class="tw-list-arrow"></span>
+        `;
+        li.addEventListener("click", () => {
+          tlState = {
+            mode: "playlist_items",
+            prevMode: "playlists",
+            groupKey: name,
+            title: name,
+          };
+          renderTrackList();
+        });
+        listEl.appendChild(li);
+      });
+      return;
+    }
+
     if (["artists", "albums", "genres"].includes(tlState.mode)) {
       const counts = new Map();
       TRACKS.forEach((t) => {
@@ -302,14 +533,31 @@
       return;
     }
 
-    const filtered = TRACKS.map((track, index) => ({ track, index })).filter(
-      ({ track }) => {
-        if (tlState.mode === "group" && tlState.prevMode) {
-          return getGroupKey(track, tlState.prevMode) === tlState.groupKey;
-        }
-        return true;
-      },
-    );
+    let filtered = TRACKS.map((track, index) => ({ track, index }));
+
+    if (tlState.mode === "group" && tlState.prevMode) {
+      filtered = filtered.filter(
+        ({ track }) =>
+          getGroupKey(track, tlState.prevMode) === tlState.groupKey,
+      );
+    } else if (tlState.mode === "playlist_items" && tlState.groupKey) {
+      const ids = libData.playlists[tlState.groupKey] || [];
+      filtered = filtered.filter(({ track }) => ids.includes(track.id));
+    } else if (tlState.mode === "recent") {
+      filtered = libData.recent
+        .map((id) => {
+          const index = TRACKS.findIndex((t) => t.id === id);
+          return index >= 0 ? { track: TRACKS[index], index } : null;
+        })
+        .filter(Boolean);
+    } else if (tlState.mode === "most") {
+      filtered = filtered
+        .filter(({ track }) => (libData.plays[track.id] || 0) > 0)
+        .sort(
+          (a, b) =>
+            (libData.plays[b.track.id] || 0) - (libData.plays[a.track.id] || 0),
+        );
+    }
 
     if (!filtered.length) {
       listEl.innerHTML = `<li class="tw-list-item"><span class="mp-lib-label">No tracks</span></li>`;
@@ -319,11 +567,16 @@
     filtered.forEach(({ track, index }) => {
       const li = document.createElement("li");
       const isCurrent = index === state.trackIndex;
+      const subText =
+        tlState.mode === "most"
+          ? `${libData.plays[track.id] || 0} plays · ${track.artist || "Unknown artist"}`
+          : track.artist || "Unknown artist";
+
       li.className = `tw-list-item mp-tl-row${isCurrent ? " is-playing" : ""}`;
       li.innerHTML = `
         <div class="mp-tl-info">
           <span class="mp-tl-title">${escapeHtmlSafe(track.title)}</span>
-          <span class="mp-tl-sub">${escapeHtmlSafe(track.artist || "Unknown artist")}</span>
+          <span class="mp-tl-sub">${escapeHtmlSafe(subText)}</span>
         </div>
         <span class="mp-tl-dur">${formatTime(track.duration || 0)}</span>
       `;
@@ -336,10 +589,6 @@
   }
 
   function openTrackList(catId, label) {
-    if (catId === "playlists" || catId === "recent" || catId === "most") {
-      toast(`${label} coming soon`);
-      return;
-    }
     tlState = {
       mode: catId,
       title: label,
@@ -348,6 +597,97 @@
     };
     renderTrackList();
     showView("trackList");
+  }
+
+  function renderSettings() {
+    const listEl = $("mpSettingsList");
+    if (!listEl) return;
+    listEl.innerHTML = "";
+
+    const rows = [
+      {
+        label: "Equalizer",
+        value: EQ_PRESETS[state.eqIndex].label,
+        arrow: true,
+        onClick: () => {
+          showContextMenu(
+            EQ_PRESETS.map((eq, idx) => ({
+              label: eq.label,
+              action: () => {
+                state.eqIndex = idx;
+                saveSettings();
+                renderUI();
+                renderSettings();
+                toast(`EQ: ${eq.label}`);
+              },
+            })),
+          );
+        },
+      },
+      {
+        label: "Repeat mode",
+        value: REPEAT_MODES[state.repeatIndex].label,
+        arrow: true,
+        onClick: () => {
+          showContextMenu(
+            REPEAT_MODES.map((rep, idx) => ({
+              label: rep.label,
+              action: () => {
+                state.repeatIndex = idx;
+                saveSettings();
+                renderUI();
+                renderSettings();
+                toast(`Repeat: ${rep.label}`);
+              },
+            })),
+          );
+        },
+      },
+      {
+        label: "Shuffle",
+        value: state.shuffle ? "On" : "Off",
+        arrow: false,
+        onClick: () => {
+          state.shuffle = !state.shuffle;
+          saveSettings();
+          renderUI();
+          renderSettings();
+          toast(state.shuffle ? "Shuffle on" : "Shuffle off");
+        },
+      },
+      {
+        label: "Sleep timer",
+        value: sleepMinutes > 0 ? `${sleepMinutes} min` : "Off",
+        arrow: true,
+        onClick: () => {
+          showContextMenu(
+            SLEEP_OPTIONS.map((opt) => ({
+              label: opt.label,
+              action: () => setSleepTimer(opt.min),
+            })),
+          );
+        },
+      },
+    ];
+
+    rows.forEach((r) => {
+      const li = document.createElement("li");
+      li.className = "tw-list-item mp-set-row";
+      li.innerHTML = `
+        <div class="mp-set-info">
+          <span class="mp-set-label">${escapeHtmlSafe(r.label)}</span>
+          <span class="mp-set-val">${escapeHtmlSafe(r.value)}</span>
+        </div>
+        ${r.arrow ? '<span class="tw-list-arrow"></span>' : ""}
+      `;
+      li.addEventListener("click", r.onClick);
+      listEl.appendChild(li);
+    });
+  }
+
+  function openSettings() {
+    renderSettings();
+    showView("settings");
   }
 
   async function loadPreloadedTracks() {
@@ -543,6 +883,7 @@
         .play()
         .then(() => {
           state.isPlaying = true;
+          recordTrackPlay(TRACKS[state.trackIndex]);
           renderUI();
         })
         .catch(() => {
@@ -690,7 +1031,10 @@
   });
 
   $("btnTlBack")?.addEventListener("click", () => {
-    if (tlState.mode === "group" && tlState.prevMode) {
+    if (
+      (tlState.mode === "group" || tlState.mode === "playlist_items") &&
+      tlState.prevMode
+    ) {
       const backCat = LIBRARY_CATEGORIES.find((c) => c.id === tlState.prevMode);
       openTrackList(tlState.prevMode, backCat ? backCat.label : "Library");
     } else {
@@ -730,13 +1074,22 @@
       });
     }
     showMessageBox({
-      title: "Send via",
-      message: `Ready to send "${cur.title}" via Bluetooth / Message / Email.`,
-      icon: `${ASSETS}/dialogs/mb_ico_info.png`,
+      message: "Not implemented",
+      icon: `${ASSETS}/dialogs/mb_ico_error.png`,
     });
   });
 
-  $("btnNpMore")?.addEventListener("click", () => {
+  $("btnNpMore")?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const menuEl = $("mpMenu");
+    if (
+      menuEl &&
+      (menuEl.classList.contains("is-open") || menuEl.style.display === "block")
+    ) {
+      if (typeof closeOverlays === "function") closeOverlays();
+      return;
+    }
+
     const cur = TRACKS[state.trackIndex];
     const items = [
       { label: "Music library", action: openLibrary },
@@ -758,7 +1111,7 @@
       items.push(
         {
           label: "Add to playlist",
-          action: () => toast("Playlists coming next!"),
+          action: () => openAddToPlaylistDialog(cur),
         },
         {
           label: "Jump to track time",
@@ -833,10 +1186,7 @@
       });
     }
 
-    items.push({
-      label: "Settings",
-      action: () => toast("Settings view next!"),
-    });
+    items.push({ label: "Settings", action: openSettings });
     showContextMenu(items);
   });
 
@@ -847,20 +1197,48 @@
 
   $("btnEq").addEventListener("click", () => {
     state.eqIndex = (state.eqIndex + 1) % EQ_PRESETS.length;
+    saveSettings();
     renderUI();
     toast(EQ_PRESETS[state.eqIndex].label);
   });
 
   $("btnRepeat").addEventListener("click", () => {
     state.repeatIndex = (state.repeatIndex + 1) % REPEAT_MODES.length;
+    saveSettings();
     renderUI();
     toast(`Repeat: ${REPEAT_MODES[state.repeatIndex].label}`);
   });
 
   $("btnShuffle").addEventListener("click", () => {
     state.shuffle = !state.shuffle;
+    saveSettings();
     renderUI();
     toast(state.shuffle ? "Shuffle on" : "Shuffle off");
+  });
+
+  $("btnSetBack")?.addEventListener("click", () => showView("nowPlaying"));
+  $("btnSetReset")?.addEventListener("click", () => {
+    showMessageBox({
+      title: "Settings",
+      message: "Reset all playback settings to default?",
+      icon: `${ASSETS}/dialogs/mb_ico_question.png`,
+      buttons: [
+        {
+          label: "Yes",
+          onClick: () => {
+            state.eqIndex = 0;
+            state.repeatIndex = 1;
+            state.shuffle = false;
+            setSleepTimer(0);
+            saveSettings();
+            renderUI();
+            renderSettings();
+            toast("Settings reset");
+          },
+        },
+        { label: "No" },
+      ],
+    });
   });
 
   if (fileInput) {
@@ -934,6 +1312,9 @@
     openAudioPicker: () => fileInput?.click(),
   };
 
+  loadLibData();
+  loadSettings();
   initSeekBar();
+  showView("nowPlaying");
   loadPreloadedTracks();
 })();
