@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvesegoe', 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100dvh;
+
+}
+
+.top-menu {
+    position: fixed;
+    top: 0;
+    background-color: white;
+    color: black;
+    padding-left: 100px;
+    padding-right: 100px;
+    width: 100%;
+    font-size: 28pt;
+    z-index: 999;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.main {
+    width: 100%;
+    min-height: 100%;
+    padding: 20pt;
+}
+
+.code-box {
+    background-color: white;
+    border: 1px solid #dddddd;
+    width: 60%;
+    padding: 10px;
+}
