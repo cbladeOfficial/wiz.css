@@ -307,3 +307,56 @@ body {
 .tw-circle-btn:active img.is-on {
   display: block;
 }
+
+.tw-menu {
+  max-height: 326px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.tw-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.mp-msgbox-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #14181f;
+}
+
+.mp-msgbox-left {
+  text-align: left;
+  width: 100%;
+  white-space: pre-line;
+}
+
+.mp-rate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 54px);
+  gap: 8px 6px;
+  justify-content: center;
+}
+.mp-rate-btn {
+  width: 54px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.mp-rate-btn img {
+  width: 54px;
+  height: 42px;
+  display: block;
+  pointer-events: none;
+}
+.mp-rate-btn img.is-on {
+  display: none;
+}
+.mp-rate-btn:active img.is-off,
+.mp-rate-btn.is-selected img.is-off {
+  display: none;
+}
+.mp-rate-btn:active img.is-on,
+.mp-rate-btn.is-selected img.is-on {
+  display: block;
+}

@@ -105,11 +105,7 @@ document.querySelectorAll(".tw-list-item").forEach((item) => {
       return;
     }
 
-    if (chk.checked) {
-      chk.checked = false;
-    } else {
-      chk.checked = true;
-    }
+    chk.checked = !chk.checked;
   });
 });
 
@@ -275,14 +271,6 @@ document.addEventListener("click", (e) => {
   }
 });
 
-document.addEventListener("click", (e) => {
-  if (!e.target.closest(".tw-combo")) {
-    document.querySelectorAll(".tw-combo.is-open").forEach((c) => {
-      c.classList.remove("is-open");
-    });
-  }
-});
-
 document.querySelectorAll(".tw-search-bar").forEach((bar) => {
   const input = bar.querySelector("input");
   const clearBtn = bar.querySelector(".tw-search-bar-clear");
@@ -338,3 +326,240 @@ if (pbSearch && pbList) {
 
   pbSearch.addEventListener("input", filterContacts);
 }
+
+(function () {
+  "use strict";
+
+  function escapeHtml(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function getOverlayEls() {
+    return {
+      menuBackdrop:
+        document.getElementById("mpMenuBackdrop") ||
+        document.querySelector(".tw-menu-backdrop"),
+      menuEl:
+        document.getElementById("mpMenu") || document.querySelector(".tw-menu"),
+      msgBackdrop:
+        document.getElementById("mpMsgBackdrop") ||
+        document.querySelector(".tw-msgbox-backdrop"),
+      msgBox:
+        document.getElementById("mpMsgBox") ||
+        document.querySelector(".tw-msgbox"),
+    };
+  }
+
+  function closeOverlays() {
+    const { menuBackdrop, menuEl, msgBackdrop, msgBox } = getOverlayEls();
+    if (menuBackdrop) menuBackdrop.classList.remove("is-open");
+    if (menuEl) {
+      menuEl.classList.remove("is-open");
+      menuEl.innerHTML = "";
+    }
+    if (msgBackdrop) msgBackdrop.classList.remove("is-open");
+    if (msgBox) msgBox.innerHTML = "";
+  }
+
+  function showContextMenu(items) {
+    const { menuBackdrop, menuEl } = getOverlayEls();
+    if (!menuBackdrop || !menuEl) return;
+
+    closeOverlays();
+    menuEl.innerHTML = "";
+
+    items.forEach((it) => {
+      const li = document.createElement("li");
+      li.className = "tw-menu-item";
+      li.innerHTML = `<span>${escapeHtml(it.label)}</span>${it.submenu ? '<span class="tw-list-arrow"></span>' : ""}`;
+      li.addEventListener("click", (e) => {
+        e.stopPropagation();
+        closeOverlays();
+        if (it.action) it.action();
+      });
+      menuEl.appendChild(li);
+    });
+
+    menuBackdrop.classList.add("is-open");
+    menuEl.classList.add("is-open");
+  }
+
+  function showMessageBox({
+    title,
+    message,
+    icon,
+    alignLeft = false,
+    buttons = [{ label: "OK" }],
+  }) {
+    const { msgBackdrop, msgBox } = getOverlayEls();
+    if (!msgBackdrop || !msgBox) return;
+
+    closeOverlays();
+    msgBox.innerHTML = "";
+
+    if (title) {
+      const t = document.createElement("div");
+      t.className = "mp-msgbox-title";
+      t.textContent = title;
+      msgBox.appendChild(t);
+    }
+    if (icon) {
+      const img = document.createElement("img");
+      img.className = "tw-msgbox-icon";
+      img.src = icon;
+      img.alt = "";
+      msgBox.appendChild(img);
+    }
+
+    const msg = document.createElement("div");
+    msg.className = `tw-msgbox-text${alignLeft ? " mp-msgbox-left" : ""}`;
+    msg.textContent = message;
+    msgBox.appendChild(msg);
+
+    const acts = document.createElement("div");
+    acts.className = "tw-msgbox-actions";
+    buttons.forEach((b) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tw-btn-mb";
+      btn.textContent = b.label;
+      btn.addEventListener("click", () => {
+        closeOverlays();
+        if (b.onClick) b.onClick();
+      });
+      acts.appendChild(btn);
+    });
+
+    msgBox.appendChild(acts);
+    msgBackdrop.classList.add("is-open");
+  }
+
+  function showInputDialog({
+    title,
+    initial = "",
+    placeholder = "",
+    maxLength = 24,
+    okLabel = "OK",
+    onSubmit,
+  }) {
+    const { msgBackdrop, msgBox } = getOverlayEls();
+    if (!msgBackdrop || !msgBox) return;
+
+    closeOverlays();
+    msgBox.innerHTML = "";
+
+    if (title) {
+      const t = document.createElement("div");
+      t.className = "mp-msgbox-title";
+      t.textContent = title;
+      msgBox.appendChild(t);
+    }
+
+    const input = document.createElement("input");
+    input.type = "text";
+    input.className = "tw-input";
+    input.value = initial;
+    input.placeholder = placeholder;
+    input.maxLength = maxLength;
+    msgBox.appendChild(input);
+
+    const submit = () => {
+      const val = input.value;
+      closeOverlays();
+      if (onSubmit) onSubmit(val);
+    };
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") submit();
+    });
+
+    const acts = document.createElement("div");
+    acts.className = "tw-msgbox-actions";
+
+    const okBtn = document.createElement("button");
+    okBtn.type = "button";
+    okBtn.className = "tw-btn-mb";
+    okBtn.textContent = okLabel;
+    okBtn.addEventListener("click", submit);
+
+    const cancelBtn = document.createElement("button");
+    cancelBtn.type = "button";
+    cancelBtn.className = "tw-btn-mb";
+    cancelBtn.textContent = "Cancel";
+    cancelBtn.addEventListener("click", closeOverlays);
+
+    acts.append(okBtn, cancelBtn);
+    msgBox.appendChild(acts);
+    msgBackdrop.classList.add("is-open");
+    setTimeout(() => {
+      input.focus();
+      input.select();
+    }, 20);
+  }
+
+  function showCustomDialog({ title, content, buttons = [{ label: "Back" }] }) {
+    const { msgBackdrop, msgBox } = getOverlayEls();
+    if (!msgBackdrop || !msgBox) return;
+
+    closeOverlays();
+    msgBox.innerHTML = "";
+
+    if (title) {
+      const t = document.createElement("div");
+      t.className = "mp-msgbox-title";
+      t.textContent = title;
+      msgBox.appendChild(t);
+    }
+
+    if (content) msgBox.appendChild(content);
+
+    const acts = document.createElement("div");
+    acts.className = "tw-msgbox-actions";
+    buttons.forEach((b) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tw-btn-mb";
+      btn.textContent = b.label;
+      btn.addEventListener("click", () => {
+        closeOverlays();
+        if (b.onClick) b.onClick();
+      });
+      acts.appendChild(btn);
+    });
+
+    msgBox.appendChild(acts);
+    msgBackdrop.classList.add("is-open");
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const { menuBackdrop, msgBackdrop } = getOverlayEls();
+    if (menuBackdrop) menuBackdrop.addEventListener("click", closeOverlays);
+    if (msgBackdrop) {
+      msgBackdrop.addEventListener("click", (e) => {
+        if (e.target === msgBackdrop) closeOverlays();
+      });
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeOverlays();
+  });
+
+  window.wiz = Object.assign(window.wiz || {}, {
+    escapeHtml,
+    closeOverlays,
+    showContextMenu,
+    showMessageBox,
+    showInputDialog,
+    showCustomDialog,
+    showToast,
+  });
+  window.closeOverlays = closeOverlays;
+  window.showContextMenu = showContextMenu;
+  window.showMessageBox = showMessageBox;
+  window.showInputDialog = showInputDialog;
+  window.showCustomDialog = showCustomDialog;
+})();

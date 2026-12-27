@@ -564,3 +564,40 @@
   initSeekBar();
   loadPreloadedTracks();
 })();
+
+const menuBackdrop = $("mpMenuBackdrop");
+const menuEl = $("mpMenu");
+const msgBackdrop = $("mpMsgBox");
+const ratings = {};
+const msgBox = $("mpMsgBox");
+
+function showRateDialog(track) {
+  const current = ratings[track.id] || 0;
+  const grid = document.createElement("div");
+  grid.className = "mp-rate-grid";
+
+  [1, 2, 3, 4, 5, 0].forEach((val) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `mp-rate-btn${val === current ? " is-selected" : ""}`;
+    btn.title = val === 0 ? "No rating" : `${val} star${val > 1 ? "s" : ""}`;
+    btn.innerHTML = `
+        <img class="is-off" src="${ASSETS}/icons/music/mp_rate_${val}_off.png" alt="${btn.title}" />
+        <img class="is-on"  src="${ASSETS}/icons/music/mp_rate_${val}_on.png"  alt="" />
+      `;
+    btn.addEventListener("click", () => {
+      ratings[track.id] = val;
+      const starsEl = $("mpStarsBadge");
+      if (starsEl) starsEl.textContent = val > 0 ? formatStars(val) : "";
+      closeOverlays();
+      toast(val > 0 ? `Rated ${formatStars(val)}` : "No rating");
+    });
+    grid.appendChild(btn);
+  });
+
+  showCustomDialog({
+    title: "Rate track",
+    content: grid,
+    buttons: [{ label: "Back" }],
+  });
+}
