@@ -929,8 +929,11 @@
             <section id="overlays">
               <h2>Overlays</h2>
               <p>
-                Required empty elements for menus, message boxes, and toasts.
+                Add these empty elements inside your app container (or at the
+                bottom of <code>&lt;body&gt;</code>), then trigger them from JS.
               </p>
+
+              <p style="margin-top: 12px">HTML:</p>
               <div class="code-box">
                 <code id="docOverlays"
                   >&lt;div class="tw-menu-backdrop"
@@ -945,6 +948,90 @@
                   >Copy code</a
                 >
               </div>
+
+              <p style="margin-top: 14px"><b>Menu</b></p>
+              <p>
+                Pass an array of items with <code>label</code>, optional
+                <code>submenu</code>, and <code>action</code>.
+              </p>
+              <div class="code-box">
+                <code id="docMenuJs"
+                  >showContextMenu([<br />
+                  &nbsp;&nbsp;{ label: "Call", action: () =&gt;
+                  showToast("Calling...") },<br />
+                  &nbsp;&nbsp;{ label: "Groups", submenu: true, action: () =&gt;
+                  {} },<br />
+                  &nbsp;&nbsp;{ label: "Favourites" },<br />
+                  &nbsp;&nbsp;{ label: "Delete", action: () =&gt;
+                  showToast("Deleted") }<br />
+                  ]);</code
+                ><br /><br /><a href="javascript:copyCode('docMenuJs')"
+                  >Copy code</a
+                >
+              </div>
+
+              <p style="margin-top: 14px"><b>Toast</b></p>
+              <p>
+                Pass a message and an optional container element ID to pin it
+                inside an app screen.
+              </p>
+              <div class="code-box">
+                <code id="docToastJs"
+                  >// Global toast<br />
+                  showToast("Saved!");<br />
+                  <br />
+                  // Scoped inside a specific container<br />
+                  showToast("Message deleted", "pbContainer");</code
+                ><br /><br /><a href="javascript:copyCode('docToastJs')"
+                  >Copy code</a
+                >
+              </div>
+
+              <p style="margin-top: 14px"><b>Message Box (with options)</b></p>
+              <p>
+                Customize <code>title</code>, <code>message</code>,
+                <code>icon</code>, <code>alignLeft</code>, and
+                <code>buttons</code>.
+              </p>
+              <div class="code-box">
+                <code id="docMsgBoxJs"
+                  >showMessageBox({<br />
+                  &nbsp;&nbsp;title: "Notice",<br />
+                  &nbsp;&nbsp;message: "Delete message?",<br />
+                  &nbsp;&nbsp;icon: wizAsset("dialogs/mb_ico_question.png"),<br />
+                  &nbsp;&nbsp;alignLeft: false,<br />
+                  &nbsp;&nbsp;buttons: [<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;{ label: "Yes", onClick: () =&gt;
+                  showToast("Deleted") },<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;{ label: "No" }<br />
+                  &nbsp;&nbsp;]<br />
+                  });</code
+                ><br /><br /><a href="javascript:copyCode('docMsgBoxJs')"
+                  >Copy code</a
+                >
+              </div>
+
+              <p style="margin-top: 14px"><b>Input Box</b></p>
+              <p>
+                Prompt the user for a single line of text and handle it in
+                <code>onSubmit</code>.
+              </p>
+              <div class="code-box">
+                <code id="docInputJs"
+                  >showInputDialog({<br />
+                  &nbsp;&nbsp;title: "Rename",<br />
+                  &nbsp;&nbsp;initial: "Untitled",<br />
+                  &nbsp;&nbsp;placeholder: "Enter name...",<br />
+                  &nbsp;&nbsp;maxLength: 24,<br />
+                  &nbsp;&nbsp;okLabel: "Save",<br />
+                  &nbsp;&nbsp;onSubmit: (value) =&gt; showToast("Saved: " +
+                  value)<br />
+                  });</code
+                ><br /><br /><a href="javascript:copyCode('docInputJs')"
+                  >Copy code</a
+                >
+              </div>
+
               <div class="live-preview">
                 <span class="live-preview-label">Preview</span>
                 <div style="display: flex; flex-wrap: wrap; gap: 6px">
@@ -963,7 +1050,10 @@
                         title: 'Notice',
                         message: 'Delete message?',
                         icon: wizAsset('dialogs/mb_ico_question.png'),
-                        buttons: [{ label: 'Yes' }, { label: 'No' }],
+                        buttons: [
+                          { label: 'Yes', onClick: () => showToast('Deleted') },
+                          { label: 'No' },
+                        ],
                       })
                     "
                   >
@@ -975,7 +1065,10 @@
                     onclick="
                       showInputDialog({
                         title: 'Rename',
+                        initial: 'Untitled',
                         placeholder: 'Enter text...',
+                        okLabel: 'Save',
+                        onSubmit: (v) => showToast('Saved: ' + v),
                       })
                     "
                   >
@@ -986,10 +1079,13 @@
                     class="tw-btn-mb"
                     onclick="
                       showContextMenu([
-                        { label: 'Call' },
+                        {
+                          label: 'Call',
+                          action: () => showToast('Calling...'),
+                        },
                         { label: 'Groups', submenu: true },
                         { label: 'Favourites' },
-                        { label: 'Delete' },
+                        { label: 'Delete', action: () => showToast('Deleted') },
                       ])
                     "
                   >
@@ -1001,9 +1097,7 @@
 
             <section id="classes">
               <h2>All Classes</h2>
-              <p>
-                CSS classes used across <code>wiz.css</code>.
-              </p>
+              <p>CSS classes used across <code>wiz.css</code>.</p>
               <table class="docs-table">
                 <thead>
                   <tr>
