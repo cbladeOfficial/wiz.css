@@ -257,7 +257,7 @@
 
     const items = [
       {
-        label: "+ New playlist...",
+        label: "New playlist...",
         action: () => {
           showInputDialog({
             title: "New playlist",
