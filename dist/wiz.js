@@ -328,7 +328,7 @@ if (pbSearch && pbList) {
 
     contacts.forEach((item) => {
       const name =
-        item.querySelector(".tw-list__title")?.textContent || item.textContent;
+        item.querySelector(".tw-list-title")?.textContent || item.textContent;
       const match = name.toLowerCase().includes(query);
       item.style.display = match ? "" : "none";
       if (match) visibleCount++;
