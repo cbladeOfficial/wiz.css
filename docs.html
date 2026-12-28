@@ -2,28 +2,274 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>wiz.css</title>
+    <title>Documentation — wiz.css</title>
     <link rel="stylesheet" href="dist/wiz.css" />
     <link rel="stylesheet" href="index.css" />
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
+    <style>
+      .docs-wrap {
+        display: flex;
+        gap: 24px;
+        align-items: flex-start;
+        margin-top: 16px;
+      }
+      .docs-sidebar {
+        width: 190px;
+        flex-shrink: 0;
+        position: sticky;
+        top: 16px;
+        font-size: 13px;
+        border-right: 1px solid #090d11;
+        padding-right: 14px;
+      }
+      .docs-sidebar ul {
+        list-style: none;
+        padding: 0;
+        margin: 4px 0 14px;
+      }
+      .docs-sidebar li {
+        margin: 4px 0;
+      }
+      .docs-content {
+        flex: 1;
+        min-width: 0;
+      }
+      .docs-content section {
+        margin-bottom: 28px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #090d11;
+      }
+      .docs-content h2 {
+        margin: 0 0 8px;
+        font-size: 18pt;
+      }
+      .docs-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        font-size: 13px;
+        background: transparent;
+      }
+      .docs-table th,
+      .docs-table td {
+        border: 1px solid #090d11;
+        padding: 6px 8px;
+        text-align: left;
+      }
+      .docs-table th {
+        background: rgba(9, 13, 17, 0.08);
+      }
+      .code-box {
+        background: #ffffff;
+        border: 1px solid #090d11;
+        padding: 10px;
+        overflow-x: auto;
+        font-size: 12px;
+        margin-top: 8px;
+      }
+      @media (max-width: 720px) {
+        .docs-wrap {
+          flex-direction: column;
+        }
+        .docs-sidebar {
+          width: 100%;
+          position: static;
+          border-right: 0;
+          border-bottom: 1px solid #090d11;
+          padding-right: 0;
+          padding-bottom: 10px;
+        }
+      }
+    </style>
   </head>
   <body bgcolor="#95ADC6" text="#090D11" vlink="#0000ff" alink="#0000ff">
     <div class="container">
       <div class="top-menu">
         wiz.css
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="index.html">Home</a
-        >&nbsp;&nbsp;&nbsp;
+        <a href="index.html">Home</a>&nbsp;&nbsp;&nbsp;
         <a href="docs.html"><b>Documentation</b></a>&nbsp;&nbsp;&nbsp;
         <a href="textures.html">Textures</a>&nbsp;&nbsp;&nbsp;
-        <a href="https://github.com/cbladeOfficial/wiz.css">GitHub</a
-        >&nbsp;&nbsp;&nbsp;
+        <a href="https://github.com/cbladeOfficial/wiz.css">GitHub</a>
       </div>
+
       <div class="main">
         <br /><br /><br />
-        <span style="font-size: 28pt"
-          >The Framework Documentation...</span
-        >
+        <span style="font-size: 28pt">The Framework Documentation...</span>
+        <p style="margin-top: 8px">
+          Everything you need to build TouchWiz 1.5 style web apps with pure HTML, CSS, and vanilla JavaScript.
+        </p>
+
+        <div class="docs-wrap">
+          <!-- Left Sticky Sidebar -->
+          <aside class="docs-sidebar">
+            <b>Getting Started</b>
+            <ul>
+              <li><a href="#install">Installation</a></li>
+              <li><a href="#assets">Asset Paths</a></li>
+              <li><a href="#skeleton">App Skeleton</a></li>
+            </ul>
+            <b>Layout &amp; Chrome</b>
+            <ul>
+              <li><a href="#chrome">Container &amp; Bars</a></li>
+              <li><a href="#views">Multi-View</a></li>
+            </ul>
+            <b>Components</b>
+            <ul>
+              <li><a href="#lists">Lists</a></li>
+              <li><a href="#marquee">Marquee Text</a></li>
+              <li><a href="#overlays">Overlays</a></li>
+            </ul>
+            <b>JavaScript API</b>
+            <ul>
+              <li><a href="#js-api">wiz.js Helpers</a></li>
+            </ul>
+            <b>Demos</b>
+            <ul>
+              <li><a href="apps/calculator.html">Calculator</a></li>
+              <li><a href="apps/music.html">Music Player</a></li>
+              <li><a href="dist/index.html">More Demos</a></li>
+            </ul>
+          </aside>
+
+          <!-- Main Content -->
+          <article class="docs-content">
+            <section id="install">
+              <h2>1. Installation</h2>
+              <p>Include <code>wiz.css</code> and <code>wiz.js</code> locally after cloning, or load them directly via jsDelivr CDN.</p>
+              <div class="code-box">
+                <code id="docLocal">
+                  &lt;link rel="stylesheet" href="./dist/wiz.css" /&gt;<br />
+                  &lt;script src="./dist/wiz.js"&gt;&lt;/script&gt;
+                </code>
+                <br /><br /><a href="javascript:copyCode('docLocal')">Copy local snippet</a>
+              </div>
+              <div class="code-box">
+                <code id="docCdn">
+                  &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.css" /&gt;<br />
+                  &lt;script src="https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.js"&gt;&lt;/script&gt;
+                </code>
+                <br /><br /><a href="javascript:copyCode('docCdn')">Copy CDN snippet</a>
+              </div>
+            </section>
+
+            <section id="assets">
+              <h2>2. Asset Paths</h2>
+              <p>
+                CSS background textures in <code>wiz.css</code> use relative <code>./assets/...</code> paths, so they resolve automatically both locally and over jsDelivr.
+                Browse and copy individual icons (including <code>_off</code> / <code>_on</code> states) in the <a href="textures.html">Textures directory</a>.
+              </p>
+              <div class="code-box">
+                <code>&lt;script&gt;window.WIZ_ASSET_BASE = "/my-custom-assets/";&lt;/script&gt;</code>
+              </div>
+            </section>
+
+            <section id="skeleton">
+              <h2>3. App Skeleton</h2>
+              <p>Wrap every screen inside <code>.tw-container</code> with a theme modifier like <code>.tw-green-theme</code>, stacking status bar, title bar, body, and soft bar.</p>
+              <div class="code-box">
+                <code id="docSkel">
+                  &lt;div class="tw-container tw-green-theme" id="myApp"&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-status-bar"&gt;...&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-view"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="tw-title-bar"&gt;&lt;span&gt;My App&lt;/span&gt;&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="tw-body"&gt;...&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="tw-soft-bar tw-soft-bar-2"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="tw-soft-bar-btn"&gt;OK&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="tw-soft-bar-btn"&gt;Back&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &lt;/div&gt;
+                </code>
+                <br /><br /><a href="javascript:copyCode('docSkel')">Copy skeleton</a>
+              </div>
+            </section>
+
+            <section id="chrome">
+              <h2>4. Container &amp; Bars</h2>
+              <table class="docs-table">
+                <thead>
+                  <tr><th>Class</th><th>Purpose</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>.tw-container</code></td><td>Main phone screen container (240&times;400px).</td></tr>
+                  <tr><td><code>.tw-green-theme</code></td><td>Applies the green TouchWiz 1.5 accent palette.</td></tr>
+                  <tr><td><code>.tw-status-bar</code></td><td>Top signal, EDGE, SIM, battery, and clock bar.</td></tr>
+                  <tr><td><code>.tw-title-bar</code></td><td>Header bar with optional left/right button slots.</td></tr>
+                  <tr><td><code>.tw-body</code></td><td>Scrollable main content area.</td></tr>
+                  <tr><td><code>.tw-soft-bar-2</code> / <code>-3</code></td><td>Bottom 2- or 3-button TouchWiz softkey bar.</td></tr>
+                  <tr><td><code>.tw-soft-bar-btn</code></td><td>Individual softkey button inside a soft bar.</td></tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section id="views">
+              <h2>5. Multi-View (<code>.tw-view</code>)</h2>
+              <p>Use <code>.tw-view</code> on each screen and toggle the HTML <code>hidden</code> attribute to switch views without reloading.</p>
+              <div class="code-box">
+                <code>
+                  &lt;div class="tw-view" id="viewHome"&gt;...&lt;/div&gt;<br />
+                  &lt;div class="tw-view" id="viewSettings" hidden&gt;...&lt;/div&gt;
+                </code>
+              </div>
+            </section>
+
+            <section id="lists">
+              <h2>6. Lists</h2>
+              <p>Use <code>.tw-list</code> and <code>.tw-list-item</code> for scrollable TouchWiz menu rows.</p>
+              <div class="code-box">
+                <code>
+                  &lt;ul class="tw-list"&gt;<br />
+                  &nbsp;&nbsp;&lt;li class="tw-list-item"&gt;Contacts&lt;/li&gt;<br />
+                  &nbsp;&nbsp;&lt;li class="tw-list-item"&gt;Settings&lt;/li&gt;<br />
+                  &lt;/ul&gt;
+                </code>
+              </div>
+            </section>
+
+            <section id="marquee">
+              <h2>7. Marquee Text</h2>
+              <p>Wrap long titles in <code>.tw-marquee</code> &gt; <code>.tw-marquee-text</code> and toggle <code>.is-marquee</code> to scroll them horizontally.</p>
+              <div class="code-box">
+                <code>
+                  &lt;div class="tw-marquee"&gt;<br />
+                  &nbsp;&nbsp;&lt;span class="tw-marquee-text is-marquee"&gt;Very long title&lt;/span&gt;<br />
+                  &lt;/div&gt;
+                </code>
+              </div>
+            </section>
+
+            <section id="overlays">
+              <h2>8. Overlays Markup</h2>
+              <p>Include these empty containers inside <code>.tw-container</code> if you plan to trigger menus or dialogs with <code>wiz.js</code>.</p>
+              <div class="code-box">
+                <code>
+                  &lt;div class="tw-menu-backdrop" id="myMenuBackdrop"&gt;&lt;/div&gt;<br />
+                  &lt;ul class="tw-menu" id="myMenu"&gt;&lt;/ul&gt;<br />
+                  &lt;div class="tw-msgbox-backdrop" id="myMsgBackdrop"&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-msgbox" id="myMsgBox"&gt;&lt;/div&gt;<br />
+                  &lt;/div&gt;
+                </code>
+              </div>
+            </section>
+
+            <section id="js-api" style="border-bottom: 0">
+              <h2>9. JavaScript API (<code>wiz.js</code>)</h2>
+              <table class="docs-table">
+                <thead>
+                  <tr><th>Function</th><th>Description</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>showToast(msg, containerId)</code></td><td>Shows a brief TouchWiz toast notification.</td></tr>
+                  <tr><td><code>showContextMenu(items)</code></td><td>Opens a menu anchored above the soft bar.</td></tr>
+                  <tr><td><code>showMessageBox(options)</code></td><td>Displays an info, warning, or confirmation dialog.</td></tr>
+                  <tr><td><code>showInputDialog(options)</code></td><td>Prompts the user for a single line of text.</td></tr>
+                  <tr><td><code>closeOverlays()</code></td><td>Closes any open context menu or dialog.</td></tr>
+                </tbody>
+              </table>
+            </section>
+          </article>
+        </div>
       </div>
     </div>
   </body>

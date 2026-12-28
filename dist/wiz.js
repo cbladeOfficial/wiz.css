@@ -1,3 +1,19 @@
+(function () {
+  const scriptSrc = document.currentScript?.src || "";
+  const defaultBase = scriptSrc
+    ? new URL("./assets/", scriptSrc).href
+    : "./dist/assets/";
+
+  window.WIZ_ASSET_BASE = window.WIZ_ASSET_BASE || defaultBase;
+  if (!window.WIZ_ASSET_BASE.endsWith("/")) {
+    window.WIZ_ASSET_BASE += "/";
+  }
+
+  window.wizAsset = function (relativePath) {
+    return window.WIZ_ASSET_BASE + String(relativePath).replace(/^\/+/, "");
+  };
+})();
+
 const scrollerTarget = document.querySelector(".tw-list");
 const rail = document.getElementById("twScroller");
 const thumb = document.getElementById("twScrollerThumb");
@@ -182,7 +198,7 @@ let onConfirmCallback = null;
 
 function openMsgBox(
   text,
-  { icon = "assets/dialogs/mb_ico_question.png", onYes = null } = {},
+  { icon = window.wizAsset("dialogs/mb_ico_question.png"), onYes = null } = {},
 ) {
   if (!msgBackdrop) return;
   msgText.textContent = text;
@@ -210,7 +226,7 @@ msgBackdrop?.addEventListener("click", (e) => {
 
 document.getElementById("deleteBtn")?.addEventListener("click", () => {
   openMsgBox("Delete message?", {
-    icon: "assets/dialogs/mb_ico_question.png",
+    icon: window.wizAsset("dialogs/mb_ico_question.png"),
     onYes: () => showToast("Message deleted", "pbContainer"),
   });
 });
@@ -549,6 +565,8 @@ if (pbSearch && pbList) {
   });
 
   window.wiz = Object.assign(window.wiz || {}, {
+    assetBase: window.WIZ_ASSET_BASE,
+    asset: window.wizAsset,
     escapeHtml,
     closeOverlays,
     showContextMenu,
