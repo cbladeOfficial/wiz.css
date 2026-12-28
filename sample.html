@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>wiz.css App</title>
+    <link rel="stylesheet" href="./dist/wiz.css" />
+  </head>
+  <body bgcolor="black">
+    <div class="tw-container tw-green-theme" id="myApp">
+      <!-- Status Bar -->
+      <div class="tw-status-bar">
+        <div class="tw-sb-left-icons">
+          <img
+            src="./dist/assets/sb-icons/ind_sig_6.png"
+            class="tw-sb-icon"
+            alt=""
+          />
+          <img
+            src="./dist/assets/sb-icons/ind_edge.png"
+            class="tw-sb-icon"
+            alt=""
+          />
+        </div>
+        <div class="tw-sb-right-icons">
+          <img
+            src="./dist/assets/sb-icons/ind_sim.png"
+            class="tw-sb-icon"
+            alt=""
+          />
+          <img
+            src="./dist/assets/sb-icons/ind_bat_5.png"
+            class="tw-sb-icon"
+            alt=""
+          />
+          <div class="tw-sb-value-box tw-sb-yellow">05:22</div>
+        </div>
+      </div>
+
+      <!-- View -->
+      <div class="tw-view">
+        <!-- Title Bar -->
+        <div class="tw-title-bar">
+          <span>My App</span>
+        </div>
+
+        <!-- Body -->
+        <div class="tw-body">
+          <ul class="tw-list">
+            <li class="tw-list-item">Hello TouchWiz!</li>
+            <li class="tw-list-item">Second item</li>
+          </ul>
+        </div>
+
+        <!-- Soft Bar -->
+        <div class="tw-soft-bar tw-soft-bar-2">
+          <button class="tw-soft-bar-btn" id="btnOk">OK</button>
+          <button class="tw-soft-bar-btn" id="btnBack">Back</button>
+        </div>
+      </div>
+
+      <!-- Overlays (optional) -->
+      <div class="tw-menu-backdrop" id="myMenuBackdrop"></div>
+      <ul class="tw-menu" id="myMenu"></ul>
+      <div class="tw-msgbox-backdrop" id="myMsgBackdrop">
+        <div class="tw-msgbox" id="myMsgBox"></div>
+      </div>
+    </div>
+
+    <div class="tw-toast" id="twToast"></div>
+    <script src="./dist/wiz.js"></script>
+  </body>
+</html>
