@@ -8,16 +8,16 @@ And we are giving the full framework, along with the original textures, out for 
 
 The version of TouchWiz that we have based our design off from was the version 1.5, which is quite old but it fits the "Frutiger" aero late 2000s aesthetic very well.
 
-- [Check out the documentation!](docs.html)
-- [Or Browse the Textures we used!](textures.html)
+- [Check out the documentation!](https://cbladeofficial.github.io/wiz.css/docs.html)
+- [Or Browse the Textures we used!](https://cbladeofficial.github.io/wiz.css/textures.html)
 
 <hr>
 
 ## Check out some of our demos on how we use this thing...
 
-- [Calculator](apps/calculator.html)
-- [Music player](apps/music.html)
-- [And many more designs!](dist/index.html)
+- [Calculator](https://cbladeofficial.github.io/wiz.css/apps/calculator.html)
+- [Music player](https://cbladeofficial.github.io/wiz.css/apps/music.html)
+- [And many more designs!](https://cbladeofficial.github.io/wiz.css/dist/index.html)
 
 <hr>
 
@@ -40,7 +40,7 @@ Or, if you decide to use it with the CDN...
 <script src="[https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.js](https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.js)"></script>
 ```
 
-And this is for getting started with a basic app layout! ([Preview](sample.html))
+And this is for getting started with a basic app layout! ([Preview](https://cbladeofficial.github.io/wiz.css/sample.html))
 
 ```html
 <!doctype html>
@@ -120,7 +120,7 @@ And this is for getting started with a basic app layout! ([Preview](sample.html)
 
 Then just save the code and open the HTML in your browser and it's done!
 
-For more info on how to use the framework, check out [the docs](docs.html)!
+For more info on how to use the framework, check out [the docs](https://cbladeofficial.github.io/wiz.css/docs.html)!
 
 <hr>
 
