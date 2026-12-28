@@ -2,30 +2,36 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Documentation — wiz.css</title>
+    <title>wiz.css</title>
     <link rel="stylesheet" href="dist/wiz.css" />
     <link rel="stylesheet" href="index.css" />
+    <script src="dist/wiz.js" defer></script>
     <script src="index.js" defer></script>
     <style>
+      .docs-heading {
+        font-size: 28pt;
+        display: block;
+        margin-top: 56px;
+        margin-bottom: 16px;
+      }
       .docs-wrap {
         display: flex;
-        gap: 24px;
+        gap: 28px;
         align-items: flex-start;
-        margin-top: 16px;
       }
       .docs-sidebar {
         width: 190px;
         flex-shrink: 0;
         position: sticky;
-        top: 16px;
-        font-size: 13px;
+        top: 76px;
+        font-size: 14pt;
         border-right: 1px solid #090d11;
         padding-right: 14px;
       }
       .docs-sidebar ul {
         list-style: none;
         padding: 0;
-        margin: 4px 0 14px;
+        margin: 6px 0 16px;
       }
       .docs-sidebar li {
         margin: 4px 0;
@@ -33,39 +39,127 @@
       .docs-content {
         flex: 1;
         min-width: 0;
+        font-size: 16pt;
       }
       .docs-content section {
+        scroll-margin-top: 76px;
         margin-bottom: 28px;
-        padding-bottom: 20px;
+        padding-bottom: 22px;
         border-bottom: 1px solid #090d11;
       }
       .docs-content h2 {
         margin: 0 0 8px;
-        font-size: 18pt;
+        font-size: 22pt;
+      }
+      .docs-content p {
+        margin: 0 0 10px;
       }
       .docs-table {
         width: 100%;
         border-collapse: collapse;
         margin-top: 10px;
-        font-size: 13px;
-        background: transparent;
+        font-size: 13pt;
       }
       .docs-table th,
       .docs-table td {
         border: 1px solid #090d11;
-        padding: 6px 8px;
+        padding: 6px 10px;
         text-align: left;
       }
       .docs-table th {
         background: rgba(9, 13, 17, 0.08);
       }
       .code-box {
-        background: #ffffff;
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 11pt;
+      }
+      .code-box code {
+        font-size: 11pt;
+      }
+      .live-preview {
+        margin-top: 10px;
+        padding: 12px;
         border: 1px solid #090d11;
-        padding: 10px;
-        overflow-x: auto;
-        font-size: 12px;
-        margin-top: 8px;
+        background: #dce5f0;
+      }
+      .live-preview-label {
+        font-size: 10pt;
+        font-weight: bold;
+        margin-bottom: 8px;
+        display: block;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .live-preview .tw-frame {
+        width: 240px;
+        max-width: 100%;
+        border: 1px solid #090d11;
+        background: #fff;
+        position: relative;
+        overflow: hidden;
+      }
+      #pbSearch {
+        width: 205px;
+        height: 40px;
+        border: 0;
+        outline: none;
+        background: transparent;
+        font-size: 14px;
+        color: var(--tw-text-dark);
+        position: absolute;
+        left: 44px;
+        right: 5px;
+        top: 5px;
+        display: flex;
+        align-items: center;
+        padding: 0 24px 0 9px;
+      }
+      /* Keep docs overlays pinned to the viewport instead of scrolling the page */
+      #mpMenuBackdrop,
+      #mpMsgBackdrop {
+        position: fixed !important;
+        inset: 0 !important;
+        z-index: 9998 !important;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 0, 0, 0.45);
+      }
+      #mpMenuBackdrop.is-open,
+      #mpMsgBackdrop.is-open {
+        display: flex !important;
+      }
+      #mpMenu {
+        position: fixed !important;
+        right: 16px !important;
+        bottom: 16px !important;
+        left: auto !important;
+        top: auto !important;
+        transform: none !important;
+        width: 180px;
+        height: auto !important;
+        min-height: 0 !important;
+        z-index: 9999 !important;
+        display: none;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      #mpMenu.is-open {
+        display: block !important;
+      }
+      #mpMsgBox {
+        position: relative !important;
+        width: 220px;
+        z-index: 9999 !important;
+      }
+      #twToast {
+        position: fixed !important;
+        bottom: 24px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        z-index: 10000 !important;
       }
       @media (max-width: 720px) {
         .docs-wrap {
@@ -76,8 +170,7 @@
           position: static;
           border-right: 0;
           border-bottom: 1px solid #090d11;
-          padding-right: 0;
-          padding-bottom: 10px;
+          padding: 0 0 12px;
         }
       }
     </style>
@@ -88,183 +181,1085 @@
         wiz.css
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         <a href="index.html">Home</a>&nbsp;&nbsp;&nbsp;
-        <a href="docs.html"><b>Documentation</b></a>&nbsp;&nbsp;&nbsp;
+        <a href="docs.html"><b>Documentation</b></a
+        >&nbsp;&nbsp;&nbsp;
         <a href="textures.html">Textures</a>&nbsp;&nbsp;&nbsp;
-        <a href="https://github.com/cbladeOfficial/wiz.css">GitHub</a>
+        <a href="https://github.com/cbladeOfficial/wiz.css">GitHub</a
+        >&nbsp;&nbsp;&nbsp;
       </div>
 
       <div class="main">
-        <br /><br /><br />
-        <span style="font-size: 28pt">The Framework Documentation...</span>
-        <p style="margin-top: 8px">
-          Everything you need to build TouchWiz 1.5 style web apps with pure HTML, CSS, and vanilla JavaScript.
-        </p>
+        <span class="docs-heading">The documentation framework...</span>
 
         <div class="docs-wrap">
-          <!-- Left Sticky Sidebar -->
           <aside class="docs-sidebar">
-            <b>Getting Started</b>
+            <b>Setup</b>
             <ul>
-              <li><a href="#install">Installation</a></li>
-              <li><a href="#assets">Asset Paths</a></li>
-              <li><a href="#skeleton">App Skeleton</a></li>
-            </ul>
-            <b>Layout &amp; Chrome</b>
-            <ul>
-              <li><a href="#chrome">Container &amp; Bars</a></li>
-              <li><a href="#views">Multi-View</a></li>
+              <li><a href="#install">Install</a></li>
+              <li><a href="#assets">Asset Base</a></li>
+              <li><a href="#applayout">App layout</a></li>
             </ul>
             <b>Components</b>
             <ul>
+              <li><a href="#bars">Status &amp; Title Bars</a></li>
+              <li><a href="#buttons">Buttons</a></li>
               <li><a href="#lists">Lists</a></li>
-              <li><a href="#marquee">Marquee Text</a></li>
+              <li><a href="#checkboxes">Checkboxes</a></li>
+              <li><a href="#radios">Radio Buttons</a></li>
+              <li><a href="#inputs">Inputs &amp; Textarea</a></li>
+              <li><a href="#search">Search Bar</a></li>
+              <li><a href="#slider">Slider</a></li>
+              <li><a href="#progress">Progress &amp; Seek Bar</a></li>
+              <li><a href="#combo">Combo Box</a></li>
+              <li><a href="#toolbar">Toolbar &amp; Soft Bar</a></li>
               <li><a href="#overlays">Overlays</a></li>
             </ul>
-            <b>JavaScript API</b>
+            <b>Reference</b>
             <ul>
-              <li><a href="#js-api">wiz.js Helpers</a></li>
-            </ul>
-            <b>Demos</b>
-            <ul>
-              <li><a href="apps/calculator.html">Calculator</a></li>
-              <li><a href="apps/music.html">Music Player</a></li>
-              <li><a href="dist/index.html">More Demos</a></li>
+              <li><a href="#classes">All Classes</a></li>
+              <li><a href="#js-api">JS API</a></li>
             </ul>
           </aside>
 
-          <!-- Main Content -->
           <article class="docs-content">
             <section id="install">
-              <h2>1. Installation</h2>
-              <p>Include <code>wiz.css</code> and <code>wiz.js</code> locally after cloning, or load them directly via jsDelivr CDN.</p>
+              <h2>Install</h2>
+              <p>Local:</p>
               <div class="code-box">
-                <code id="docLocal">
-                  &lt;link rel="stylesheet" href="./dist/wiz.css" /&gt;<br />
-                  &lt;script src="./dist/wiz.js"&gt;&lt;/script&gt;
-                </code>
-                <br /><br /><a href="javascript:copyCode('docLocal')">Copy local snippet</a>
+                <code id="docLocal"
+                  >&lt;link rel="stylesheet" href="./dist/wiz.css" /&gt;<br />&lt;script
+                  src="./dist/wiz.js"&gt;&lt;/script&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docLocal')"
+                  >Copy code</a
+                >
               </div>
+              <p style="margin-top: 15px">CDN:</p>
               <div class="code-box">
-                <code id="docCdn">
-                  &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.css" /&gt;<br />
-                  &lt;script src="https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.js"&gt;&lt;/script&gt;
-                </code>
-                <br /><br /><a href="javascript:copyCode('docCdn')">Copy CDN snippet</a>
+                <code id="docCdn"
+                  >&lt;link rel="stylesheet"
+                  href="https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.css"
+                  /&gt;<br />&lt;script
+                  src="https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.js"&gt;&lt;/script&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docCdn')"
+                  >Copy code</a
+                >
               </div>
             </section>
 
             <section id="assets">
-              <h2>2. Asset Paths</h2>
+              <h2>Asset Base</h2>
               <p>
-                CSS background textures in <code>wiz.css</code> use relative <code>./assets/...</code> paths, so they resolve automatically both locally and over jsDelivr.
-                Browse and copy individual icons (including <code>_off</code> / <code>_on</code> states) in the <a href="textures.html">Textures directory</a>.
+                Set this before loading <code>wiz.js</code> if your assets are
+                in a different folder.
               </p>
               <div class="code-box">
-                <code>&lt;script&gt;window.WIZ_ASSET_BASE = "/my-custom-assets/";&lt;/script&gt;</code>
+                <code id="docAsset"
+                  >&lt;script&gt;window.WIZ_ASSET_BASE =
+                  "/custom/assets/";&lt;/script&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docAsset')"
+                  >Copy code</a
+                >
               </div>
             </section>
 
-            <section id="skeleton">
-              <h2>3. App Skeleton</h2>
-              <p>Wrap every screen inside <code>.tw-container</code> with a theme modifier like <code>.tw-green-theme</code>, stacking status bar, title bar, body, and soft bar.</p>
+            <section id="applayout">
+              <h2>App layout</h2>
+              <p>
+                Wrap a screen in <code>.tw-container</code>. Add
+                <code>.tw-green-theme</code> or <code>.tw-black-theme</code> to
+                switch themes.
+              </p>
               <div class="code-box">
-                <code id="docSkel">
-                  &lt;div class="tw-container tw-green-theme" id="myApp"&gt;<br />
-                  &nbsp;&nbsp;&lt;div class="tw-status-bar"&gt;...&lt;/div&gt;<br />
-                  &nbsp;&nbsp;&lt;div class="tw-view"&gt;<br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="tw-title-bar"&gt;&lt;span&gt;My App&lt;/span&gt;&lt;/div&gt;<br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="tw-body"&gt;...&lt;/div&gt;<br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="tw-soft-bar tw-soft-bar-2"&gt;<br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="tw-soft-bar-btn"&gt;OK&lt;/button&gt;<br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="tw-soft-bar-btn"&gt;Back&lt;/button&gt;<br />
-                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br />
+                <code id="docSkel"
+                  >&lt;div class="container tw-container tw-green-theme"&gt;<br />
+                  &nbsp;&nbsp;&lt;div
+                  class="tw-status-bar"&gt;...&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;div
+                  class="tw-title-bar"&gt;Title&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-body"&gt;...&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-soft-bar tw-soft-bar-2"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-soft-bar-btn"&gt;Done&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-soft-bar-btn"&gt;Back&lt;/button&gt;<br />
                   &nbsp;&nbsp;&lt;/div&gt;<br />
-                  &lt;/div&gt;
-                </code>
-                <br /><br /><a href="javascript:copyCode('docSkel')">Copy skeleton</a>
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docSkel')"
+                  >Copy code</a
+                >
               </div>
             </section>
 
-            <section id="chrome">
-              <h2>4. Container &amp; Bars</h2>
-              <table class="docs-table">
-                <thead>
-                  <tr><th>Class</th><th>Purpose</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>.tw-container</code></td><td>Main phone screen container (240&times;400px).</td></tr>
-                  <tr><td><code>.tw-green-theme</code></td><td>Applies the green TouchWiz 1.5 accent palette.</td></tr>
-                  <tr><td><code>.tw-status-bar</code></td><td>Top signal, EDGE, SIM, battery, and clock bar.</td></tr>
-                  <tr><td><code>.tw-title-bar</code></td><td>Header bar with optional left/right button slots.</td></tr>
-                  <tr><td><code>.tw-body</code></td><td>Scrollable main content area.</td></tr>
-                  <tr><td><code>.tw-soft-bar-2</code> / <code>-3</code></td><td>Bottom 2- or 3-button TouchWiz softkey bar.</td></tr>
-                  <tr><td><code>.tw-soft-bar-btn</code></td><td>Individual softkey button inside a soft bar.</td></tr>
-                </tbody>
-              </table>
+            <section id="bars">
+              <h2>Status &amp; Title Bars</h2>
+              <p>
+                Top status bar with icons and clock, plus title bar with
+                optional left/right icon buttons. Add
+                <code>.tw-blue-bar</code> for the blue variant.
+              </p>
+              <div class="code-box">
+                <code id="docBars"
+                  >&lt;div class="tw-status-bar"&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-sb-left-icons"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;img class="tw-sb-icon"
+                  src="dist/assets/sb-icons/ind_sig_6.png" alt="" /&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;img class="tw-sb-icon"
+                  src="dist/assets/sb-icons/ind_3g.png" alt="" /&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;img class="tw-sb-icon"
+                  src="dist/assets/sb-icons/ind_bt.png" alt="" /&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-sb-right-icons"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;img class="tw-sb-icon"
+                  src="dist/assets/sb-icons/ind_sim.png" alt="" /&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;img class="tw-sb-icon"
+                  src="dist/assets/sb-icons/ind_bat_5.png" alt="" /&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="tw-sb-value-box
+                  tw-sb-yellow"&gt;12:45&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &lt;/div&gt;<br />
+                  &lt;div class="tw-title-bar"&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-title-bar-slot-left"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-hdr-btn"&gt;&lt;img
+                  src="dist/assets/buttons/mf_hdr_up_off.png" alt="Up"
+                  /&gt;&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;span&gt;Phonebook&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-title-bar-slot-right"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-hdr-btn"&gt;&lt;img
+                  src="dist/assets/buttons/mf_hdr_grid_off.png" alt="Grid"
+                  /&gt;&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docBars')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame">
+                  <div class="tw-status-bar">
+                    <div class="tw-sb-left-icons">
+                      <img
+                        class="tw-sb-icon"
+                        src="dist/assets/sb-icons/ind_sig_6.png"
+                        alt=""
+                      />
+                      <img
+                        class="tw-sb-icon"
+                        src="dist/assets/sb-icons/ind_3g.png"
+                        alt=""
+                      />
+                      <img
+                        class="tw-sb-icon"
+                        src="dist/assets/sb-icons/ind_bt.png"
+                        alt=""
+                      />
+                    </div>
+                    <div class="tw-sb-right-icons">
+                      <img
+                        class="tw-sb-icon"
+                        src="dist/assets/sb-icons/ind_sim.png"
+                        alt=""
+                      />
+                      <img
+                        class="tw-sb-icon"
+                        src="dist/assets/sb-icons/ind_bat_5.png"
+                        alt=""
+                      />
+                      <div class="tw-sb-value-box tw-sb-yellow">12:45</div>
+                    </div>
+                  </div>
+                  <div class="tw-title-bar">
+                    <div class="tw-title-bar-slot-left">
+                      <button class="tw-hdr-btn" aria-label="Up">
+                        <img
+                          src="dist/assets/buttons/mf_hdr_up_off.png"
+                          alt="Up"
+                        />
+                      </button>
+                    </div>
+                    <span>Phonebook</span>
+                    <div class="tw-title-bar-slot-right">
+                      <button class="tw-hdr-btn" aria-label="Grid">
+                        <img
+                          src="dist/assets/buttons/mf_hdr_grid_off.png"
+                          alt="Grid"
+                        />
+                      </button>
+                    </div>
+                  </div>
+                  <div class="tw-title-bar tw-blue-bar">Progress Meter</div>
+                </div>
+              </div>
             </section>
 
-            <section id="views">
-              <h2>5. Multi-View (<code>.tw-view</code>)</h2>
-              <p>Use <code>.tw-view</code> on each screen and toggle the HTML <code>hidden</code> attribute to switch views without reloading.</p>
+            <section id="buttons">
+              <h2>Buttons</h2>
+              <p>
+                Standard buttons, segmented pill toggles, message box buttons,
+                steel buttons, and square icon buttons.
+              </p>
               <div class="code-box">
-                <code>
-                  &lt;div class="tw-view" id="viewHome"&gt;...&lt;/div&gt;<br />
-                  &lt;div class="tw-view" id="viewSettings" hidden&gt;...&lt;/div&gt;
-                </code>
+                <code id="docButtons"
+                  >&lt;div class="tw-btn-section"&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-btn-row"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-btn"&gt;Save&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-btn"&gt;Cancel&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-seg-group"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="tw-btn-pill
+                  is-active" onclick="toggleSeg(this)"&gt;On&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="tw-btn-pill"
+                  onclick="toggleSeg(this)"&gt;Off&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-btn-row"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-btn-mb"&gt;OK&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-btn-steel"&gt;Options&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button
+                  class="tw-btn-sq"&gt;+&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docButtons')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame tw-black-theme" style="padding: 8px">
+                  <div class="tw-btn-section">
+                    <div class="tw-btn-row">
+                      <button class="tw-btn">Save</button>
+                      <button class="tw-btn">Cancel</button>
+                    </div>
+                    <div class="tw-seg-group">
+                      <button
+                        class="tw-btn-pill is-active"
+                        onclick="toggleSeg(this)"
+                      >
+                        On
+                      </button>
+                      <button class="tw-btn-pill" onclick="toggleSeg(this)">
+                        Off
+                      </button>
+                    </div>
+                    <div class="tw-btn-row">
+                      <button class="tw-btn-mb">OK</button>
+                      <button class="tw-btn-steel">Options</button>
+                      <button class="tw-btn-sq">+</button>
+                    </div>
+                  </div>
+                </div>
               </div>
             </section>
 
             <section id="lists">
-              <h2>6. Lists</h2>
-              <p>Use <code>.tw-list</code> and <code>.tw-list-item</code> for scrollable TouchWiz menu rows.</p>
+              <h2>Lists</h2>
+              <p>Scrollable rows for contacts, menus, or settings.</p>
               <div class="code-box">
-                <code>
-                  &lt;ul class="tw-list"&gt;<br />
-                  &nbsp;&nbsp;&lt;li class="tw-list-item"&gt;Contacts&lt;/li&gt;<br />
-                  &nbsp;&nbsp;&lt;li class="tw-list-item"&gt;Settings&lt;/li&gt;<br />
-                  &lt;/ul&gt;
-                </code>
+                <code id="docLists"
+                  >&lt;ul class="tw-list"&gt;<br />
+                  &nbsp;&nbsp;&lt;li class="tw-list-item"
+                  style="min-height:42px;padding:4px 6px 4px
+                  32px;justify-content:space-between;"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;span
+                  class="tw-list__title"&gt;Alice Ray&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;img
+                  src="dist/assets/buttons/pb_call_sq_off.png" width="32"
+                  height="32" alt="Call" /&gt;<br />
+                  &nbsp;&nbsp;&lt;/li&gt;<br />
+                  &nbsp;&nbsp;&lt;li class="tw-list-item"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;span
+                  style="width:100%"&gt;Groups&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;span
+                  class="tw-list-arrow"&gt;&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&lt;/li&gt;<br />
+                  &lt;/ul&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docLists')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame">
+                  <ul class="tw-list" style="margin: 0">
+                    <li
+                      class="tw-list-item"
+                      style="
+                        min-height: 42px;
+                        padding: 4px 6px 4px 32px;
+                        justify-content: space-between;
+                      "
+                    >
+                      <span class="tw-list__title">Alice Ray</span>
+                      <img
+                        src="dist/assets/buttons/pb_call_sq_off.png"
+                        width="32"
+                        height="32"
+                        alt="Call"
+                        style="flex-shrink: 0"
+                      />
+                    </li>
+                    <li
+                      class="tw-list-item"
+                      style="
+                        min-height: 42px;
+                        padding: 4px 6px 4px 32px;
+                        justify-content: space-between;
+                      "
+                    >
+                      <span class="tw-list__title">Ananya Sen</span>
+                      <img
+                        src="dist/assets/buttons/pb_call_sq_off.png"
+                        width="32"
+                        height="32"
+                        alt="Call"
+                        style="flex-shrink: 0"
+                      />
+                    </li>
+                  </ul>
+                </div>
               </div>
             </section>
 
-            <section id="marquee">
-              <h2>7. Marquee Text</h2>
-              <p>Wrap long titles in <code>.tw-marquee</code> &gt; <code>.tw-marquee-text</code> and toggle <code>.is-marquee</code> to scroll them horizontally.</p>
+            <section id="checkboxes">
+              <h2>Checkboxes</h2>
+              <p>
+                Use <code>.tw-chk</code>, with optional
+                <code>.tw-framed</code> or <code>.tw-beige-chk</code> modifiers.
+              </p>
               <div class="code-box">
-                <code>
-                  &lt;div class="tw-marquee"&gt;<br />
-                  &nbsp;&nbsp;&lt;span class="tw-marquee-text is-marquee"&gt;Very long title&lt;/span&gt;<br />
-                  &lt;/div&gt;
-                </code>
+                <code id="docCheckboxes"
+                  >&lt;li class="tw-list-item"&gt;<br />
+                  &nbsp;&nbsp;&lt;span style="width:100%"&gt;Alarm on
+                  weekends&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&lt;input type="checkbox" class="tw-chk" /&gt;<br />
+                  &lt;/li&gt;<br />
+                  &lt;li class="tw-list-item"&gt;<br />
+                  &nbsp;&nbsp;&lt;span style="width:100%"&gt;Framed
+                  Checkbox?&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&lt;input type="checkbox" class="tw-chk tw-framed"
+                  /&gt;<br />
+                  &lt;/li&gt;<br />
+                  &lt;li class="tw-list-item"&gt;<br />
+                  &nbsp;&nbsp;&lt;span style="width:100%"&gt;BEIGE
+                  Checkbox?&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&lt;input type="checkbox" class="tw-chk
+                  tw-beige-chk" /&gt;<br />
+                  &lt;/li&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docCheckboxes')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame tw-black-theme">
+                  <ul class="tw-list" style="margin: 0">
+                    <li class="tw-list-item">
+                      <span style="width: 100%">Alarm on weekends</span
+                      ><input type="checkbox" name="docAlarm" class="tw-chk" />
+                    </li>
+                    <li class="tw-list-item">
+                      <span style="width: 100%">Framed Checkbox?</span
+                      ><input
+                        type="checkbox"
+                        name="docAlarm"
+                        class="tw-chk tw-framed"
+                      />
+                    </li>
+                    <li class="tw-list-item">
+                      <span style="width: 100%">BEIGE Checkbox?</span
+                      ><input
+                        type="checkbox"
+                        name="docAlarm"
+                        class="tw-chk tw-beige-chk"
+                      />
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <section id="radios">
+              <h2>Radio Buttons</h2>
+              <p>
+                Use <code>.tw-radio</code>, with optional
+                <code>.tw-framed</code>
+                modifier.
+              </p>
+              <div class="code-box">
+                <code id="docRadios"
+                  >&lt;ul class="tw-list"&gt;<br />
+                  &nbsp;&nbsp;&lt;li class="tw-list-item"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;span
+                  style="width:100%"&gt;Classic&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="radio" name="ringtone"
+                  class="tw-radio" checked /&gt;<br />
+                  &nbsp;&nbsp;&lt;/li&gt;<br />
+                  &nbsp;&nbsp;&lt;li class="tw-list-item"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;span style="width:100%"&gt;Basic
+                  tone&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="radio" name="ringtone"
+                  class="tw-radio" /&gt;<br />
+                  &nbsp;&nbsp;&lt;/li&gt;<br />
+                  &nbsp;&nbsp;&lt;li class="tw-list-item"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;span style="width:100%"&gt;Framed
+                  Radio?&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="radio" name="ringtone"
+                  class="tw-radio tw-framed" /&gt;<br />
+                  &nbsp;&nbsp;&lt;/li&gt;<br />
+                  &lt;/ul&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docRadios')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame tw-green-theme">
+                  <ul class="tw-list" style="margin: 0">
+                    <li class="tw-list-item">
+                      <span style="width: 100%">Classic</span
+                      ><input
+                        type="radio"
+                        name="docRingtone"
+                        class="tw-radio"
+                        checked
+                      />
+                    </li>
+                    <li class="tw-list-item">
+                      <span style="width: 100%">Basic tone</span
+                      ><input
+                        type="radio"
+                        name="docRingtone"
+                        class="tw-radio"
+                      />
+                    </li>
+                    <li class="tw-list-item">
+                      <span style="width: 100%">Framed Radio?</span
+                      ><input
+                        type="radio"
+                        name="docRingtone"
+                        class="tw-radio tw-framed"
+                      />
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <section id="inputs">
+              <h2>Inputs &amp; Textarea</h2>
+              <p>
+                Standard and beige text inputs, plus resizable textareas with
+                optional white/beige style.
+              </p>
+              <div class="code-box">
+                <code id="docInputs"
+                  >&lt;input type="text" class="tw-input" placeholder="Enter
+                  alarm name" /&gt;<br />
+                  &lt;input type="text" class="tw-input-beige"
+                  placeholder="Enter alarm name, but in BEIGE..." /&gt;<br />
+                  &lt;div class="tw-textarea-wrap"&gt;<br />
+                  &nbsp;&nbsp;&lt;textarea class="tw-textarea"
+                  placeholder="Enter notes..."&gt;&lt;/textarea&gt;<br />
+                  &lt;/div&gt;<br />
+                  &lt;div class="tw-textarea-wrap"&gt;<br />
+                  &nbsp;&nbsp;&lt;textarea class="tw-textarea tw-white-textarea"
+                  placeholder="Enter notes, but in
+                  BEIGE..."&gt;&lt;/textarea&gt;<br />
+                  &nbsp;&nbsp;&lt;span
+                  class="tw-textarea-resize-handle"&gt;&lt;/span&gt;<br />
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docInputs')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame tw-black-theme" style="padding: 4px">
+                  <input
+                    type="text"
+                    class="tw-input"
+                    placeholder="Enter alarm name"
+                  />
+                  <input
+                    type="text"
+                    class="tw-input-beige"
+                    placeholder="Enter alarm name, but in BEIGE..."
+                  />
+                  <div class="tw-textarea-wrap">
+                    <textarea
+                      class="tw-textarea"
+                      placeholder="Enter notes..."
+                    ></textarea>
+                  </div>
+                  <div class="tw-textarea-wrap">
+                    <textarea
+                      class="tw-textarea tw-white-textarea"
+                      placeholder="Enter notes, but in BEIGE..."
+                    ></textarea>
+                    <span class="tw-textarea-resize-handle"></span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="search">
+              <h2>Search Bar</h2>
+              <p>
+                Search textbox with clear button wired up by
+                <code>wiz.js</code>. Include the custom CSS below to align the
+                input inside the search bar texture.
+              </p>
+              <div class="code-box">
+                <code id="docSearch"
+                  >&lt;div class="tw-search-bar"&gt;<br />
+                  &nbsp;&nbsp;&lt;input type="text" id="pbSearch"
+                  class="tw-textbox" placeholder="Search" /&gt;<br />
+                  &nbsp;&nbsp;&lt;button type="button"
+                  class="tw-search-bar-clear" id="pbSearchClear"
+                  aria-label="Clear search"&gt;&#10005;&lt;/button&gt;<br />
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docSearch')"
+                  >Copy code</a
+                >
+              </div>
+              <p style="margin-top: 12px">CSS:</p>
+              <div class="code-box">
+                <code id="docSearchCss"
+                  >#pbSearch {<br />
+                  &nbsp;&nbsp;width: 205px;<br />
+                  &nbsp;&nbsp;height: 40px;<br />
+                  &nbsp;&nbsp;border: 0;<br />
+                  &nbsp;&nbsp;outline: none;<br />
+                  &nbsp;&nbsp;background: transparent;<br />
+                  &nbsp;&nbsp;font-size: 14px;<br />
+                  &nbsp;&nbsp;color: var(--tw-text-dark);<br />
+                  &nbsp;&nbsp;position: absolute;<br />
+                  &nbsp;&nbsp;left: 44px;<br />
+                  &nbsp;&nbsp;right: 5px;<br />
+                  &nbsp;&nbsp;top: 5px;<br />
+                  &nbsp;&nbsp;display: flex;<br />
+                  &nbsp;&nbsp;align-items: center;<br />
+                  &nbsp;&nbsp;padding: 0 24px 0 9px;<br />
+                  }</code
+                ><br /><br /><a href="javascript:copyCode('docSearchCss')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame">
+                  <div class="tw-search-bar">
+                    <input
+                      type="text"
+                      id="pbSearch"
+                      class="tw-textbox"
+                      placeholder="Search"
+                    />
+                    <button
+                      type="button"
+                      class="tw-search-bar-clear"
+                      id="pbSearchClear"
+                      aria-label="Clear search"
+                    >
+                      ✕
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="slider">
+              <h2>Slider</h2>
+              <p>Range slider with track and dynamic fill bar.</p>
+              <div class="code-box">
+                <code id="docSlider"
+                  >&lt;div class="tw-slider-wrap"&gt;<br />
+                  &nbsp;&nbsp;&lt;div
+                  class="tw-slider-wrap-track"&gt;&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-slider-wrap-fill"
+                  id="volFill"&gt;&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;input type="range" class="tw-slider" min="1"
+                  max="7" value="5" /&gt;<br />
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docSlider')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame tw-black-theme" style="padding: 8px 0">
+                  <div class="tw-slider-wrap">
+                    <div class="tw-slider-wrap-track"></div>
+                    <div class="tw-slider-wrap-fill"></div>
+                    <input
+                      type="range"
+                      class="tw-slider"
+                      min="1"
+                      max="7"
+                      value="5"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="progress">
+              <h2>Progress &amp; Seek Bar</h2>
+              <p>Purple media seek bar and blue progress bar.</p>
+              <div class="code-box">
+                <code id="docProgress"
+                  >&lt;div class="tw-seekbar"&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-seekbar-fill" style="width:
+                  64%"&gt;&lt;/div&gt;<br />
+                  &lt;/div&gt;<br />
+                  &lt;div class="tw-progress"&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-progress-fill" style="width:
+                  55%"&gt;&lt;/div&gt;<br />
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docProgress')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame tw-black-theme" style="padding: 10px 8px">
+                  <div class="tw-seekbar" style="margin-bottom: 10px">
+                    <div class="tw-seekbar-fill" style="width: 64%"></div>
+                  </div>
+                  <div class="tw-progress">
+                    <div class="tw-progress-fill" style="width: 55%"></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="combo">
+              <h2>Combo Box</h2>
+              <p>Dropdown selector with left cap and arrow.</p>
+              <div class="code-box">
+                <code id="docCombo"
+                  >&lt;div class="tw-combo"&gt;<br />
+                  &nbsp;&nbsp;&lt;span class="tw-combo-cap"&gt;&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&lt;span
+                  class="tw-combo-face"&gt;Download&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&lt;span
+                  class="tw-combo-arrow"&gt;&lt;/span&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-combo-menu"&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="tw-combo-opt
+                  is-selected"&gt;Download&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;div
+                  class="tw-combo-opt"&gt;Upload&lt;/div&gt;<br />
+                  &nbsp;&nbsp;&lt;/div&gt;<br />
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docCombo')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div
+                  class="tw-frame tw-black-theme"
+                  style="padding: 10px 8px; overflow: visible"
+                >
+                  <div class="tw-combo">
+                    <span class="tw-combo-cap"></span>
+                    <span class="tw-combo-face">Download</span>
+                    <span class="tw-combo-arrow"></span>
+                    <div class="tw-combo-menu">
+                      <div class="tw-combo-opt is-selected">Download</div>
+                      <div class="tw-combo-opt">Upload</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="toolbar">
+              <h2>Toolbar &amp; Soft Bar</h2>
+              <p>Action toolbar and 1, 2, or 3-button bottom soft bar.</p>
+              <div class="code-box">
+                <code id="docToolbar"
+                  >&lt;div class="tw-toolbar"&gt;<br />
+                  &nbsp;&nbsp;&lt;button
+                  class="tw-toolbar-btn"&gt;Reply&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;button
+                  class="tw-toolbar-btn"&gt;Forward&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;button
+                  class="tw-toolbar-btn"&gt;Delete&lt;/button&gt;<br />
+                  &lt;/div&gt;<br />
+                  &lt;div class="tw-soft-bar tw-soft-bar-3"&gt;<br />
+                  &nbsp;&nbsp;&lt;button
+                  class="tw-soft-bar-btn"&gt;Create&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;button
+                  class="tw-soft-bar-btn"&gt;Send&lt;/button&gt;<br />
+                  &nbsp;&nbsp;&lt;button
+                  class="tw-soft-bar-btn"&gt;More&lt;/button&gt;<br />
+                  &lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docToolbar')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div class="tw-frame tw-black-theme">
+                  <div class="tw-toolbar" style="position: static">
+                    <button class="tw-toolbar-btn">Reply</button>
+                    <button class="tw-toolbar-btn">Forward</button>
+                    <button class="tw-toolbar-btn">Delete</button>
+                  </div>
+                  <div
+                    class="tw-soft-bar tw-soft-bar-3"
+                    style="position: static"
+                  >
+                    <button class="tw-soft-bar-btn">Create</button>
+                    <button class="tw-soft-bar-btn">Send</button>
+                    <button class="tw-soft-bar-btn">More</button>
+                  </div>
+                </div>
               </div>
             </section>
 
             <section id="overlays">
-              <h2>8. Overlays Markup</h2>
-              <p>Include these empty containers inside <code>.tw-container</code> if you plan to trigger menus or dialogs with <code>wiz.js</code>.</p>
+              <h2>Overlays</h2>
+              <p>
+                Required empty elements for menus, message boxes, and toasts.
+              </p>
               <div class="code-box">
-                <code>
-                  &lt;div class="tw-menu-backdrop" id="myMenuBackdrop"&gt;&lt;/div&gt;<br />
-                  &lt;ul class="tw-menu" id="myMenu"&gt;&lt;/ul&gt;<br />
-                  &lt;div class="tw-msgbox-backdrop" id="myMsgBackdrop"&gt;<br />
-                  &nbsp;&nbsp;&lt;div class="tw-msgbox" id="myMsgBox"&gt;&lt;/div&gt;<br />
-                  &lt;/div&gt;
-                </code>
+                <code id="docOverlays"
+                  >&lt;div class="tw-menu-backdrop"
+                  id="mpMenuBackdrop"&gt;&lt;/div&gt;<br />
+                  &lt;ul class="tw-menu" id="mpMenu"&gt;&lt;/ul&gt;<br />
+                  &lt;div class="tw-msgbox-backdrop" id="mpMsgBackdrop"&gt;<br />
+                  &nbsp;&nbsp;&lt;div class="tw-msgbox"
+                  id="mpMsgBox"&gt;&lt;/div&gt;<br />
+                  &lt;/div&gt;<br />
+                  &lt;div class="tw-toast" id="twToast"&gt;&lt;/div&gt;</code
+                ><br /><br /><a href="javascript:copyCode('docOverlays')"
+                  >Copy code</a
+                >
+              </div>
+              <div class="live-preview">
+                <span class="live-preview-label">Preview</span>
+                <div style="display: flex; flex-wrap: wrap; gap: 6px">
+                  <button
+                    type="button"
+                    class="tw-btn-mb"
+                    onclick="showToast('Hello from wiz.js!')"
+                  >
+                    Toast
+                  </button>
+                  <button
+                    type="button"
+                    class="tw-btn-mb"
+                    onclick="
+                      showMessageBox({
+                        title: 'Notice',
+                        message: 'Delete message?',
+                        icon: wizAsset('dialogs/mb_ico_question.png'),
+                        buttons: [{ label: 'Yes' }, { label: 'No' }],
+                      })
+                    "
+                  >
+                    Message Box
+                  </button>
+                  <button
+                    type="button"
+                    class="tw-btn-mb"
+                    onclick="
+                      showInputDialog({
+                        title: 'Rename',
+                        placeholder: 'Enter text...',
+                      })
+                    "
+                  >
+                    Input Dialog
+                  </button>
+                  <button
+                    type="button"
+                    class="tw-btn-mb"
+                    onclick="
+                      showContextMenu([
+                        { label: 'Call' },
+                        { label: 'Groups', submenu: true },
+                        { label: 'Favourites' },
+                        { label: 'Delete' },
+                      ])
+                    "
+                  >
+                    Menu
+                  </button>
+                </div>
               </div>
             </section>
 
-            <section id="js-api" style="border-bottom: 0">
-              <h2>9. JavaScript API (<code>wiz.js</code>)</h2>
+            <section id="classes">
+              <h2>All Classes</h2>
+              <p>
+                CSS classes used across <code>wiz.css</code>.
+              </p>
               <table class="docs-table">
                 <thead>
-                  <tr><th>Function</th><th>Description</th></tr>
+                  <tr>
+                    <th>Class</th>
+                    <th>Description</th>
+                  </tr>
                 </thead>
                 <tbody>
-                  <tr><td><code>showToast(msg, containerId)</code></td><td>Shows a brief TouchWiz toast notification.</td></tr>
-                  <tr><td><code>showContextMenu(items)</code></td><td>Opens a menu anchored above the soft bar.</td></tr>
-                  <tr><td><code>showMessageBox(options)</code></td><td>Displays an info, warning, or confirmation dialog.</td></tr>
-                  <tr><td><code>showInputDialog(options)</code></td><td>Prompts the user for a single line of text.</td></tr>
-                  <tr><td><code>closeOverlays()</code></td><td>Closes any open context menu or dialog.</td></tr>
+                  <tr>
+                    <td><code>.tw-container</code></td>
+                    <td>240&times;400px phone frame</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-red-theme</code></td>
+                    <td>Red theme (default) accent palette</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-green-theme</code></td>
+                    <td>Green theme accent palette</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-black-theme</code></td>
+                    <td>Black theme accent palette</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-status-bar</code></td>
+                    <td>Top status bar</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-sb-left-icons</code> /
+                      <code>.tw-sb-right-icons</code>
+                    </td>
+                    <td>Status bar icon slots</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-sb-icon</code></td>
+                    <td>Status bar icon image</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-sb-value-box</code> / <code>.tw-sb-yellow</code>
+                    </td>
+                    <td>Status bar clock box and yellow text</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-title-bar</code> / <code>.tw-blue-bar</code>
+                    </td>
+                    <td>Title bar and blue modifier</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-title-bar-slot-left</code> / <code>-right</code>
+                    </td>
+                    <td>Header button slots</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-hdr-btn</code></td>
+                    <td>Header icon button</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-body</code></td>
+                    <td>Scrollable main content area</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-scroller</code> /
+                      <code>.tw-scroller-thumb</code>
+                    </td>
+                    <td>Custom scrollbar rail and thumb</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-list</code> / <code>.tw-list-item</code> /
+                      <code>.tw-list__title</code>
+                    </td>
+                    <td>List container, row, and title</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-list-arrow</code></td>
+                    <td>Right chevron arrow</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-chk</code> / <code>.tw-beige-chk</code></td>
+                    <td>Checkbox and beige variant</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-radio</code></td>
+                    <td>Radio button</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-framed</code></td>
+                    <td>Framed modifier for checkboxes/radios</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-input</code> / <code>.tw-input-beige</code> /
+                      <code>.tw-textbox</code>
+                    </td>
+                    <td>Text input variants</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-textarea-wrap</code> /
+                      <code>.tw-textarea</code> /
+                      <code>.tw-white-textarea</code>
+                    </td>
+                    <td>Textarea wrapper and variants</td>
+                  </tr>
+                  <tr>
+                    <td><code>.tw-textarea-resize-handle</code></td>
+                    <td>Bottom drag handle</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-btn-section</code> / <code>.tw-btn-row</code>
+                    </td>
+                    <td>Button layout wrappers</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-btn</code> / <code>.tw-btn-mb</code> /
+                      <code>.tw-btn-steel</code> / <code>.tw-btn-sq</code>
+                    </td>
+                    <td>Button variants</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-seg-group</code> / <code>.tw-btn-pill</code>
+                    </td>
+                    <td>Segmented pill toggle group</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-search-bar</code> /
+                      <code>.tw-search-bar-clear</code>
+                    </td>
+                    <td>Search bar and clear button</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-slider-wrap</code> / <code>-track</code> /
+                      <code>-fill</code> / <code>.tw-slider</code>
+                    </td>
+                    <td>Range slider parts</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-seekbar</code> / <code>.tw-seekbar-fill</code>
+                    </td>
+                    <td>Purple media seek bar</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-progress</code> / <code>.tw-progress-fill</code>
+                    </td>
+                    <td>Blue progress bar</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-combo</code> / <code>-cap</code> /
+                      <code>-face</code> / <code>-arrow</code> /
+                      <code>-menu</code> / <code>-opt</code>
+                    </td>
+                    <td>Dropdown combo box parts</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-toolbar</code> / <code>.tw-toolbar-btn</code>
+                    </td>
+                    <td>Bottom action toolbar</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-soft-bar</code> / <code>-1</code> /
+                      <code>-2</code> / <code>-3</code> / <code>-btn</code>
+                    </td>
+                    <td>Softkey bottom bar</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-menu-backdrop</code> / <code>.tw-menu</code> /
+                      <code>.tw-menu-item</code>
+                    </td>
+                    <td>Context menu parts</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-msgbox-backdrop</code> /
+                      <code>.tw-msgbox</code> / <code>-icon</code> /
+                      <code>__text</code> / <code>__actions</code>
+                    </td>
+                    <td>Message box parts</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>.tw-toast</code> / <code>.tw-toast-container</code>
+                    </td>
+                    <td>Toast notification</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section id="js-api" style="border-bottom: 0">
+              <h2>JS API</h2>
+              <p>Helper functions exposed by <code>wiz.js</code>.</p>
+              <table class="docs-table">
+                <thead>
+                  <tr>
+                    <th>Function</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code>wizAsset(path)</code></td>
+                    <td>Resolve asset URL from <code>WIZ_ASSET_BASE</code></td>
+                  </tr>
+                  <tr>
+                    <td><code>showToast(msg, containerId)</code></td>
+                    <td>Show toast message</td>
+                  </tr>
+                  <tr>
+                    <td><code>openMsgBox(text, opts)</code></td>
+                    <td>Open static confirm dialog</td>
+                  </tr>
+                  <tr>
+                    <td><code>closeMsgBox()</code></td>
+                    <td>Close static confirm dialog</td>
+                  </tr>
+                  <tr>
+                    <td><code>toggleSeg(btn)</code></td>
+                    <td>Toggle active segmented button</td>
+                  </tr>
+                  <tr>
+                    <td><code>showContextMenu(items)</code></td>
+                    <td>Open context menu</td>
+                  </tr>
+                  <tr>
+                    <td><code>showMessageBox(opts)</code></td>
+                    <td>Open dynamic message box</td>
+                  </tr>
+                  <tr>
+                    <td><code>showInputDialog(opts)</code></td>
+                    <td>Open text input dialog</td>
+                  </tr>
+                  <tr>
+                    <td><code>showCustomDialog(opts)</code></td>
+                    <td>Open dialog with custom HTML</td>
+                  </tr>
+                  <tr>
+                    <td><code>closeOverlays()</code></td>
+                    <td>Close open menus and dialogs</td>
+                  </tr>
                 </tbody>
               </table>
             </section>
@@ -272,5 +1267,12 @@
         </div>
       </div>
     </div>
+
+    <div class="tw-menu-backdrop" id="mpMenuBackdrop"></div>
+    <ul class="tw-menu" id="mpMenu"></ul>
+    <div class="tw-msgbox-backdrop" id="mpMsgBackdrop">
+      <div class="tw-msgbox" id="mpMsgBox"></div>
+    </div>
+    <div class="tw-toast" id="twToast"></div>
   </body>
 </html>
