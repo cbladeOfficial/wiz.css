@@ -5,25 +5,170 @@
     <title>wiz.css</title>
     <link rel="stylesheet" href="dist/wiz.css" />
     <link rel="stylesheet" href="index.css" />
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
   </head>
   <body bgcolor="#95ADC6" text="#090D11" vlink="#0000ff" alink="#0000ff">
     <div class="container">
       <div class="top-menu">
         wiz.css
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="index.html">Home</a
-        >&nbsp;&nbsp;&nbsp;
+        <a href="index.html">Home</a>&nbsp;&nbsp;&nbsp;
         <a href="docs.html">Documentation</a>&nbsp;&nbsp;&nbsp;
-        <a href="textures.html"><b>Textures</b></a>&nbsp;&nbsp;&nbsp;
+        <a href="textures.html"><b>Textures</b></a
+        >&nbsp;&nbsp;&nbsp;
         <a href="https://github.com/cbladeOfficial/wiz.css">GitHub</a
         >&nbsp;&nbsp;&nbsp;
       </div>
       <div class="main">
         <br /><br /><br />
-        <span style="font-size: 28pt"
-          >The Textures list...</span
+        <span style="font-size: 28pt">The Textures list...</span>
+        <div
+          style="
+            margin: 12px 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+          "
         >
+          <input
+            type="text"
+            id="texSearch"
+            placeholder="Search textures..."
+            style="padding: 5px"
+          />
+          <select id="texCategory" style="padding: 5px">
+            <option value="all">All categories</option>
+          </select>
+          <label><input type="checkbox" id="texCdn" /> Use CDN URLs</label>
+          <span id="texCount" style="font-size: 13px">Loading...</span>
+        </div>
+        <div
+          id="texGrid"
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            border-top: 1px solid #090d11;
+            border-left: 1px solid #090d11;
+            margin-top: 12px;
+          "
+        ></div>
+
+        <script>
+          let texItems = [];
+          const texGrid = document.getElementById("texGrid");
+          const texSearch = document.getElementById("texSearch");
+          const texCategory = document.getElementById("texCategory");
+          const texCdn = document.getElementById("texCdn");
+          const texCount = document.getElementById("texCount");
+
+          async function copyTex(val) {
+            try {
+              await navigator.clipboard.writeText(val);
+              alert("Copied:\n" + val);
+            } catch (err) {
+              alert("Failed to copy: " + err);
+            }
+          }
+
+          function renderTextures() {
+            const q = texSearch.value.trim().toLowerCase();
+            const cat = texCategory.value;
+            const useCdn = texCdn.checked;
+
+            const filtered = texItems.filter((item) => {
+              const okCat = cat === "all" || item.category === cat;
+              const okQ =
+                !q ||
+                item.id.toLowerCase().includes(q) ||
+                item.category.toLowerCase().includes(q);
+              return okCat && okQ;
+            });
+
+            texCount.textContent = `${filtered.length} / ${texItems.length} shown`;
+            texGrid.innerHTML = "";
+
+            filtered.forEach((item) => {
+              const offPath = useCdn ? item.cdnOff : item.off;
+              const onPath = useCdn ? item.cdnOn : item.on;
+              const primaryPath = offPath || onPath;
+              const offSrc =
+                "./dist/" + (item.off || item.on).replace(/^\.\//, "");
+              const onSrc = item.on
+                ? "./dist/" + item.on.replace(/^\.\//, "")
+                : null;
+
+              const card = document.createElement("div");
+              card.style.cssText =
+                "background:transparent;border-right:1px solid #090d11;border-bottom:1px solid #090d11;padding:10px 8px;text-align:center;font-size:12px;";
+
+              const actionsHtml =
+                offPath && onPath
+                  ? `
+                  <div style="line-height:1.5;">
+                    <div>
+                      <b>Off:</b>
+                      <a href="javascript:void(0)" data-copy="${offPath}" style="margin:0 3px;">URL</a>
+                      <a href="javascript:void(0)" data-copy='<img src="${offPath}" alt="${item.id}_off" />' style="margin:0 3px;">&lt;img&gt;</a>
+                    </div>
+                    <div>
+                      <b>On:</b>
+                      <a href="javascript:void(0)" data-copy="${onPath}" style="margin:0 3px;">URL</a>
+                      <a href="javascript:void(0)" data-copy='<img src="${onPath}" alt="${item.id}_on" />' style="margin:0 3px;">&lt;img&gt;</a>
+                    </div>
+                  </div>
+                `
+                  : `
+                  <div>
+                    <a href="javascript:void(0)" data-copy="${primaryPath}" style="margin:0 4px;">Copy URL</a>
+                    <a href="javascript:void(0)" data-copy='<img src="${primaryPath}" alt="${item.id}" />' style="margin:0 4px;">&lt;img&gt;</a>
+                  </div>
+                `;
+
+              card.innerHTML = `
+              <div style="height:60px;display:flex;align-items:center;justify-content:center;background:transparent;margin-bottom:6px;">
+                <img src="${offSrc}" alt="${item.id}" loading="lazy" style="max-width:100%;max-height:52px;image-rendering:pixelated;" />
+              </div>
+              <div style="font-family:monospace;font-weight:bold;word-break:break-all;margin-bottom:6px;">${item.id}</div>
+              ${actionsHtml}
+            `;
+
+              if (onSrc) {
+                const img = card.querySelector("img");
+                card.addEventListener("mouseenter", () => (img.src = onSrc));
+                card.addEventListener("mouseleave", () => (img.src = offSrc));
+              }
+
+              card.querySelectorAll("[data-copy]").forEach((a) => {
+                a.addEventListener("click", () => copyTex(a.dataset.copy));
+              });
+
+              texGrid.appendChild(card);
+            });
+          }
+
+          fetch("./dist/assets-manifest.json")
+            .then((r) => r.json())
+            .then((data) => {
+              texItems = data.items || [];
+              const cats = [...new Set(texItems.map((i) => i.category))].sort();
+              cats.forEach((c) => {
+                const opt = document.createElement("option");
+                opt.value = c;
+                opt.textContent = c;
+                texCategory.appendChild(opt);
+              });
+              renderTextures();
+            })
+            .catch(() => {
+              texCount.textContent =
+                "Could not load ./dist/assets-manifest.json";
+            });
+
+          texSearch.addEventListener("input", renderTextures);
+          texCategory.addEventListener("change", renderTextures);
+          texCdn.addEventListener("change", renderTextures);
+        </script>
       </div>
     </div>
   </body>
