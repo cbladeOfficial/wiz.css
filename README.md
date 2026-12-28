@@ -35,9 +35,9 @@ Or, if you decide to use it with the CDN...
 ```html
 <link
   rel="stylesheet"
-  href="[https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.css](https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.css)"
+  href="https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.css"
 />
-<script src="[https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.js](https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.js)"></script>
+<script src="https://cdn.jsdelivr.net/gh/cbladeofficial/wiz.css@main/dist/wiz.js"></script>
 ```
 
 And this is for getting started with a basic app layout! ([Preview](https://cbladeofficial.github.io/wiz.css/sample.html))
